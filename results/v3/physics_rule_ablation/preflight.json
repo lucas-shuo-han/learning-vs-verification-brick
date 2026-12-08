@@ -1,0 +1,329 @@
+{
+ "when": "2026-11-30 10:10:24",
+ "elapsed_s": 72.3,
+ "n_checks": 64,
+ "n_failed": 0,
+ "aborted": false,
+ "checks": [
+  {
+   "check": "kernel source compiles",
+   "ok": true,
+   "detail": "20910 bytes, 555 lines"
+  },
+  {
+   "check": "dataset has all four top-level dirs",
+   "ok": true,
+   "detail": "['brickexp', 'data', 'dataset-metadata.json', 'snaps', 'vendor']"
+  },
+  {
+   "check": "adapter ep1 -> snaps/snap_237 complete",
+   "ok": true,
+   "detail": "['adapter_config.json', 'adapter_model.safetensors']"
+  },
+  {
+   "check": "adapter ep1 weights are ~74 MB",
+   "ok": true,
+   "detail": "73911112 bytes"
+  },
+  {
+   "check": "adapter ep5 -> snaps/snap_1185 complete",
+   "ok": true,
+   "detail": "['adapter_config.json', 'adapter_model.safetensors']"
+  },
+  {
+   "check": "adapter ep5 weights are ~74 MB",
+   "ok": true,
+   "detail": "73911112 bytes"
+  },
+  {
+   "check": "dev30 has exactly 30 prompts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "find_input flat  /kaggle/input/<slug>",
+   "ok": true,
+   "detail": "got D:\\Temp\\18547\\abl_preflight_z1jbik66\\in_flat_kaggle_input_slug_\\brickexp-rule-ablation want D:\\Temp\\18547\\abl_preflight_z1jbik66\\in_flat_kaggle_input_slug_\\brickexp-rule-ablation"
+  },
+  {
+   "check": "verify_inputs flat  /kaggle/input/<slug>",
+   "ok": true,
+   "detail": "{\"root\": \"D:\\\\Temp\\\\18547\\\\abl_preflight_z1jbik66\\\\in_flat_kaggle_input_slug_\\\\brickexp-rule-ablation\", \"prompts\": 30, \"sha_brick_reject\": \"c3786ce7c699faa0\", \"sha_ablate\": \"eb69da1f02441879\", \"sha_checker\": \"2717fabc7a1788f9\"}"
+  },
+  {
+   "check": "stage_repo flat  /kaggle/input/<slug>",
+   "ok": true,
+   "detail": "['brickexp', 'data', 'vendor']"
+  },
+  {
+   "check": "find_input nested /kaggle/input/datasets/<owner>/<slug>",
+   "ok": true,
+   "detail": "got D:\\Temp\\18547\\abl_preflight_z1jbik66\\in_nested_kaggle_input_datasets_owner_slug_\\datasets\\lucasshuohan\\brickexp-rule-ablation want D:\\Temp\\18547\\abl_preflight_z1jbik66\\in_nested_kaggle_input_datasets_owner_slug_\\datasets\\lucasshuohan\\brickexp-rule-ablation"
+  },
+  {
+   "check": "verify_inputs nested /kaggle/input/datasets/<owner>/<slug>",
+   "ok": true,
+   "detail": "{\"root\": \"D:\\\\Temp\\\\18547\\\\abl_preflight_z1jbik66\\\\in_nested_kaggle_input_datasets_owner_slug_\\\\datasets\\\\lucasshuohan\\\\brickexp-rule-ablation\", \"prompts\": 30, \"sha_brick_reject\": \"c3786ce7c699faa0\", \"sha_ablate\": \"eb69da1f02441879\", \"sha_checker\": \"2717fabc7a1788f9\"}"
+  },
+  {
+   "check": "stage_repo nested /kaggle/input/datasets/<owner>/<slug>",
+   "ok": true,
+   "detail": "['brickexp', 'data', 'vendor']"
+  },
+  {
+   "check": "stops when missing ep5 adapter",
+   "ok": true,
+   "detail": "FATAL: dataset is incomplete, missing: ['snaps\\\\snap_1185\\\\adapter_config.json', 'snaps\\\\snap_1185\\\\adapter_model.safetensors']"
+  },
+  {
+   "check": "stops when missing vendor brick library",
+   "ok": true,
+   "detail": "FATAL: dataset is incomplete, missing: ['vendor/BrickGPT/src/brickgpt/data/brick_library.py']"
+  },
+  {
+   "check": "stops when dev30 has 31 prompts",
+   "ok": true,
+   "detail": "FATAL: data/splits/p4_val30.jsonl has 31 prompts, expected 30"
+  },
+  {
+   "check": "stops when no dataset mounted at all",
+   "ok": true,
+   "detail": "FATAL: dataset root not found under D:\\Temp\\18547\\abl_preflight_z1jbik66\\neg_no_dataset_mounted_at_all (4 levels, need brickexp/ + snaps/). tree: ['D:\\\\Temp\\\\18"
+  },
+  {
+   "check": "R2 on, hovering brick -> unsupported",
+   "ok": true,
+   "detail": "got='unsupported' want='unsupported'"
+  },
+  {
+   "check": "R2 on, brick on floor -> ok",
+   "ok": true,
+   "detail": "got='collision' want='collision'"
+  },
+  {
+   "check": "R2 on accepts supported",
+   "ok": true,
+   "detail": "got=None want=None"
+  },
+  {
+   "check": "R2 off (patch asked for support)",
+   "ok": true,
+   "detail": "got=None want=None"
+  },
+  {
+   "check": "R2 off (no support)",
+   "ok": true,
+   "detail": "got=None want=None"
+  },
+  {
+   "check": "R2 off still enforces dims",
+   "ok": true,
+   "detail": "got='dims' want='dims'"
+  },
+  {
+   "check": "R2 off still enforces collision",
+   "ok": true,
+   "detail": "got='collision' want='collision'"
+  },
+  {
+   "check": "R2 off still enforces bounds",
+   "ok": true,
+   "detail": "got='out_of_bounds' want='out_of_bounds'"
+  },
+  {
+   "check": "R2 off still enforces format",
+   "ok": true,
+   "detail": "got='format' want='format'"
+  },
+  {
+   "check": "R2 off permits z=0 on nothing",
+   "ok": true,
+   "detail": "got=None want=None"
+  },
+  {
+   "check": "--no_support removed before argparse",
+   "ok": true,
+   "detail": "['-m', '--model', 'M', '--arm', 'budget', '--budget', '50', '--eval_jsonl', 'E', '--out_dir', 'O', '--tag', 'T', '--seed', '0', '--limit', '5']"
+  },
+  {
+   "check": "--no_support patched local_check",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "all other args preserved",
+   "ok": true,
+   "detail": "['--model', 'M', '--arm', 'budget', '--budget', '50', '--eval_jsonl', 'E', '--out_dir', 'O', '--tag', 'T', '--seed', '0', '--limit', '5']"
+  },
+  {
+   "check": "--with_support is a no-op",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "rejects both switches at once",
+   "ok": true,
+   "detail": "pass at most one of --no_support / --with_support"
+  },
+  {
+   "check": "`python -m brickexp.brick_reject_ablate --help` works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "all forwarded flags exist in the CLI",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "--no_support is not a real argparse flag (wrapper-only)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "smoke plan = 6 runs x 5 prompts = 30 outputs",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "check": "full plan = 18 runs x 30 prompts = 540 outputs",
+   "ok": true,
+   "detail": "540"
+  },
+  {
+   "check": "conditions are exactly B0/B50_sup/B50_nosup",
+   "ok": true,
+   "detail": "['B0', 'B50_sup', 'B50_nosup']"
+  },
+  {
+   "check": "global budget is the frozen 50",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "every full tag matches analyze_ablation.py's regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "smoke files are invisible to the analysis regex",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "checkpoint -> snapshot mapping is the real directory names",
+   "ok": true,
+   "detail": "{'ep1': 'snap_237', 'ep5': 'snap_1185'}"
+  },
+  {
+   "check": "matrix audit exists and is consistent",
+   "ok": true,
+   "detail": "missing=300 batches={'s1': 4, 's2': 6}"
+  },
+  {
+   "check": "batch s1: single seed, valid checkpoints/conditions",
+   "ok": true,
+   "detail": "seeds={'s1'} ckpts={'ep5', 'ep1'} conds={'B50_sup', 'B0', 'B50_nosup'}"
+  },
+  {
+   "check": "batch s1: kernel source compiles",
+   "ok": true,
+   "detail": "20394 bytes"
+  },
+  {
+   "check": "batch s1: config carries exactly its runs",
+   "ok": true,
+   "detail": "[['ep1', 1, 'B50_nosup'], ['ep5', 1, 'B0'], ['ep5', 1, 'B50_sup'], ['ep5', 1, 'B50_nosup']]"
+  },
+  {
+   "check": "batch s2: single seed, valid checkpoints/conditions",
+   "ok": true,
+   "detail": "seeds={'s2'} ckpts={'ep5', 'ep1'} conds={'B50_sup', 'B0', 'B50_nosup'}"
+  },
+  {
+   "check": "batch s2: kernel source compiles",
+   "ok": true,
+   "detail": "20465 bytes"
+  },
+  {
+   "check": "batch s2: config carries exactly its runs",
+   "ok": true,
+   "detail": "[['ep1', 2, 'B0'], ['ep1', 2, 'B50_sup'], ['ep1', 2, 'B50_nosup'], ['ep5', 2, 'B0'], ['ep5', 2, 'B50_sup'], ['ep5', 2, 'B50_nosup']]"
+  },
+  {
+   "check": "batches partition the missing runs with no overlap and no gap",
+   "ok": true,
+   "detail": "10 listed vs 10 missing"
+  },
+  {
+   "check": "the full config still describes 18 runs x 30 prompts",
+   "ok": true,
+   "detail": "18"
+  },
+  {
+   "check": "every batch run tag matches the analysis regex",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "kernel no longer runs a smoke stage or the removed plan helper",
+   "ok": true,
+   "detail": "batch-only kernel"
+  },
+  {
+   "check": "kernel fmt_run labels a run correctly",
+   "ok": true,
+   "detail": "ep1/B50_nosup/s1"
+  },
+  {
+   "check": "kernel tag_for matches the analysis regex",
+   "ok": true,
+   "detail": "ruleab_ep5_B50_sup_s2"
+  },
+  {
+   "check": "every batch run formats without a type error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "analyze_ablation.py parses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "gurobi_ablation.py parses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "render_clip.py parses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "every dev30 category_id has a label",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "dev30 covers all 21 classes",
+   "ok": true,
+   "detail": "21"
+  },
+  {
+   "check": "Gurobi licence works (needed for the physics metric)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frozen renderer produces a 1024 px image",
+   "ok": true,
+   "detail": "{'renderable': True, 'drawn': 22, 'n_patterns': 22}"
+  },
+  {
+   "check": "frozen OpenCLIP weights load from cache (no download)",
+   "ok": true,
+   "detail": "151 M params"
+  }
+ ]
+}

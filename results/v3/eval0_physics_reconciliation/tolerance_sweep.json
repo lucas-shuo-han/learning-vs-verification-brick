@@ -1,0 +1,2776 @@
+{
+ "status": "completed_on_all_55_disagreements",
+ "tols": [
+  0.0,
+  1e-12,
+  1e-10,
+  1e-09,
+  1e-08,
+  1e-07,
+  1e-06,
+  1e-05,
+  0.0001
+ ],
+ "n_cases": 55,
+ "tol0_solver_replicate_n": 15,
+ "tol0_solver_matches_official": 15,
+ "flips": {
+  "1e-12": 49,
+  "1e-10": 2,
+  "1e-08": 2,
+  "1e-09": 1,
+  "1e-07": 1
+ },
+ "cases": [
+  {
+   "idx": 1,
+   "structure_id": "377b91f0-b259-4db9-b573-ad1f9c8bcdab",
+   "category": "basket",
+   "n_bricks": 57,
+   "official_max_abs_residual": 9.203187654573038e-15,
+   "official_max_signed_abs_residual": 5.03610593691162e-09,
+   "official_eq_obj": 7.570279400883189e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 57
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 3,
+   "structure_id": "aa987662-91a8-4608-8c36-45efc47f8167",
+   "category": "basket",
+   "n_bricks": 406,
+   "official_max_abs_residual": 1.6565435179635718e-15,
+   "official_max_signed_abs_residual": 1.6709893937106427e-11,
+   "official_eq_obj": 8.682108789383944e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 406
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 7,
+   "structure_id": "adc17c9a-c1f0-45d8-a97e-00090717ed4c",
+   "category": "bed",
+   "n_bricks": 83,
+   "official_max_abs_residual": 1.1492166786669918e-14,
+   "official_max_signed_abs_residual": 8.865257577442564e-09,
+   "official_eq_obj": 4.5262902064292256e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 83
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 15,
+   "structure_id": "c1fc2fda-254f-4a93-a64c-7c7489cd70d0",
+   "category": "bench",
+   "n_bricks": 56,
+   "official_max_abs_residual": 9.662765954842628e-15,
+   "official_max_signed_abs_residual": 6.685481473152326e-09,
+   "official_eq_obj": 1.8891788798863744e-12,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 56
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 20,
+   "structure_id": "d667fd74-f81f-4b80-9741-4fb47bdea282",
+   "category": "birdhouse",
+   "n_bricks": 211,
+   "official_max_abs_residual": 3.1161704199901738e-15,
+   "official_max_signed_abs_residual": 1.0652319398767228e-09,
+   "official_eq_obj": 1.3478695225812843e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 211
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 21,
+   "structure_id": "15c212f3-bd9f-4832-8281-e12abdfa4744",
+   "category": "bookshelf",
+   "n_bricks": 89,
+   "official_max_abs_residual": 7.929181046472056e-15,
+   "official_max_signed_abs_residual": 1.8189894035458565e-12,
+   "official_eq_obj": 1.5924932280702173e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 89
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 22,
+   "structure_id": "5a8dde09-a48b-41f7-9adb-0c556bb06448",
+   "category": "bookshelf",
+   "n_bricks": 60,
+   "official_max_abs_residual": 7.575572766911909e-15,
+   "official_max_signed_abs_residual": 5.314196626861647e-09,
+   "official_eq_obj": 4.340177246737629e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 60
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 24,
+   "structure_id": "df6a1d2d-f962-4a7a-9fcc-45580a780d00",
+   "category": "bookshelf",
+   "n_bricks": 93,
+   "official_max_abs_residual": 1.3742843989162759e-14,
+   "official_max_signed_abs_residual": 6.2716744605685735e-09,
+   "official_eq_obj": 1.374521677943395e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 93
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 25,
+   "structure_id": "26d317f2-0dc9-412b-9765-d8c8f145ce79",
+   "category": "bottle",
+   "n_bricks": 94,
+   "official_max_abs_residual": 9.977999391115318e-15,
+   "official_max_signed_abs_residual": 1.6710487585487084e-11,
+   "official_eq_obj": 6.27892480337724e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 94
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 27,
+   "structure_id": "909087dc-57b6-493d-bbd6-5b5be17ec70d",
+   "category": "bottle",
+   "n_bricks": 210,
+   "official_max_abs_residual": 5.399601811077756e-15,
+   "official_max_signed_abs_residual": 2.1375520510695385e-09,
+   "official_eq_obj": 9.275428983510042e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 210
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 28,
+   "structure_id": "e46ac3fd-64ed-4183-aa99-51e7a4e0c2a7",
+   "category": "bottle",
+   "n_bricks": 104,
+   "official_max_abs_residual": 4.580040710108366e-15,
+   "official_max_signed_abs_residual": 6.091117099775087e-09,
+   "official_eq_obj": 6.202695484477255e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 104
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 29,
+   "structure_id": "29310d0d-e14d-494f-82e6-90212591946e",
+   "category": "bowl",
+   "n_bricks": 382,
+   "official_max_abs_residual": 6.730079008541852e-11,
+   "official_max_signed_abs_residual": 6.730079008541852e-11,
+   "official_eq_obj": 1.3711098621549765e-09,
+   "flips_to_stable_at_tol": 1e-10,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 382
+    },
+    "1e-12": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 31
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 32,
+   "structure_id": "ccae7fcd-147d-44fe-ac63-b71191139f1a",
+   "category": "bowl",
+   "n_bricks": 382,
+   "official_max_abs_residual": 6.730079008541852e-11,
+   "official_max_signed_abs_residual": 6.730079008541852e-11,
+   "official_eq_obj": 1.3711098621549765e-09,
+   "flips_to_stable_at_tol": 1e-10,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 382
+    },
+    "1e-12": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 31
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 33,
+   "structure_id": "1c2972b3-74be-4f8c-ac7f-c6f95889508c",
+   "category": "bus",
+   "n_bricks": 75,
+   "official_max_abs_residual": 6.214704938870835e-15,
+   "official_max_signed_abs_residual": 7.310852715688497e-10,
+   "official_eq_obj": 1.9315030650157233e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 75
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 34,
+   "structure_id": "64eb2dfd-c8f0-4039-83f8-663fc2d075ca",
+   "category": "bus",
+   "n_bricks": 39,
+   "official_max_abs_residual": 3.4742760227277107e-15,
+   "official_max_signed_abs_residual": 1.902977791518118e-14,
+   "official_eq_obj": 4.183952317560845e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 39
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 47,
+   "structure_id": "4707d09a-b5f0-4998-b29f-be492eb4a880",
+   "category": "car",
+   "n_bricks": 81,
+   "official_max_abs_residual": 5.583102656817018e-15,
+   "official_max_signed_abs_residual": 6.277355954211961e-09,
+   "official_eq_obj": 2.329366446779684e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 81
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 49,
+   "structure_id": "5df5beec-b623-4bff-a460-9fa7e879c91b",
+   "category": "car",
+   "n_bricks": 93,
+   "official_max_abs_residual": 4.640640988898113e-15,
+   "official_max_signed_abs_residual": 1.671676990568525e-11,
+   "official_eq_obj": 1.619346292558249e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 93
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 51,
+   "structure_id": "73172673-3013-45a4-831e-c28e98373735",
+   "category": "car",
+   "n_bricks": 120,
+   "official_max_abs_residual": 5.0512944914628866e-15,
+   "official_max_signed_abs_residual": 8.217844939525364e-09,
+   "official_eq_obj": 1.295930397028315e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 120
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 54,
+   "structure_id": "944fe9e5-ea87-47a8-98ac-a1d0af1b90bc",
+   "category": "car",
+   "n_bricks": 99,
+   "official_max_abs_residual": 4.908221181368148e-15,
+   "official_max_signed_abs_residual": 2.1374653334405277e-10,
+   "official_eq_obj": 2.114287217474778e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 99
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 56,
+   "structure_id": "ab5c61bb-6b1e-47f7-bd50-b0dd1034da88",
+   "category": "car",
+   "n_bricks": 55,
+   "official_max_abs_residual": 6.357933606090728e-15,
+   "official_max_signed_abs_residual": 6.274171962492236e-09,
+   "official_eq_obj": 1.8746230192979968e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 55
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 60,
+   "structure_id": "d6842383-1133-41b7-ba20-ecf37c7659f8",
+   "category": "car",
+   "n_bricks": 68,
+   "official_max_abs_residual": 4.342643962981524e-15,
+   "official_max_signed_abs_residual": 2.3740061709054434e-10,
+   "official_eq_obj": 1.149770408415472e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 68
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 69,
+   "structure_id": "2b50b0a1-7297-4fd0-9937-6d337a1e1230",
+   "category": "chair",
+   "n_bricks": 263,
+   "official_max_abs_residual": 2.4142794859112645e-15,
+   "official_max_signed_abs_residual": 8.380368733508363e-12,
+   "official_eq_obj": 3.627364564809427e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 263
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 76,
+   "structure_id": "5e8559d6-bcec-4fa3-9536-89792d5b1f6c",
+   "category": "chair",
+   "n_bricks": 140,
+   "official_max_abs_residual": 3.399602046174968e-09,
+   "official_max_signed_abs_residual": 6.203130986648375e-07,
+   "official_eq_obj": 1.2859903226216643e-06,
+   "flips_to_stable_at_tol": 1e-08,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 131
+    },
+    "1e-12": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 131
+    },
+    "1e-10": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 131
+    },
+    "1e-09": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 131
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 82,
+   "structure_id": "8901290e-f7e7-4cbe-817a-68f896054d0f",
+   "category": "chair",
+   "n_bricks": 125,
+   "official_max_abs_residual": 5.930319065469469e-16,
+   "official_max_signed_abs_residual": 1.2550018352775907e-11,
+   "official_eq_obj": 7.3302942328746e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 125
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 94,
+   "structure_id": "dc8e0aa8-3751-404f-8e03-30cc3e008935",
+   "category": "chair",
+   "n_bricks": 100,
+   "official_max_abs_residual": 9.003092248524519e-15,
+   "official_max_signed_abs_residual": 8.380228091343948e-12,
+   "official_eq_obj": 1.8048534337542024e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 100
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 103,
+   "structure_id": "2c95aae1-3263-480d-9ada-a56cbaac4a68",
+   "category": "jar",
+   "n_bricks": 166,
+   "official_max_abs_residual": 6.190390465877875e-09,
+   "official_max_signed_abs_residual": 6.205708087208953e-07,
+   "official_eq_obj": 1.1596479162219832e-06,
+   "flips_to_stable_at_tol": 1e-08,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 151
+    },
+    "1e-12": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 151
+    },
+    "1e-10": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 151
+    },
+    "1e-09": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 151
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 107,
+   "structure_id": "4369cb76-804f-4852-99a4-f024490d9952",
+   "category": "mug",
+   "n_bricks": 280,
+   "official_max_abs_residual": 3.9724995254070915e-15,
+   "official_max_signed_abs_residual": 1.6708138035804226e-11,
+   "official_eq_obj": 1.211734153352457e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 280
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 111,
+   "structure_id": "18ad726c-04b8-42e3-b28c-f6b4c37617ee",
+   "category": "piano",
+   "n_bricks": 159,
+   "official_max_abs_residual": 2.960569431480362e-15,
+   "official_max_signed_abs_residual": 4.243260728689642e-09,
+   "official_eq_obj": 3.502778364944127e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 159
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 116,
+   "structure_id": "7ed0577c-512f-4aed-ae4b-12dc0288f5df",
+   "category": "pot",
+   "n_bricks": 329,
+   "official_max_abs_residual": 1.1262291655644173e-10,
+   "official_max_signed_abs_residual": 1.1262291655644173e-10,
+   "official_eq_obj": 1.4050950241595583e-09,
+   "flips_to_stable_at_tol": 1e-09,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 329
+    },
+    "1e-12": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 37
+    },
+    "1e-10": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 2
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 117,
+   "structure_id": "ab436cab-4499-4937-9d1a-0d6cf47b0c78",
+   "category": "pot",
+   "n_bricks": 99,
+   "official_max_abs_residual": 4.743067539524412e-15,
+   "official_max_signed_abs_residual": 1.8189894035458565e-12,
+   "official_eq_obj": 2.84781194835805e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 99
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 123,
+   "structure_id": "3820dd78-387e-4074-a76c-642256030d8d",
+   "category": "sofa",
+   "n_bricks": 78,
+   "official_max_abs_residual": 8.950022959752764e-15,
+   "official_max_signed_abs_residual": 1.8189894035458565e-12,
+   "official_eq_obj": 2.6942697469020713e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 78
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 125,
+   "structure_id": "4c3f7208-7cf1-4c75-9d8c-7bf58879adc3",
+   "category": "sofa",
+   "n_bricks": 61,
+   "official_max_abs_residual": 2.511524864997874e-15,
+   "official_max_signed_abs_residual": 1.8189894035458565e-12,
+   "official_eq_obj": 1.0902292207450251e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 61
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 129,
+   "structure_id": "80e332bf-0de2-4833-8423-d53c50a978f6",
+   "category": "sofa",
+   "n_bricks": 71,
+   "official_max_abs_residual": 5.255225069861403e-15,
+   "official_max_signed_abs_residual": 4.21574263123092e-12,
+   "official_eq_obj": 1.5864687565844e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 71
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 130,
+   "structure_id": "8bcb1f5e-82c9-425e-9941-c557e82be258",
+   "category": "sofa",
+   "n_bricks": 77,
+   "official_max_abs_residual": 6.507397004243657e-15,
+   "official_max_signed_abs_residual": 1.6712125054789337e-11,
+   "official_eq_obj": 3.496429982914519e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 77
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 131,
+   "structure_id": "99cd9fb8-8567-4e30-9c1c-fe7b90bdb845",
+   "category": "sofa",
+   "n_bricks": 104,
+   "official_max_abs_residual": 3.870987275126093e-15,
+   "official_max_signed_abs_residual": 8.381205497466703e-12,
+   "official_eq_obj": 5.290707299792862e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 104
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 132,
+   "structure_id": "a7a36177-b30a-4424-b4c4-1b6e55b90a36",
+   "category": "sofa",
+   "n_bricks": 104,
+   "official_max_abs_residual": 4.3649032268718705e-15,
+   "official_max_signed_abs_residual": 1.2545748717232747e-11,
+   "official_eq_obj": 3.095123964159833e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 104
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 133,
+   "structure_id": "b733781d-b0fe-4bca-b41a-4f8873c91627",
+   "category": "sofa",
+   "n_bricks": 130,
+   "official_max_abs_residual": 4.238948978228723e-15,
+   "official_max_signed_abs_residual": 1.671018675853068e-11,
+   "official_eq_obj": 2.216576699841296e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 130
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 135,
+   "structure_id": "ca97f8fc-aa10-45ee-8315-ed04bf9e6674",
+   "category": "sofa",
+   "n_bricks": 61,
+   "official_max_abs_residual": 5.6707814020947404e-15,
+   "official_max_signed_abs_residual": 3.1747396100990795e-09,
+   "official_eq_obj": 1.881596897769811e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 61
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 136,
+   "structure_id": "d72fea96-192f-4491-a2db-98296c1e1d33",
+   "category": "sofa",
+   "n_bricks": 82,
+   "official_max_abs_residual": 6.727394571361553e-16,
+   "official_max_signed_abs_residual": 5.340246414752394e-10,
+   "official_eq_obj": 7.924660287584786e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 82
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 139,
+   "structure_id": "f8281a08-f606-4357-b3a0-45b4462597b3",
+   "category": "sofa",
+   "n_bricks": 47,
+   "official_max_abs_residual": 4.0023010720564525e-15,
+   "official_max_signed_abs_residual": 1.8189894035458565e-12,
+   "official_eq_obj": 7.362744895106593e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 47
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 141,
+   "structure_id": "05d183ea-0d51-4254-8c8a-2d17a18cbc63",
+   "category": "table",
+   "n_bricks": 141,
+   "official_max_abs_residual": 1.9995501817357812e-08,
+   "official_max_signed_abs_residual": 4.1943179287859406e-07,
+   "official_eq_obj": 6.279551196330812e-06,
+   "flips_to_stable_at_tol": 1e-07,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 111
+    },
+    "1e-12": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 111
+    },
+    "1e-10": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 111
+    },
+    "1e-09": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 111
+    },
+    "1e-08": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 111
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 166,
+   "structure_id": "97c3aafa-6e41-4376-a66e-b95677dc43a6",
+   "category": "table",
+   "n_bricks": 51,
+   "official_max_abs_residual": 6.925203503244665e-15,
+   "official_max_signed_abs_residual": 2.827081147511923e-12,
+   "official_eq_obj": 5.650919293008407e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 51
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 167,
+   "structure_id": "9b78613e-718a-4def-8590-36e0443bc79f",
+   "category": "table",
+   "n_bricks": 198,
+   "official_max_abs_residual": 4.376186695848482e-16,
+   "official_max_signed_abs_residual": 8.629726411524081e-10,
+   "official_eq_obj": 9.34834827130211e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 198
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 170,
+   "structure_id": "ac0c8328-466a-4c97-89b6-c44eef1f1535",
+   "category": "table",
+   "n_bricks": 143,
+   "official_max_abs_residual": 4.110702044571063e-15,
+   "official_max_signed_abs_residual": 2.274510231033021e-09,
+   "official_eq_obj": 2.5415307272902646e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 143
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 185,
+   "structure_id": "5c58e565-2010-4c41-a61c-09718c4451db",
+   "category": "tower",
+   "n_bricks": 69,
+   "official_max_abs_residual": 1.1676527752756289e-17,
+   "official_max_signed_abs_residual": 1.1676527752756289e-17,
+   "official_eq_obj": 1.4460019786499442e-16,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 69
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 186,
+   "structure_id": "a1bb04e0-a915-41ef-879a-eb87ebf8a04a",
+   "category": "tower",
+   "n_bricks": 98,
+   "official_max_abs_residual": 6.760770798820189e-15,
+   "official_max_signed_abs_residual": 1.6712587522026822e-11,
+   "official_eq_obj": 2.895777618261752e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 98
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 187,
+   "structure_id": "eee3e996-d399-4cf0-9b85-5c6033a37544",
+   "category": "tower",
+   "n_bricks": 88,
+   "official_max_abs_residual": 6.812382391232632e-15,
+   "official_max_signed_abs_residual": 6.416305417602387e-10,
+   "official_eq_obj": 1.3890447310492132e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 88
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 188,
+   "structure_id": "170459dc-1c3b-4788-ae1f-01afc0978b2d",
+   "category": "train",
+   "n_bricks": 136,
+   "official_max_abs_residual": 3.584504977004458e-15,
+   "official_max_signed_abs_residual": 1.2546511406977914e-11,
+   "official_eq_obj": 3.35809046644521e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 136
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 189,
+   "structure_id": "58b45072-9460-46a8-abe5-76c760e88ead",
+   "category": "train",
+   "n_bricks": 87,
+   "official_max_abs_residual": 5.260094844915802e-15,
+   "official_max_signed_abs_residual": 6.114797525786157e-09,
+   "official_eq_obj": 1.7163860342918468e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 87
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 191,
+   "structure_id": "dd68babf-1531-4178-b305-aa23d6595406",
+   "category": "train",
+   "n_bricks": 81,
+   "official_max_abs_residual": 7.014091601355729e-15,
+   "official_max_signed_abs_residual": 1.2546059490799139e-11,
+   "official_eq_obj": 2.218582941378453e-14,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": false,
+   "tol0_solver_verdict": null,
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 81
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 193,
+   "structure_id": "378a857e-336c-4985-8e9a-0c1f99a0185b",
+   "category": "vessel",
+   "n_bricks": 45,
+   "official_max_abs_residual": 1.0622107417068879e-14,
+   "official_max_signed_abs_residual": 6.273214175257263e-09,
+   "official_eq_obj": 1.2884150744072348e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 45
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 194,
+   "structure_id": "5024cccc-c2cb-4983-ae7c-8f7f79453c53",
+   "category": "vessel",
+   "n_bricks": 54,
+   "official_max_abs_residual": 1.0746343947613893e-14,
+   "official_max_signed_abs_residual": 8.20835150783753e-09,
+   "official_eq_obj": 2.0451061367037212e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 54
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 196,
+   "structure_id": "8c64635f-d050-4617-9ab3-3e51125dbd3b",
+   "category": "vessel",
+   "n_bricks": 37,
+   "official_max_abs_residual": 9.991858283364162e-15,
+   "official_max_signed_abs_residual": 5.377228589277205e-10,
+   "official_eq_obj": 1.6590502962928073e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 37
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 198,
+   "structure_id": "bf52359b-d219-4a55-b8eb-6b369de0f413",
+   "category": "vessel",
+   "n_bricks": 38,
+   "official_max_abs_residual": 2.2033687446592262e-14,
+   "official_max_signed_abs_residual": 6.123632108248353e-09,
+   "official_eq_obj": 1.4556505318211916e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 38
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  },
+  {
+   "idx": 199,
+   "structure_id": "da75ac81-96e4-4718-b59d-4486dfc7ba4b",
+   "category": "vessel",
+   "n_bricks": 56,
+   "official_max_abs_residual": 1.0284027367806475e-14,
+   "official_max_signed_abs_residual": 3.9269091211894905e-09,
+   "official_eq_obj": 3.984094464843514e-13,
+   "flips_to_stable_at_tol": 1e-12,
+   "tol0_solver_replicated": true,
+   "tol0_solver_verdict": "UNSTABLE",
+   "sweep_from_residuals": {
+    "0": {
+     "verdict": "UNSTABLE",
+     "n_bricks_above_tol": 56
+    },
+    "1e-12": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-10": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-09": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-08": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-07": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-06": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "1e-05": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    },
+    "0.0001": {
+     "verdict": "STABLE",
+     "n_bricks_above_tol": 0
+    }
+   }
+  }
+ ]
+}

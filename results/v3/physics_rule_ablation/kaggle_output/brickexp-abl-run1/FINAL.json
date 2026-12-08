@@ -1,0 +1,43 @@
+{
+ "coverage_runs": 8,
+ "expected_runs": 18,
+ "missing": [
+  "eval_ruleab_ep1_B50_nosup_s1.jsonl",
+  "eval_ruleab_ep5_B0_s1.jsonl",
+  "eval_ruleab_ep5_B50_sup_s1.jsonl",
+  "eval_ruleab_ep5_B50_nosup_s1.jsonl",
+  "eval_ruleab_ep1_B0_s2.jsonl",
+  "eval_ruleab_ep1_B50_sup_s2.jsonl",
+  "eval_ruleab_ep1_B50_nosup_s2.jsonl",
+  "eval_ruleab_ep5_B0_s2.jsonl",
+  "eval_ruleab_ep5_B50_sup_s2.jsonl",
+  "eval_ruleab_ep5_B50_nosup_s2.jsonl"
+ ],
+ "wall_min": 100.6,
+ "outputs": 8,
+ "config": {
+  "stage": "all",
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "ckpt_snap": {
+   "ep1": "snap_237",
+   "ep5": "snap_1185"
+  },
+  "conds": [
+   "B0",
+   "B50_sup",
+   "B50_nosup"
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "smoke_limit": 5,
+  "n_prompts": 30,
+  "budget": 50,
+  "eval_jsonl": "data/splits/p4_val30.jsonl",
+  "dataset": "lucasshuohan/brickexp-rule-ablation",
+  "gpu_budget_min": 110,
+  "root_hint": "/kaggle/input/datasets/lucasshuohan/brickexp-rule-ablation"
+ }
+}

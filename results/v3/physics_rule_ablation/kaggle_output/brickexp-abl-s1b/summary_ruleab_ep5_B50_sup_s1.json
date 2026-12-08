@@ -1,0 +1,11 @@
+{
+ "tag": "ruleab_ep5_B50_sup_s1",
+ "arm": "budget",
+ "n": 30,
+ "ok": 9,
+ "ends": {
+  "eos": 30
+ },
+ "gpu_seconds": 286.0781104564667,
+ "tokens": 66505
+}

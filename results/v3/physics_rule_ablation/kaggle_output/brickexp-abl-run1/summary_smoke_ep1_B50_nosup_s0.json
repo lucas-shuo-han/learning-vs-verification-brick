@@ -1,0 +1,12 @@
+{
+ "tag": "smoke_ep1_B50_nosup_s0",
+ "arm": "budget",
+ "n": 5,
+ "ok": 0,
+ "ends": {
+  "max_bricks": 3,
+  "eos": 2
+ },
+ "gpu_seconds": 273.2606883049011,
+ "tokens": 19786
+}

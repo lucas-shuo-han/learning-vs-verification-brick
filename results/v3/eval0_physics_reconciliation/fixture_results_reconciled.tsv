@@ -1,0 +1,17 @@
+id	family	probe	n_bricks	expected	legacy_direct_official	legacy_tol0	legacy_brick_structure_is_stable	patched_numerical_no_precheck	p_frozen_verdict	p_frozen_reason	p_frozen_status	p_frozen_max_score	connectivity_verdict	p_frozen_reading
+F01_single_ground_brick	baseline	False	1	STABLE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.0	STABLE	invariant_ok
+F02_vertical_stack_3	baseline	False	3	STABLE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.0	STABLE	invariant_ok
+F03_floating_single	no_contact	False	1	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	optimal_solved	OPTIMAL	1.0	UNSTABLE	invariant_ok
+F04_floating_pair	no_contact	False	2	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	optimal_solved	OPTIMAL	1.0	UNSTABLE	invariant_ok
+F05_single_stud_contact	tipping	True	2	PROBE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.1080000000000001	STABLE	glue_allowed
+F06_half_overhang	tipping	True	3	PROBE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.00539999999999996	STABLE	glue_allowed
+F07_table_2layer_top	table	True	30	PROBE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.011699999999999933	STABLE	glue_allowed
+F08_table_disconnected_top	table	False	8	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	optimal_solved	OPTIMAL	1.0	UNSTABLE	invariant_ok
+F09_connected_unsupported_span	span	True	9	PROBE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	optimal_solved	OPTIMAL	1.0	UNSTABLE	rigid_no_glue
+F10_l_arm_6high	span	True	7	PROBE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.011362500000000053	STABLE	glue_allowed
+F11_tall_1x1_column_20	capacity	False	20	STABLE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.0	STABLE	invariant_ok
+F12_edge_contact_only	no_contact	False	2	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	UNSTABLE	optimal_solved	OPTIMAL	1.0	UNSTABLE	invariant_ok
+F13_empty	degenerate	True	0	INDETERMINATE	INDETERMINATE	INDETERMINATE	STABLE	INDETERMINATE	INDETERMINATE	empty_input	None	None	None	invariant_ok
+F14_overlapping_pair	degenerate	True	2	INDETERMINATE	STABLE	STABLE	UNSTABLE	STABLE	INDETERMINATE	collision_brick_1	None	None	UNSTABLE	invariant_ok
+F15_prefix_table_legs_only	table_prefix	False	12	STABLE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.0	STABLE	invariant_ok
+F16_prefix_table_one_top_brick	table_prefix	True	13	PROBE	STABLE	STABLE	STABLE	STABLE	STABLE	optimal_solved	OPTIMAL	0.0010799999999999699	STABLE	glue_allowed

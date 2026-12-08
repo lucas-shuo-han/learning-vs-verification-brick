@@ -1,0 +1,12 @@
+{
+ "tag": "ruleab_ep5_B50_nosup_s1",
+ "arm": "budget",
+ "n": 30,
+ "ok": 4,
+ "ends": {
+  "eos": 29,
+  "max_bricks": 1
+ },
+ "gpu_seconds": 410.0950231552124,
+ "tokens": 63707
+}

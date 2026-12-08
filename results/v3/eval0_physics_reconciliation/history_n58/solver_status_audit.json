@@ -1,0 +1,12 @@
+{
+ "counts": {
+  "official": {
+   "OPTIMAL": 200
+  },
+  "patched": {
+   "OPTIMAL": 200
+  }
+ },
+ "non_optimal": [],
+ "note": "a non-OPTIMAL status is INDETERMINATE by protocol, never STABLE"
+}

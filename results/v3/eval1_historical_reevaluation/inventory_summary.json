@@ -1,0 +1,210 @@
+{
+  "total_observations": 3940,
+  "tier1_mandatory_observations": 1139,
+  "tier2_additional_observations": 2801,
+  "total_valid_geom_observations": 1669,
+  "total_precheck_indeterminate_observations": 2271,
+  "unique_valid_geometries_total": 1214,
+  "unique_valid_geometries_tier1": 423,
+  "unique_valid_geometries_tier2_only": 791,
+  "unique_invalid_text_hashes": 2075,
+  "canonical_hash_matches_raw_among_valid": 1669,
+  "by_source": {
+    "Ablation": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 540,
+      "n_valid_geom": 220,
+      "n_precheck_indeterminate": 320,
+      "n_unique_valid_geom": 213,
+      "precheck_breakdown": {
+        "valid_geom": 220,
+        "collision": 298,
+        "format_error": 10,
+        "unsupported_dimensions": 1,
+        "out_of_bounds": 11
+      },
+      "n_with_render_png": 0
+    },
+    "BC002B_full": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 175,
+      "n_valid_geom": 13,
+      "n_precheck_indeterminate": 162,
+      "n_unique_valid_geom": 13,
+      "precheck_breakdown": {
+        "collision": 144,
+        "format_error": 7,
+        "out_of_bounds": 11,
+        "valid_geom": 13
+      },
+      "n_with_render_png": 175
+    },
+    "BC002B_prefix": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 175,
+      "n_valid_geom": 175,
+      "n_precheck_indeterminate": 0,
+      "n_unique_valid_geom": 168,
+      "precheck_breakdown": {
+        "valid_geom": 175
+      },
+      "n_with_render_png": 175
+    },
+    "BC002_stop": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 175,
+      "n_valid_geom": 175,
+      "n_precheck_indeterminate": 0,
+      "n_unique_valid_geom": 168,
+      "precheck_breakdown": {
+        "valid_geom": 175
+      },
+      "n_with_render_png": 0
+    },
+    "BC003_full": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 20,
+      "n_valid_geom": 1,
+      "n_precheck_indeterminate": 19,
+      "n_unique_valid_geom": 1,
+      "precheck_breakdown": {
+        "valid_geom": 1,
+        "collision": 18,
+        "format_error": 1
+      },
+      "n_with_render_png": 20
+    },
+    "BC003_prefix": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 20,
+      "n_valid_geom": 20,
+      "n_precheck_indeterminate": 0,
+      "n_unique_valid_geom": 20,
+      "precheck_breakdown": {
+        "valid_geom": 20
+      },
+      "n_with_render_png": 20
+    },
+    "SR001_case1": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 1,
+      "n_valid_geom": 1,
+      "n_precheck_indeterminate": 0,
+      "n_unique_valid_geom": 1,
+      "precheck_breakdown": {
+        "valid_geom": 1
+      },
+      "n_with_render_png": 0
+    },
+    "SR001_demo": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 13,
+      "n_valid_geom": 13,
+      "n_precheck_indeterminate": 0,
+      "n_unique_valid_geom": 10,
+      "precheck_breakdown": {
+        "valid_geom": 13
+      },
+      "n_with_render_png": 13
+    },
+    "SR001_ref20": {
+      "tier": "Tier1_Mandatory",
+      "n_obs": 20,
+      "n_valid_geom": 20,
+      "n_precheck_indeterminate": 0,
+      "n_unique_valid_geom": 20,
+      "precheck_breakdown": {
+        "valid_geom": 20
+      },
+      "n_with_render_png": 0
+    },
+    "V2_e90_r32t": {
+      "tier": "Tier2_Additional",
+      "n_obs": 270,
+      "n_valid_geom": 270,
+      "n_precheck_indeterminate": 0,
+      "n_unique_valid_geom": 268,
+      "precheck_breakdown": {
+        "valid_geom": 270
+      },
+      "n_with_render_png": 0
+    },
+    "V3_M1": {
+      "tier": "Tier2_Additional",
+      "n_obs": 2160,
+      "n_valid_geom": 660,
+      "n_precheck_indeterminate": 1500,
+      "n_unique_valid_geom": 489,
+      "precheck_breakdown": {
+        "valid_geom": 660,
+        "collision": 1437,
+        "unsupported_dimensions": 21,
+        "format_error": 33,
+        "out_of_bounds": 9
+      },
+      "n_with_render_png": 2160
+    },
+    "V3_M2": {
+      "tier": "Tier2_Additional",
+      "n_obs": 252,
+      "n_valid_geom": 64,
+      "n_precheck_indeterminate": 188,
+      "n_unique_valid_geom": 64,
+      "precheck_breakdown": {
+        "collision": 186,
+        "valid_geom": 64,
+        "unsupported_dimensions": 1,
+        "out_of_bounds": 1
+      },
+      "n_with_render_png": 252
+    },
+    "V3_smoke": {
+      "tier": "Tier2_Additional",
+      "n_obs": 29,
+      "n_valid_geom": 8,
+      "n_precheck_indeterminate": 21,
+      "n_unique_valid_geom": 7,
+      "precheck_breakdown": {
+        "valid_geom": 8,
+        "collision": 19,
+        "format_error": 2
+      },
+      "n_with_render_png": 0
+    },
+    "ref_brickgpt": {
+      "tier": "Tier2_Additional",
+      "n_obs": 90,
+      "n_valid_geom": 29,
+      "n_precheck_indeterminate": 61,
+      "n_unique_valid_geom": 29,
+      "precheck_breakdown": {
+        "collision": 48,
+        "valid_geom": 29,
+        "format_error": 13
+      },
+      "n_with_render_png": 0
+    }
+  },
+  "overlap_summary": {
+    "BC002B_prefix_and_BC002B_full": 0,
+    "BC002B_prefix_and_Ablation": 0,
+    "BC002B_full_and_Ablation": 13,
+    "BC002B_prefix_and_BC002_stop": 156,
+    "BC003_and_BC002B_union": 21,
+    "V3_M1_and_V2_e90_r32t": 63,
+    "SR001_demo_and_other_tier1": 0,
+    "canonical_equal_in_abl_without_clip_mismatch_check": "All valid canonical hashes match BrickStructure.to_txt() order"
+  },
+  "bc003_blinding_status": {
+    "total_pairs": 20,
+    "decoded_pairs": "P01..P09 (9 pairs, human notes from BC003_OBSERVED_DECODED.tsv)",
+    "blind_undecoded_pairs": "P10..P20 (11 pairs, strictly UN-DECODED / blind; not read or fabricated)"
+  },
+  "excluded_sources": [
+    "results/v2/p4/eval_st1_* (train split self-training runs, 1,535 rows, out-of-scope)",
+    "results/v2/p4/eval_dev30_* and eval_val30_* and summary_smoke* (superseded V2 development runs)",
+    "results/v2/p3/*, results/v2/d1/*, results/v2/st1/*, results/v3/data_audit/* (out-of-scope V2/data-audit runs)",
+    "results/v3/bc002_fallback_audit/stop_gurobi.json 180 B=0 rows (empty prefix_n=0)",
+    "results/ref_brickgpt/runs/ref_brickgpt_b0_connectivity.jsonl (exact duplicate of .gurobi.jsonl prior to Gurobi annotation)"
+  ]
+}

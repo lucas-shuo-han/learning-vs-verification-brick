@@ -1,0 +1,84 @@
+{
+ "counts": {
+  "official": {
+   "OPTIMAL": 200
+  },
+  "patched": {
+   "OPTIMAL": 200
+  }
+ },
+ "non_optimal": [],
+ "note": "INFEASIBLE (3) -> UNSTABLE (certified infeasible); all other non-OPTIMAL statuses (NUMERIC, ITERATION_LIMIT, TIME_LIMIT, UNBOUNDED, etc.) -> INDETERMINATE, never STABLE.",
+ "total_reference_solves": 400,
+ "fixture_solves_optimal": {
+  "official": 15,
+  "patched": 15,
+  "note": "F13_empty excluded pre-solve"
+ },
+ "three_state_protocol_mapping": {
+  "OPTIMAL (2)": "Evaluate physical constraints -> STABLE if scores.max() < 1 else UNSTABLE",
+  "INFEASIBLE (3)": "UNSTABLE (certified infeasible)",
+  "INF_OR_UNBD (4)": "INDETERMINATE unless disambiguated via DualReductions=0 to INFEASIBLE",
+  "UNBOUNDED (5)": "INDETERMINATE + formulation_defect flag (never STABLE)",
+  "ITERATION_LIMIT (7)": "INDETERMINATE unless valid certificate establishes otherwise",
+  "TIME_LIMIT (9)": "INDETERMINATE unless valid certificate establishes otherwise",
+  "INTERRUPTED (11)": "INDETERMINATE",
+  "NUMERIC (12)": "INDETERMINATE unless valid certificate establishes otherwise",
+  "SUBOPTIMAL (13) / other non-OPTIMAL": "INDETERMINATE",
+  "invalid_geometry (empty/format/dims/oob/collision)": "INDETERMINATE (rejected pre-solve)"
+ },
+ "three_state_verification_summary": {
+  "real_iteration_limit_verified": {
+   "p_frozen_result": {
+    "verdict": "INDETERMINATE",
+    "reason": "solver_non_optimal_ITERATION_LIMIT",
+    "status": 7,
+    "status_name": "ITERATION_LIMIT",
+    "error": "Gurobi status 7",
+    "impl": "p_frozen(tol=1e-06)",
+    "tol": 1e-06
+   },
+   "vendor_status_code": 7,
+   "vendor_status_name": "ITERATION_LIMIT",
+   "vendor_returned_all_ones": true,
+   "vendor_downstream_first_unstable_brick_idx": 0,
+   "vendor_downstream_remaining_bricks_after_rollback": 0
+  },
+  "real_time_limit_verified": {
+   "verdict": "INDETERMINATE",
+   "reason": "solver_non_optimal_TIME_LIMIT",
+   "status": 9,
+   "status_name": "TIME_LIMIT",
+   "error": "Gurobi status 9",
+   "impl": "p_frozen(tol=1e-06)",
+   "tol": 1e-06
+  },
+  "status_injection_all_passed": true,
+  "invalid_geometry_all_passed": true,
+  "code_audit_findings": {
+   "vendor_stability_analysis.py": {
+    "lines_472_474": "Returns np.ones(world_dim) for ALL model.Status != OPTIMAL without distinguishing INFEASIBLE, INF_OR_UNBD, UNBOUNDED, ITERATION_LIMIT, TIME_LIMIT, NUMERIC.",
+    "downstream_brickgpt.py_lines_365_375": "np.ones causes scores[brick.slice] >= 1 at brick index 0, truncating bricks[:0] (wiping entire structure) and consuming one max_regenerations budget.",
+    "brick_structure.py_lines_197_204": "BrickStructure.stability_scores() raises ValueError on collisions and out-of-bounds, but BrickStructure([]) returns np.zeros -> is_stable() == True for empty structure."
+   },
+   "brickexp_stability_patched.py": {
+    "lines_497_499": "Raises RuntimeError(f\"Gurobi status {model.Status}\") for any non-OPTIMAL status; line 499 np.ones fallback is unreachable dead code.",
+    "distinction_gap": "Does not distinguish certified INFEASIBLE (3) from NUMERIC (12)/ITERATION_LIMIT (7)/TIME_LIMIT (9)/UNBOUNDED (5) by itself; callers must inspect status."
+   },
+   "brickexp_checker.py": {
+    "lines_132_135": "Uses grb_params={\"NumericFocus\": 3} and time_limit=120 by default (differs from FROZEN_PROTOCOL defaults grb_params={}, time_limit=None).",
+    "lines_147_168": "Rejects format, out_of_bounds, collision, and floating BEFORE calling Gurobi.",
+    "lines_176_178": "Catches all Exceptions from gurobi_scores and returns failure=\"checker_error\" (does not classify INFEASIBLE as unstable)."
+   },
+   "eval0_lib.py": {
+    "line_109_bug": "run_official sets INDETERMINATE only for status in (7, 9, 11, 12), which misclassifies UNBOUNDED (5) and other non-optimal codes (1, 6, 8, 10, 13, etc.) as UNSTABLE.",
+    "line_139_143_gap": "run_patched maps all Exceptions (including status 3 INFEASIBLE) to INDETERMINATE.",
+    "precheck_gap": "run_official and run_patched call stability_score() directly without collision/bounds/empty prechecks, causing F14_overlapping_pair to return STABLE in fixture_results.tsv."
+   },
+   "t1_fixtures.py": {
+    "F13_empty_bug": "Special-cases empty structure without setting official_tol0, causing agreement=DISAGREE in fixture_results.tsv despite both official and patched returning INDETERMINATE.",
+    "F14_overlapping_pair_bug": "Calls diagnose() without prechecking collisions, producing official=STABLE, patched=STABLE, matches_reading=invariant_FAIL in fixture_results.tsv."
+   }
+  }
+ }
+}

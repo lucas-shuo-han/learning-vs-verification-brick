@@ -1,0 +1,13 @@
+{
+ "tag": "ruleab_ep1_B50_sup_s2",
+ "arm": "budget",
+ "n": 30,
+ "ok": 13,
+ "ends": {
+  "length": 1,
+  "eos": 28,
+  "max_bricks": 1
+ },
+ "gpu_seconds": 619.7271347045898,
+ "tokens": 83633
+}

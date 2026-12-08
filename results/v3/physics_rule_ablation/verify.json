@@ -1,0 +1,270 @@
+{
+ "slug": "brickexp-abl-run1",
+ "n_eval_files": 18,
+ "expected_files": 18,
+ "outputs": 540,
+ "expected_outputs": 540,
+ "missing_files": [],
+ "extra_files": [],
+ "rows_per_file_bad": {},
+ "outputs_with_empty_text": 0,
+ "smoke_gate": {
+  "n_smoke_files": 6,
+  "smoke_rows": 30,
+  "problems": []
+ },
+ "batches": [
+  "brickexp-abl-run1",
+  "brickexp-abl-s1b",
+  "brickexp-abl-s2"
+ ],
+ "final_json": {
+  "brickexp-abl-run1": {
+   "coverage_runs": 8,
+   "expected_runs": 18,
+   "missing": [
+    "eval_ruleab_ep1_B50_nosup_s1.jsonl",
+    "eval_ruleab_ep5_B0_s1.jsonl",
+    "eval_ruleab_ep5_B50_sup_s1.jsonl",
+    "eval_ruleab_ep5_B50_nosup_s1.jsonl",
+    "eval_ruleab_ep1_B0_s2.jsonl",
+    "eval_ruleab_ep1_B50_sup_s2.jsonl",
+    "eval_ruleab_ep1_B50_nosup_s2.jsonl",
+    "eval_ruleab_ep5_B0_s2.jsonl",
+    "eval_ruleab_ep5_B50_sup_s2.jsonl",
+    "eval_ruleab_ep5_B50_nosup_s2.jsonl"
+   ],
+   "wall_min": 100.6,
+   "outputs": 8,
+   "config": {
+    "stage": "all",
+    "base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "ckpt_snap": {
+     "ep1": "snap_237",
+     "ep5": "snap_1185"
+    },
+    "conds": [
+     "B0",
+     "B50_sup",
+     "B50_nosup"
+    ],
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "smoke_limit": 5,
+    "n_prompts": 30,
+    "budget": 50,
+    "eval_jsonl": "data/splits/p4_val30.jsonl",
+    "dataset": "lucasshuohan/brickexp-rule-ablation",
+    "gpu_budget_min": 110,
+    "root_hint": "/kaggle/input/datasets/lucasshuohan/brickexp-rule-ablation"
+   }
+  },
+  "brickexp-abl-s1b": {
+   "batch_runs": [
+    "ruleab_ep1_B50_nosup_s1",
+    "ruleab_ep5_B0_s1",
+    "ruleab_ep5_B50_sup_s1",
+    "ruleab_ep5_B50_nosup_s1"
+   ],
+   "batch_completed": 4,
+   "batch_gate_problems": [],
+   "coverage_runs": 4,
+   "expected_runs": 18,
+   "missing": [
+    "ruleab_ep1_B0_s0",
+    "ruleab_ep1_B0_s1",
+    "ruleab_ep1_B0_s2",
+    "ruleab_ep1_B50_sup_s0",
+    "ruleab_ep1_B50_sup_s1",
+    "ruleab_ep1_B50_sup_s2",
+    "ruleab_ep1_B50_nosup_s0",
+    "ruleab_ep1_B50_nosup_s2",
+    "ruleab_ep5_B0_s0",
+    "ruleab_ep5_B0_s2",
+    "ruleab_ep5_B50_sup_s0",
+    "ruleab_ep5_B50_sup_s2",
+    "ruleab_ep5_B50_nosup_s0",
+    "ruleab_ep5_B50_nosup_s2"
+   ],
+   "wall_min": 45.7,
+   "gpu_seconds": 1717.7,
+   "outputs": 4,
+   "config": {
+    "batch": "s1",
+    "runs": [
+     [
+      "ep1",
+      1,
+      "B50_nosup"
+     ],
+     [
+      "ep5",
+      1,
+      "B0"
+     ],
+     [
+      "ep5",
+      1,
+      "B50_sup"
+     ],
+     [
+      "ep5",
+      1,
+      "B50_nosup"
+     ]
+    ],
+    "base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "ckpt_snap": {
+     "ep1": "snap_237",
+     "ep5": "snap_1185"
+    },
+    "conds": [
+     "B0",
+     "B50_sup",
+     "B50_nosup"
+    ],
+    "expected_seeds": [
+     0,
+     1,
+     2
+    ],
+    "n_prompts": 30,
+    "budget": 50,
+    "eval_jsonl": "data/splits/p4_val30.jsonl",
+    "dataset": "lucasshuohan/brickexp-rule-ablation",
+    "gpu_budget_min": 100,
+    "root_hint": "/kaggle/input/datasets/lucasshuohan/brickexp-rule-ablation"
+   }
+  },
+  "brickexp-abl-s2": {
+   "batch_runs": [
+    "ruleab_ep1_B0_s2",
+    "ruleab_ep1_B50_sup_s2",
+    "ruleab_ep1_B50_nosup_s2",
+    "ruleab_ep5_B0_s2",
+    "ruleab_ep5_B50_sup_s2",
+    "ruleab_ep5_B50_nosup_s2"
+   ],
+   "batch_completed": 6,
+   "batch_gate_problems": [],
+   "coverage_runs": 6,
+   "expected_runs": 18,
+   "missing": [
+    "ruleab_ep1_B0_s0",
+    "ruleab_ep1_B0_s1",
+    "ruleab_ep1_B50_sup_s0",
+    "ruleab_ep1_B50_sup_s1",
+    "ruleab_ep1_B50_nosup_s0",
+    "ruleab_ep1_B50_nosup_s1",
+    "ruleab_ep5_B0_s0",
+    "ruleab_ep5_B0_s1",
+    "ruleab_ep5_B50_sup_s0",
+    "ruleab_ep5_B50_sup_s1",
+    "ruleab_ep5_B50_nosup_s0",
+    "ruleab_ep5_B50_nosup_s1"
+   ],
+   "wall_min": 61.5,
+   "gpu_seconds": 2654.8,
+   "outputs": 6,
+   "config": {
+    "batch": "s2",
+    "runs": [
+     [
+      "ep1",
+      2,
+      "B0"
+     ],
+     [
+      "ep1",
+      2,
+      "B50_sup"
+     ],
+     [
+      "ep1",
+      2,
+      "B50_nosup"
+     ],
+     [
+      "ep5",
+      2,
+      "B0"
+     ],
+     [
+      "ep5",
+      2,
+      "B50_sup"
+     ],
+     [
+      "ep5",
+      2,
+      "B50_nosup"
+     ]
+    ],
+    "base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "ckpt_snap": {
+     "ep1": "snap_237",
+     "ep5": "snap_1185"
+    },
+    "conds": [
+     "B0",
+     "B50_sup",
+     "B50_nosup"
+    ],
+    "expected_seeds": [
+     0,
+     1,
+     2
+    ],
+    "n_prompts": 30,
+    "budget": 50,
+    "eval_jsonl": "data/splits/p4_val30.jsonl",
+    "dataset": "lucasshuohan/brickexp-rule-ablation",
+    "gpu_budget_min": 110,
+    "root_hint": "/kaggle/input/datasets/lucasshuohan/brickexp-rule-ablation"
+   }
+  }
+ },
+ "error_txt": "",
+ "stopped_budget": "[brickexp-abl-run1] stopping on budget: 101 min elapsed, next run ~12.3 min, budget 110 min; 10 runs pending: ['ep1/B50_nosup/s1', 'ep5/B0/s1', 'ep5/B50_sup/s1', 'ep5/B50_nosup/s1', 'ep1/B0/s2', 'ep1/B50_sup/s2', 'ep1/B50_nosup/s2', 'ep5/B0/s2', 'ep5/B50_sup/s2', 'ep5/B50_nosup/s2']\n",
+ "cells": {
+  "ep1|B0": [
+   0,
+   1,
+   2
+  ],
+  "ep1|B50_nosup": [
+   0,
+   1,
+   2
+  ],
+  "ep1|B50_sup": [
+   0,
+   1,
+   2
+  ],
+  "ep5|B0": [
+   0,
+   1,
+   2
+  ],
+  "ep5|B50_nosup": [
+   0,
+   1,
+   2
+  ],
+  "ep5|B50_sup": [
+   0,
+   1,
+   2
+  ]
+ },
+ "seeds_with_complete_design": [
+  0,
+  1,
+  2
+ ],
+ "n_structures": 540
+}

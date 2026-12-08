@@ -1,0 +1,1493 @@
+{
+ "c1": [
+  {
+   "id": "C1-1",
+   "why": "S=1 的完整成功 / 砖数不膨胀",
+   "ckpt": "ep1",
+   "seed": 2,
+   "prompt": "277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+   "label": "vessel",
+   "caption": "Rectangular vessel with a raised central section.",
+   "ref_bricks": 51,
+   "bucket": "small",
+   "image": "img_pairs/C1-1.png",
+   "sup": {
+    "tag": "eval_ruleab_ep1_B50_sup_s2",
+    "key": "eval_ruleab_ep1_B50_sup_s2|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+    "V": 1,
+    "S": 1,
+    "J": 1,
+    "end": "eos",
+    "n_bricks": 23,
+    "checks": 28,
+    "rej": 5,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "vessel",
+    "margin": 0.0044,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "vessel",
+    "top2": "tower"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep1_B50_nosup_s2",
+    "key": "eval_ruleab_ep1_B50_nosup_s2|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 168,
+    "checks": 178,
+    "rej": 10,
+    "fallback": "None",
+    "gurobi": "floating",
+    "clip_top1": "tower",
+    "margin": 0.0217,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "tower",
+    "top2": "bookshelf"
+   },
+   "fork": {
+    "k": 21,
+    "n_sup": 23,
+    "n_nosup": 168,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 25,
+    "seed_shared": 25,
+    "seed_total": 28,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x4 (2,16,2)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "1x1 (2,19,2)",
+      "res": "unsupported"
+     },
+     {
+      "try": 2,
+      "cand": "1x1 (2,19,2)",
+      "res": "unsupported"
+     },
+     {
+      "try": 3,
+      "cand": "2x6 (1,14,2)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x4 (2,16,2)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 23,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 168,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 4,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 31,
+    "gurobi": "floating",
+    "gurobi_first_bad": 23
+   },
+   "rej_sup": {
+    "ok": 23,
+    "collision": 2,
+    "unsupported": 3
+   },
+   "rej_nosup": {
+    "ok": 168,
+    "collision": 10
+   }
+  },
+  {
+   "id": "C1-2",
+   "why": "共享前缀最长 / 预算耗尽后自由补全",
+   "ckpt": "ep1",
+   "seed": 1,
+   "prompt": "5522effc-a64c-415b-983f-e526b58af3d1",
+   "label": "chair",
+   "caption": "Compact chair with vertical backrest and square seat.",
+   "ref_bricks": 126,
+   "bucket": "large",
+   "image": "img_pairs/C1-2.png",
+   "sup": {
+    "tag": "eval_ruleab_ep1_B50_sup_s1",
+    "key": "eval_ruleab_ep1_B50_sup_s1|5522effc-a64c-415b-983f-e526b58af3d1",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 108,
+    "checks": 110,
+    "rej": 2,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "tower",
+    "margin": 0.0382,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "tower",
+    "top2": "bookshelf"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep1_B50_nosup_s1",
+    "key": "eval_ruleab_ep1_B50_nosup_s1|5522effc-a64c-415b-983f-e526b58af3d1",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 206,
+    "checks": 231,
+    "rej": 50,
+    "fallback": "budget_exhausted",
+    "gurobi": "collision",
+    "clip_top1": "table",
+    "margin": 0.0487,
+    "fb": "budget_exhausted",
+    "free": 25,
+    "fallback_step": "181",
+    "top1": "table",
+    "top2": "bench"
+   },
+   "fork": {
+    "k": 90,
+    "n_sup": 108,
+    "n_nosup": 181,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 109,
+    "seed_shared": 109,
+    "seed_total": 110,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (17,19,15)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "1x2 (16,18,15)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (17,19,15)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 108,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 206,
+    "n_oob": 0,
+    "n_collision": 11,
+    "n_floating": 24,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 24,
+    "gurobi": "collision",
+    "gurobi_first_bad": 188
+   },
+   "rej_sup": {
+    "ok": 108,
+    "collision": 1,
+    "unsupported": 1
+   },
+   "rej_nosup": {
+    "ok": 181,
+    "collision": 49,
+    "out_of_bounds": 1
+   }
+  },
+  {
+   "id": "C1-3",
+   "why": "砖数爆炸 / 悬空砖最多",
+   "ckpt": "ep1",
+   "seed": 1,
+   "prompt": "27710842-bd30-42db-a640-2e5466f9aa22",
+   "label": "piano",
+   "caption": "A rectangular piano with a flat top and uniform sides.",
+   "ref_bricks": 28,
+   "bucket": "small",
+   "image": "img_pairs/C1-3.png",
+   "sup": {
+    "tag": "eval_ruleab_ep1_B50_sup_s1",
+    "key": "eval_ruleab_ep1_B50_sup_s1|27710842-bd30-42db-a640-2e5466f9aa22",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 390,
+    "checks": 436,
+    "rej": 46,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "tower",
+    "margin": 0.0314,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "tower",
+    "top2": "bookshelf"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep1_B50_nosup_s1",
+    "key": "eval_ruleab_ep1_B50_nosup_s1|27710842-bd30-42db-a640-2e5466f9aa22",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 546,
+    "checks": 486,
+    "rej": 50,
+    "fallback": "budget_exhausted",
+    "gurobi": "floating",
+    "clip_top1": "table",
+    "margin": 0.0116,
+    "fb": "budget_exhausted",
+    "free": 110,
+    "fallback_step": "436",
+    "top1": "table",
+    "top2": "basket"
+   },
+   "fork": {
+    "k": 34,
+    "n_sup": 390,
+    "n_nosup": 436,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 395,
+    "seed_shared": 395,
+    "seed_total": 436,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (11,18,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "1x2 (11,14,1)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (11,18,1)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 390,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 546,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 122,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 395,
+    "gurobi": "floating",
+    "gurobi_first_bad": 34
+   },
+   "rej_sup": {
+    "ok": 390,
+    "collision": 7,
+    "unsupported": 39
+   },
+   "rej_nosup": {
+    "ok": 436,
+    "collision": 50
+   }
+  },
+  {
+   "id": "C1-4",
+   "why": "无悬空砖但整体不连通（悬挂链）",
+   "ckpt": "ep1",
+   "seed": 0,
+   "prompt": "db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+   "label": "mug",
+   "caption": "Mug with vertical ridges and a protruding handle.",
+   "ref_bricks": 244,
+   "bucket": "large",
+   "image": "img_pairs/C1-4.png",
+   "sup": {
+    "tag": "eval_ruleab_ep1_B50_sup_s0",
+    "key": "eval_ruleab_ep1_B50_sup_s0|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 62,
+    "checks": 67,
+    "rej": 5,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "tower",
+    "margin": 0.002,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "tower",
+    "top2": "bookshelf"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep1_B50_nosup_s0",
+    "key": "eval_ruleab_ep1_B50_nosup_s0|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 146,
+    "checks": 147,
+    "rej": 1,
+    "fallback": "None",
+    "gurobi": "unstable",
+    "clip_top1": "tower",
+    "margin": 0.0504,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "tower",
+    "top2": "bookshelf"
+   },
+   "fork": {
+    "k": 17,
+    "n_sup": 62,
+    "n_nosup": 146,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 63,
+    "seed_shared": 63,
+    "seed_total": 67,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (2,13,2)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "1x1 (2,10,2)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (2,13,2)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 62,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 146,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 34,
+    "gurobi": "unstable",
+    "gurobi_first_bad": 17
+   },
+   "rej_sup": {
+    "ok": 62,
+    "collision": 3,
+    "unsupported": 2
+   },
+   "rej_nosup": {
+    "ok": 146,
+    "collision": 1
+   }
+  },
+  {
+   "id": "C1-5",
+   "why": "ep5 上的同类对照",
+   "ckpt": "ep5",
+   "seed": 0,
+   "prompt": "1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+   "label": "sofa",
+   "caption": "Compact sofa with articulated backrest and armrests.",
+   "ref_bricks": 188,
+   "bucket": "large",
+   "image": "img_pairs/C1-5.png",
+   "sup": {
+    "tag": "eval_ruleab_ep5_B50_sup_s0",
+    "key": "eval_ruleab_ep5_B50_sup_s0|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 99,
+    "checks": 125,
+    "rej": 26,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "bookshelf",
+    "margin": 0.0096,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "bookshelf",
+    "top2": "sofa"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep5_B50_nosup_s0",
+    "key": "eval_ruleab_ep5_B50_nosup_s0|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 209,
+    "checks": 230,
+    "rej": 21,
+    "fallback": "None",
+    "gurobi": "floating",
+    "clip_top1": "basket",
+    "margin": 0.0007,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "basket",
+    "top2": "jar"
+   },
+   "fork": {
+    "k": 57,
+    "n_sup": 99,
+    "n_nosup": 209,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 100,
+    "seed_shared": 100,
+    "seed_total": 125,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "2x1 (8,17,4)",
+      "res": "collision"
+     },
+     {
+      "try": 2,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 3,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 4,
+      "cand": "1x2 (8,16,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 5,
+      "cand": "1x4 (8,15,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 6,
+      "cand": "2x1 (8,17,4)",
+      "res": "collision"
+     },
+     {
+      "try": 7,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 8,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 9,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 10,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 11,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 12,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 13,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 14,
+      "cand": "1x1 (8,17,4)",
+      "res": "unsupported"
+     },
+     {
+      "try": 15,
+      "cand": "6x2 (3,16,4)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (8,17,4)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 99,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 209,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 3,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 7,
+    "gurobi": "floating",
+    "gurobi_first_bad": 65
+   },
+   "rej_sup": {
+    "ok": 99,
+    "collision": 7,
+    "unsupported": 19
+   },
+   "rej_nosup": {
+    "ok": 209,
+    "collision": 21
+   }
+  }
+ ],
+ "c2": [
+  {
+   "id": "C2-1",
+   "ckpt": "ep1",
+   "seed": 1,
+   "prompt": "277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+   "label": "vessel",
+   "caption": "Rectangular vessel with a raised central section.",
+   "ref_bricks": 51,
+   "bucket": "small",
+   "image": "img_pairs/C2-1.png",
+   "sup": {
+    "tag": "eval_ruleab_ep1_B50_sup_s1",
+    "key": "eval_ruleab_ep1_B50_sup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 32,
+    "checks": 43,
+    "rej": 33,
+    "fallback": "step_cap",
+    "gurobi": "collision",
+    "clip_top1": "tower",
+    "margin": 0.0037,
+    "fb": "step_cap",
+    "free": 22,
+    "fallback_step": "10",
+    "top1": "tower",
+    "top2": "bottle"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep1_B50_nosup_s1",
+    "key": "eval_ruleab_ep1_B50_nosup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 21,
+    "checks": 22,
+    "rej": 1,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "piano",
+    "margin": 0.0094,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "piano",
+    "top2": "tower"
+   },
+   "fork": {
+    "k": 10,
+    "n_sup": 10,
+    "n_nosup": 21,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 12,
+    "seed_shared": 12,
+    "seed_total": 43,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "2x4 (1,5,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 2,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 3,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 4,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 5,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 6,
+      "cand": "1x1 (1,8,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 7,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 8,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 9,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 10,
+      "cand": "2x6 (0,14,1)",
+      "res": "collision"
+     },
+     {
+      "try": 11,
+      "cand": "2x4 (1,5,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 12,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 13,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 14,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 15,
+      "cand": "2x4 (1,5,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 16,
+      "cand": "1x1 (1,8,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 17,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 18,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 19,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 20,
+      "cand": "1x1 (1,8,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 21,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 22,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 23,
+      "cand": "2x2 (1,7,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 24,
+      "cand": "2x4 (1,5,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 25,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 26,
+      "cand": "2x6 (1,3,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 27,
+      "cand": "2x4 (1,5,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 28,
+      "cand": "2x1 (1,8,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 29,
+      "cand": "2x1 (1,8,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 30,
+      "cand": "2x1 (1,8,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 31,
+      "cand": "2x2 (1,7,1)",
+      "res": "unsupported"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "2x6 (1,3,1)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 32,
+    "n_oob": 0,
+    "n_collision": 8,
+    "n_floating": 4,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 4,
+    "gurobi": "collision",
+    "gurobi_first_bad": 11
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 21,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "rej_sup": {
+    "ok": 10,
+    "collision": 2,
+    "unsupported": 31
+   },
+   "rej_nosup": {
+    "ok": 21,
+    "collision": 1
+   }
+  },
+  {
+   "id": "C2-2",
+   "ckpt": "ep5",
+   "seed": 0,
+   "prompt": "238f3f92-1634-4a71-b93a-8d0c84f43075",
+   "label": "bus",
+   "caption": "Bus with a rectangular, elongated body and flat top surface.",
+   "ref_bricks": 79,
+   "bucket": "medium",
+   "image": "img_pairs/C2-2.png",
+   "sup": {
+    "tag": "eval_ruleab_ep5_B50_sup_s0",
+    "key": "eval_ruleab_ep5_B50_sup_s0|238f3f92-1634-4a71-b93a-8d0c84f43075",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 133,
+    "checks": 91,
+    "rej": 50,
+    "fallback": "budget_exhausted",
+    "gurobi": "collision",
+    "clip_top1": "tower",
+    "margin": 0.0203,
+    "fb": "budget_exhausted",
+    "free": 92,
+    "fallback_step": "41",
+    "top1": "tower",
+    "top2": "bookshelf"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep5_B50_nosup_s0",
+    "key": "eval_ruleab_ep5_B50_nosup_s0|238f3f92-1634-4a71-b93a-8d0c84f43075",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 67,
+    "checks": 86,
+    "rej": 19,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "bookshelf",
+    "margin": 0.0044,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "bookshelf",
+    "top2": "table"
+   },
+   "fork": {
+    "k": 13,
+    "n_sup": 41,
+    "n_nosup": 67,
+    "same_cand": false,
+    "verdict_differs": false,
+    "why": "different candidate at step k",
+    "seed_agree": 43,
+    "seed_shared": 43,
+    "seed_total": 91,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (4,4,1)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x8 (4,5,1)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 133,
+    "n_oob": 0,
+    "n_collision": 13,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "collision",
+    "gurobi_first_bad": 41
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 67,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "rej_sup": {
+    "ok": 41,
+    "collision": 50
+   },
+   "rej_nosup": {
+    "ok": 67,
+    "collision": 19
+   }
+  },
+  {
+   "id": "C2-3",
+   "ckpt": "ep5",
+   "seed": 0,
+   "prompt": "ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+   "label": "chair",
+   "caption": "Chair with angular backrest and segmented base.",
+   "ref_bricks": 209,
+   "bucket": "large",
+   "image": "img_pairs/C2-3.png",
+   "sup": {
+    "tag": "eval_ruleab_ep5_B50_sup_s0",
+    "key": "eval_ruleab_ep5_B50_sup_s0|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+    "V": 0,
+    "S": 1,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 76,
+    "checks": 45,
+    "rej": 33,
+    "fallback": "step_cap",
+    "gurobi": "collision",
+    "clip_top1": "chair",
+    "margin": 0.0218,
+    "fb": "step_cap",
+    "free": 64,
+    "fallback_step": "12",
+    "top1": "chair",
+    "top2": "table"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep5_B50_nosup_s0",
+    "key": "eval_ruleab_ep5_B50_nosup_s0|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 103,
+    "checks": 105,
+    "rej": 2,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "tower",
+    "margin": 0.006,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "tower",
+    "top2": "chair"
+   },
+   "fork": {
+    "k": 10,
+    "n_sup": 12,
+    "n_nosup": 103,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 13,
+    "seed_shared": 13,
+    "seed_total": 45,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (5,12,2)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "1x2 (6,11,2)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x1 (5,12,2)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 76,
+    "n_oob": 0,
+    "n_collision": 1,
+    "n_floating": 3,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 6,
+    "gurobi": "collision",
+    "gurobi_first_bad": 37
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 103,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "rej_sup": {
+    "ok": 12,
+    "unsupported": 33
+   },
+   "rej_nosup": {
+    "ok": 103,
+    "collision": 2
+   }
+  },
+  {
+   "id": "C2-4",
+   "ckpt": "ep5",
+   "seed": 2,
+   "prompt": "8c74910b-f16f-49c8-b28d-785b50c82de4",
+   "label": "bookshelf",
+   "caption": "Small, blocky bookshelf with two shelves.",
+   "ref_bricks": 141,
+   "bucket": "large",
+   "image": "img_pairs/C2-4.png",
+   "sup": {
+    "tag": "eval_ruleab_ep5_B50_sup_s2",
+    "key": "eval_ruleab_ep5_B50_sup_s2|8c74910b-f16f-49c8-b28d-785b50c82de4",
+    "V": 0,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 210,
+    "checks": 232,
+    "rej": 50,
+    "fallback": "budget_exhausted",
+    "gurobi": "collision",
+    "clip_top1": "table",
+    "margin": 0.01,
+    "fb": "budget_exhausted",
+    "free": 28,
+    "fallback_step": "182",
+    "top1": "table",
+    "top2": "jar"
+   },
+   "nosup": {
+    "tag": "eval_ruleab_ep5_B50_nosup_s2",
+    "key": "eval_ruleab_ep5_B50_nosup_s2|8c74910b-f16f-49c8-b28d-785b50c82de4",
+    "V": 1,
+    "S": 0,
+    "J": 0,
+    "end": "eos",
+    "n_bricks": 121,
+    "checks": 155,
+    "rej": 34,
+    "fallback": "None",
+    "gurobi": "ok",
+    "clip_top1": "sofa",
+    "margin": 0.0011,
+    "fb": "None",
+    "free": 0,
+    "fallback_step": "None",
+    "top1": "sofa",
+    "top2": "table"
+   },
+   "fork": {
+    "k": 17,
+    "n_sup": 182,
+    "n_nosup": 121,
+    "same_cand": true,
+    "verdict_differs": true,
+    "why": "same candidate, verdict differs",
+    "seed_agree": 121,
+    "seed_shared": 121,
+    "seed_total": 232,
+    "sup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x2 (17,18,1)",
+      "res": "unsupported"
+     },
+     {
+      "try": 1,
+      "cand": "1x1 (17,13,1)",
+      "res": "ok"
+     }
+    ],
+    "nosup_step_k": [
+     {
+      "try": 0,
+      "cand": "1x2 (17,18,1)",
+      "res": "ok"
+     }
+    ]
+   },
+   "fm_sup": {
+    "parse_ok": true,
+    "n_bricks": 210,
+    "n_oob": 0,
+    "n_collision": 2,
+    "n_floating": 4,
+    "disconnected": true,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 9,
+    "gurobi": "collision",
+    "gurobi_first_bad": 183
+   },
+   "fm_nosup": {
+    "parse_ok": true,
+    "n_bricks": 121,
+    "n_oob": 0,
+    "n_collision": 0,
+    "n_floating": 0,
+    "disconnected": false,
+    "n_components_without_ground": null,
+    "n_bricks_not_grounded": 0,
+    "gurobi": "ok",
+    "gurobi_first_bad": null
+   },
+   "rej_sup": {
+    "ok": 182,
+    "unsupported": 33,
+    "collision": 17
+   },
+   "rej_nosup": {
+    "ok": 121,
+    "collision": 34
+   }
+  }
+ ],
+ "c3": [
+  {
+   "id": "C3-1",
+   "why": "真实类别被 CLIP 排到第 21（最后一名）",
+   "ckpt": "ep1",
+   "cond": "B50_sup",
+   "seed": 2,
+   "key": "eval_ruleab_ep1_B50_sup_s2|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+   "prompt": "ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+   "label": "car",
+   "caption": "Toy car with rectangular body and rounded top.",
+   "ref_bricks": 89,
+   "bucket": "medium",
+   "n_bricks": 82,
+   "gurobi": "ok",
+   "rej": 7,
+   "fb": "None",
+   "top1": "tower",
+   "top2": "vessel",
+   "margin": 0.059921979904174805,
+   "label_rank": 21,
+   "label_score": 0.20018,
+   "top1_score": 0.30624,
+   "top5": [
+    [
+     "tower",
+     0.3062
+    ],
+    [
+     "vessel",
+     0.2463
+    ],
+    [
+     "bottle",
+     0.2461
+    ],
+    [
+     "bookshelf",
+     0.2402
+    ],
+    [
+     "pot",
+     0.2393
+    ]
+   ],
+   "image": "img_pairs/C3-1.png"
+  },
+  {
+   "id": "C3-2",
+   "why": "无验证器的臂同样错，不是 R2 造成",
+   "ckpt": "ep1",
+   "cond": "B0",
+   "seed": 1,
+   "key": "eval_ruleab_ep1_B0_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "prompt": "c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "label": "table",
+   "caption": "Simple rectangular table with four legs.",
+   "ref_bricks": 118,
+   "bucket": "medium",
+   "n_bricks": 28,
+   "gurobi": "ok",
+   "rej": 0,
+   "fb": "budget_zero",
+   "top1": "tower",
+   "top2": "table",
+   "margin": 0.03085106611251831,
+   "label_rank": 2,
+   "label_score": 0.22879,
+   "top1_score": 0.25965,
+   "top5": [
+    [
+     "tower",
+     0.2596
+    ],
+    [
+     "table",
+     0.2288
+    ],
+    [
+     "bottle",
+     0.227
+    ],
+    [
+     "jar",
+     0.2241
+    ],
+    [
+     "basket",
+     0.2232
+    ]
+   ],
+   "image": "img_pairs/C3-2.png"
+  },
+  {
+   "id": "C3-3",
+   "why": "真实类别排第 2，差距 0.042",
+   "ckpt": "ep5",
+   "cond": "B50_sup",
+   "seed": 1,
+   "key": "eval_ruleab_ep5_B50_sup_s1|8c74910b-f16f-49c8-b28d-785b50c82de4",
+   "prompt": "8c74910b-f16f-49c8-b28d-785b50c82de4",
+   "label": "bookshelf",
+   "caption": "Small, blocky bookshelf with two shelves.",
+   "ref_bricks": 141,
+   "bucket": "large",
+   "n_bricks": 99,
+   "gurobi": "ok",
+   "rej": 11,
+   "fb": "None",
+   "top1": "tower",
+   "top2": "bookshelf",
+   "margin": 0.041657328605651855,
+   "label_rank": 2,
+   "label_score": 0.25369,
+   "top1_score": 0.29535,
+   "top5": [
+    [
+     "tower",
+     0.2954
+    ],
+    [
+     "bookshelf",
+     0.2537
+    ],
+    [
+     "table",
+     0.2433
+    ],
+    [
+     "bottle",
+     0.2382
+    ],
+    [
+     "jar",
+     0.2326
+    ]
+   ],
+   "image": "img_pairs/C3-3.png"
+  },
+  {
+   "id": "C3-4",
+   "why": "非 tower 混淆：piano 读成 table",
+   "ckpt": "ep1",
+   "cond": "B50_sup",
+   "seed": 2,
+   "key": "eval_ruleab_ep1_B50_sup_s2|27710842-bd30-42db-a640-2e5466f9aa22",
+   "prompt": "27710842-bd30-42db-a640-2e5466f9aa22",
+   "label": "piano",
+   "caption": "A rectangular piano with a flat top and uniform sides.",
+   "ref_bricks": 28,
+   "bucket": "small",
+   "n_bricks": 117,
+   "gurobi": "ok",
+   "rej": 46,
+   "fb": "None",
+   "top1": "table",
+   "top2": "bed",
+   "margin": 0.011620819568634033,
+   "label_rank": 11,
+   "label_score": 0.22929,
+   "top1_score": 0.26872,
+   "top5": [
+    [
+     "table",
+     0.2687
+    ],
+    [
+     "bed",
+     0.2571
+    ],
+    [
+     "basket",
+     0.2509
+    ],
+    [
+     "bowl",
+     0.2468
+    ],
+    [
+     "sofa",
+     0.2466
+    ]
+   ],
+   "image": "img_pairs/C3-4.png"
+  },
+  {
+   "id": "C3-5",
+   "why": "空心体被读成实心塔，真实类别排第 3",
+   "ckpt": "ep1",
+   "cond": "B50_sup",
+   "seed": 0,
+   "key": "eval_ruleab_ep1_B50_sup_s0|43b1d82a-0c0a-4739-b5a4-31568dff8f82",
+   "prompt": "43b1d82a-0c0a-4739-b5a4-31568dff8f82",
+   "label": "bottle",
+   "caption": "Tall bottle with geometric layers and angular top.",
+   "ref_bricks": 125,
+   "bucket": "large",
+   "n_bricks": 198,
+   "gurobi": "ok",
+   "rej": 13,
+   "fb": "None",
+   "top1": "tower",
+   "top2": "bookshelf",
+   "margin": 0.05122828483581543,
+   "label_rank": 3,
+   "label_score": 0.23975,
+   "top1_score": 0.29141,
+   "top5": [
+    [
+     "tower",
+     0.2914
+    ],
+    [
+     "bookshelf",
+     0.2402
+    ],
+    [
+     "bottle",
+     0.2397
+    ],
+    [
+     "table",
+     0.2382
+    ],
+    [
+     "jar",
+     0.2372
+    ]
+   ],
+   "image": "img_pairs/C3-5.png"
+  }
+ ]
+}

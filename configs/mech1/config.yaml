@@ -1,0 +1,23 @@
+experiment: mech1_fixed_brickgpt
+base_model: AvaLovelace/BrickGPT
+adapter: official_fixed_llama_3.2_1b
+inference:
+  temperature: 0.6
+  max_bricks: 400
+  logit_masking: official
+  crn_key: sha256(prompt, seed, attempt, position, try)
+  step_rejection_cap: 500
+  dedup_heating_delta: 0.01
+  rollback_max_regenerations: 10
+  arms: [N, R, H, S, G6, G0, C, X, SG]
+evaluation:
+  test_prompts: 60
+  train_replication_prompts: 42
+  generation_seeds: 1
+  primary_physics_metric: stable_and_eos
+  semantics:
+    renders_judged: 300 # 4 primary arms (H, G6, S, SG) + REF
+    views_per_render: 4
+    judges:
+      reviewer_a: Qwen2.5-VL-7B # caption-free ID retained; ratings excluded
+      reviewer_b: claude-opus-5-5 # caption-free ID + 1-5 match retained

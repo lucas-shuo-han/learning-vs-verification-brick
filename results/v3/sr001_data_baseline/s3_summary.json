@@ -1,0 +1,209 @@
+{
+ "summary": {
+  "n_structures": 47389,
+  "n_bricks_total": 5097330,
+  "bricks_without_support_below": 464719,
+  "frac_bricks_without_support_below": 0.0912,
+  "officially_floating_bricks": 0,
+  "structures_with_any_no_below": 41336,
+  "structures_rejected_at_least_once_by_project_rule": 41336,
+  "bricks_rejected_by_project_rule_total": 713568,
+  "frac_rejected": 0.14,
+  "rejected_as_unsupported": 713568,
+  "rejected_other_reasons": 0,
+  "structures_fully_rejected": 0,
+  "structures_100pct_buildable": 6053,
+  "max_voxel_multiplicity_gt1": 0
+ },
+ "by_category": {
+  "basket": {
+   "n": 168,
+   "bricks": 33238,
+   "nosup": 689,
+   "rej": 1072,
+   "unsup": 1072,
+   "struct_clean": 67,
+   "struct_any_rej": 101
+  },
+  "bed": {
+   "n": 335,
+   "bricks": 50718,
+   "nosup": 4523,
+   "rej": 6681,
+   "unsup": 6681,
+   "struct_clean": 29,
+   "struct_any_rej": 306
+  },
+  "bench": {
+   "n": 2792,
+   "bricks": 170913,
+   "nosup": 22575,
+   "rej": 33882,
+   "unsup": 33882,
+   "struct_clean": 85,
+   "struct_any_rej": 2707
+  },
+  "birdhouse": {
+   "n": 117,
+   "bricks": 18254,
+   "nosup": 684,
+   "rej": 1003,
+   "unsup": 1003,
+   "struct_clean": 9,
+   "struct_any_rej": 108
+  },
+  "bookshelf": {
+   "n": 695,
+   "bricks": 79640,
+   "nosup": 2936,
+   "rej": 3738,
+   "unsup": 3738,
+   "struct_clean": 268,
+   "struct_any_rej": 427
+  },
+  "bottle": {
+   "n": 939,
+   "bricks": 148897,
+   "nosup": 2616,
+   "rej": 3195,
+   "unsup": 3195,
+   "struct_clean": 557,
+   "struct_any_rej": 382
+  },
+  "bowl": {
+   "n": 269,
+   "bricks": 59178,
+   "nosup": 7347,
+   "rej": 12812,
+   "unsup": 12812,
+   "struct_clean": 15,
+   "struct_any_rej": 254
+  },
+  "bus": {
+   "n": 1557,
+   "bricks": 99873,
+   "nosup": 4999,
+   "rej": 7399,
+   "unsup": 7399,
+   "struct_clean": 522,
+   "struct_any_rej": 1035
+  },
+  "camera": {
+   "n": 168,
+   "bricks": 29770,
+   "nosup": 1263,
+   "rej": 2274,
+   "unsup": 2274,
+   "struct_clean": 12,
+   "struct_any_rej": 156
+  },
+  "car": {
+   "n": 6533,
+   "bricks": 622946,
+   "nosup": 56880,
+   "rej": 88845,
+   "unsup": 88845,
+   "struct_clean": 242,
+   "struct_any_rej": 6291
+  },
+  "chair": {
+   "n": 9564,
+   "bricks": 1287877,
+   "nosup": 98415,
+   "rej": 157167,
+   "unsup": 157167,
+   "struct_clean": 239,
+   "struct_any_rej": 9325
+  },
+  "guitar": {
+   "n": 1515,
+   "bricks": 45263,
+   "nosup": 1157,
+   "rej": 1293,
+   "unsup": 1293,
+   "struct_clean": 736,
+   "struct_any_rej": 779
+  },
+  "jar": {
+   "n": 806,
+   "bricks": 181230,
+   "nosup": 10091,
+   "rej": 13536,
+   "unsup": 13536,
+   "struct_clean": 74,
+   "struct_any_rej": 732
+  },
+  "mug": {
+   "n": 310,
+   "bricks": 98933,
+   "nosup": 1433,
+   "rej": 2142,
+   "unsup": 2142,
+   "struct_clean": 73,
+   "struct_any_rej": 237
+  },
+  "piano": {
+   "n": 330,
+   "bricks": 41402,
+   "nosup": 3691,
+   "rej": 6035,
+   "unsup": 6035,
+   "struct_clean": 54,
+   "struct_any_rej": 276
+  },
+  "pot": {
+   "n": 581,
+   "bricks": 117352,
+   "nosup": 6920,
+   "rej": 10245,
+   "unsup": 10245,
+   "struct_clean": 135,
+   "struct_any_rej": 446
+  },
+  "sofa": {
+   "n": 5549,
+   "bricks": 537470,
+   "nosup": 33193,
+   "rej": 46753,
+   "unsup": 46753,
+   "struct_clean": 1124,
+   "struct_any_rej": 4425
+  },
+  "table": {
+   "n": 11157,
+   "bricks": 1257268,
+   "nosup": 191867,
+   "rej": 293953,
+   "unsup": 293953,
+   "struct_clean": 114,
+   "struct_any_rej": 11043
+  },
+  "tower": {
+   "n": 213,
+   "bricks": 26214,
+   "nosup": 604,
+   "rej": 1096,
+   "unsup": 1096,
+   "struct_clean": 105,
+   "struct_any_rej": 108
+  },
+  "train": {
+   "n": 743,
+   "bricks": 37332,
+   "nosup": 1733,
+   "rej": 2552,
+   "unsup": 2552,
+   "struct_clean": 451,
+   "struct_any_rej": 292
+  },
+  "vessel": {
+   "n": 3048,
+   "bricks": 153562,
+   "nosup": 11103,
+   "rej": 17895,
+   "unsup": 17895,
+   "struct_clean": 1142,
+   "struct_any_rej": 1906
+  }
+ }
+}

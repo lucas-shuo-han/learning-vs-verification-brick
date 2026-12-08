@@ -1,0 +1,11 @@
+{
+ "tag": "smoke_ep1_B50_sup_s0",
+ "arm": "budget",
+ "n": 5,
+ "ok": 3,
+ "ends": {
+  "eos": 5
+ },
+ "gpu_seconds": 156.6249303817749,
+ "tokens": 9626
+}

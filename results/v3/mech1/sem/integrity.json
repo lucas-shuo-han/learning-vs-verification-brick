@@ -1,0 +1,76 @@
+{
+ "integrity": {
+  "H": {
+   "structures": 60,
+   "multi_component_share": 0.783,
+   "components_median": 5.0,
+   "components_mean": 10.48,
+   "largest_component_frac_mean": 0.891,
+   "height_mean": 11.9,
+   "bricks_mean": 157.9,
+   "STABLE_but_multi_component": 4,
+   "height_vs_ref_median": 1.0
+  },
+  "S": {
+   "structures": 60,
+   "multi_component_share": 0.6,
+   "components_median": 2.0,
+   "components_mean": 3.17,
+   "largest_component_frac_mean": 0.921,
+   "height_mean": 12.7,
+   "bricks_mean": 125.5,
+   "STABLE_but_multi_component": 34,
+   "height_vs_ref_median": 1.0
+  },
+  "G6": {
+   "structures": 60,
+   "multi_component_share": 0.5,
+   "components_median": 1.5,
+   "components_mean": 6.28,
+   "largest_component_frac_mean": 0.967,
+   "height_mean": 12.3,
+   "bricks_mean": 155.9,
+   "STABLE_but_multi_component": 17,
+   "height_vs_ref_median": 1.0
+  },
+  "SG": {
+   "structures": 60,
+   "multi_component_share": 0.583,
+   "components_median": 2.0,
+   "components_mean": 3.12,
+   "largest_component_frac_mean": 0.932,
+   "height_mean": 12.8,
+   "bricks_mean": 129.4,
+   "STABLE_but_multi_component": 35,
+   "height_vs_ref_median": 1.028
+  },
+  "REF": {
+   "structures": 60,
+   "multi_component_share": 0.183,
+   "components_median": 1.0,
+   "components_mean": 1.45,
+   "largest_component_frac_mean": 0.986,
+   "height_mean": 11.5,
+   "bricks_mean": 130.6,
+   "STABLE_but_multi_component": null
+  }
+ },
+ "rejected_candidates_S": {
+  "reason_counts": {
+   "collision": 1053,
+   "unsupported": 7807,
+   "not_in_library": 40,
+   "out_of_bounds": 16
+  },
+  "unsupported_events": 1563,
+  "share_rejected_more_likely_than_accepted": 0.717,
+  "height_rel_ref_median_rejected": 0.4,
+  "height_rel_ref_median_accepted": 0.4,
+  "overlap_with_reference_voxels_mean_rejected": 0.355,
+  "overlap_with_reference_voxels_mean_accepted": 0.377,
+  "overlap_with_H_final_mean_rejected": 0.53,
+  "overlap_with_H_final_mean_accepted": 0.6,
+  "later_filled_in_S_final_mean": 0.165,
+  "share_never_filled_in_S_final": 0.8
+ }
+}

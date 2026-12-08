@@ -1,0 +1,50 @@
+{
+ "gold_train": {
+  "bricks": 784600,
+  "S_false_veto": 57777,
+  "B_false_veto": 10453,
+  "never_connected": 0,
+  "S_catch": 0,
+  "B_catch": 0,
+  "n": 8000,
+  "S_vetoes_traj": 6524,
+  "B_vetoes_traj": 3826,
+  "S_false_veto_share_of_vetoes": 1.0,
+  "B_false_veto_share_of_vetoes": 1.0,
+  "S_traj_veto_rate": 0.8155,
+  "B_traj_veto_rate": 0.4783,
+  "B_catch_recall_vs_S": 0.0
+ },
+ "N": {
+  "bricks": 8554,
+  "S_false_veto": 352,
+  "B_false_veto": 45,
+  "never_connected": 744,
+  "S_catch": 383,
+  "B_catch": 128,
+  "n": 60,
+  "S_vetoes_traj": 51,
+  "B_vetoes_traj": 28,
+  "S_false_veto_share_of_vetoes": 0.479,
+  "B_false_veto_share_of_vetoes": 0.26,
+  "S_traj_veto_rate": 0.85,
+  "B_traj_veto_rate": 0.4667,
+  "B_catch_recall_vs_S": 0.334
+ },
+ "H": {
+  "bricks": 9474,
+  "S_false_veto": 435,
+  "B_false_veto": 47,
+  "never_connected": 1696,
+  "S_catch": 651,
+  "B_catch": 335,
+  "n": 60,
+  "S_vetoes_traj": 51,
+  "B_vetoes_traj": 29,
+  "S_false_veto_share_of_vetoes": 0.401,
+  "B_false_veto_share_of_vetoes": 0.123,
+  "S_traj_veto_rate": 0.85,
+  "B_traj_veto_rate": 0.4833,
+  "B_catch_recall_vs_S": 0.515
+ }
+}

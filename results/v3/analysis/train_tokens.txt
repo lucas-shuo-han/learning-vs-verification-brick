@@ -1,0 +1,1 @@
+E1 training tokens (recomputed with local tokenizer, max_len 3072): 3789 rows; per epoch input 5138751, assistant/loss 4081844; ep1 cumulative 5138751/4081844; ep5 cumulative 25693755/20409220

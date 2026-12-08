@@ -1,0 +1,28 @@
+{
+ "total_outputs": 540,
+ "expected_outputs": 540,
+ "missing_outputs": 0,
+ "runs_complete": 18,
+ "runs_expected": 18,
+ "present": {
+  "ep1|B0|s0": 30,
+  "ep1|B0|s1": 30,
+  "ep1|B0|s2": 30,
+  "ep1|B50_sup|s0": 30,
+  "ep1|B50_sup|s1": 30,
+  "ep1|B50_sup|s2": 30,
+  "ep1|B50_nosup|s0": 30,
+  "ep1|B50_nosup|s1": 30,
+  "ep1|B50_nosup|s2": 30,
+  "ep5|B0|s0": 30,
+  "ep5|B0|s1": 30,
+  "ep5|B0|s2": 30,
+  "ep5|B50_sup|s0": 30,
+  "ep5|B50_sup|s1": 30,
+  "ep5|B50_sup|s2": 30,
+  "ep5|B50_nosup|s0": 30,
+  "ep5|B50_nosup|s1": 30,
+  "ep5|B50_nosup|s2": 30
+ },
+ "batches": {}
+}

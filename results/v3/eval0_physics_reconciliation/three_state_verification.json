@@ -1,0 +1,227 @@
+{
+ "real_gurobi_triggers": {
+  "real_iteration_limit_on_F07": {
+   "p_frozen_result": {
+    "verdict": "INDETERMINATE",
+    "reason": "solver_non_optimal_ITERATION_LIMIT",
+    "status": 7,
+    "status_name": "ITERATION_LIMIT",
+    "error": "Gurobi status 7",
+    "impl": "p_frozen(tol=1e-06)",
+    "tol": 1e-06
+   },
+   "vendor_status_code": 7,
+   "vendor_status_name": "ITERATION_LIMIT",
+   "vendor_returned_all_ones": true,
+   "vendor_downstream_first_unstable_brick_idx": 0,
+   "vendor_downstream_remaining_bricks_after_rollback": 0
+  },
+  "real_time_limit_1e9_on_F07": {
+   "verdict": "INDETERMINATE",
+   "reason": "solver_non_optimal_TIME_LIMIT",
+   "status": 9,
+   "status_name": "TIME_LIMIT",
+   "error": "Gurobi status 9",
+   "impl": "p_frozen(tol=1e-06)",
+   "tol": 1e-06
+  }
+ },
+ "status_injection_matrix": [
+  {
+   "status_code": 2,
+   "status_name": "OPTIMAL",
+   "expected_p_frozen": "STABLE",
+   "p_frozen_verdict": "STABLE",
+   "p_frozen_reason": "optimal_solved",
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": false,
+   "patched_sa_raised": false
+  },
+  {
+   "status_code": 3,
+   "status_name": "INFEASIBLE",
+   "expected_p_frozen": "UNSTABLE",
+   "p_frozen_verdict": "UNSTABLE",
+   "p_frozen_reason": "certified_infeasible",
+   "p_frozen_formulation_flag": false,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 3"
+  },
+  {
+   "status_code": 4,
+   "status_name": "INF_OR_UNBD",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "solver_non_optimal_INF_OR_UNBD",
+   "p_frozen_formulation_flag": false,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 4"
+  },
+  {
+   "status_code": 5,
+   "status_name": "UNBOUNDED",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "unbounded_formulation_defect",
+   "p_frozen_formulation_flag": true,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 5"
+  },
+  {
+   "status_code": 7,
+   "status_name": "ITERATION_LIMIT",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "solver_non_optimal_ITERATION_LIMIT",
+   "p_frozen_formulation_flag": false,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 7"
+  },
+  {
+   "status_code": 9,
+   "status_name": "TIME_LIMIT",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "solver_non_optimal_TIME_LIMIT",
+   "p_frozen_formulation_flag": false,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 9"
+  },
+  {
+   "status_code": 11,
+   "status_name": "INTERRUPTED",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "solver_non_optimal_INTERRUPTED",
+   "p_frozen_formulation_flag": false,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 11"
+  },
+  {
+   "status_code": 12,
+   "status_name": "NUMERIC",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "solver_non_optimal_NUMERIC",
+   "p_frozen_formulation_flag": false,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 12"
+  },
+  {
+   "status_code": 13,
+   "status_name": "SUBOPTIMAL",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "solver_non_optimal_SUBOPTIMAL",
+   "p_frozen_formulation_flag": false,
+   "p_frozen_matches": true,
+   "vendor_returned_all_ones": true,
+   "patched_sa_raised": true,
+   "patched_sa_error": "Gurobi status 13"
+  }
+ ],
+ "invalid_geometry_prechecks": [
+  {
+   "case": "empty",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "empty_input",
+   "p_frozen_matches": true,
+   "brickexp_checker_ok": false,
+   "brickexp_checker_failure": "format"
+  },
+  {
+   "case": "bad_format",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "format_error_line_1",
+   "p_frozen_matches": true,
+   "brickexp_checker_ok": false,
+   "brickexp_checker_failure": "format"
+  },
+  {
+   "case": "unsupported_size_3x3",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "unsupported_dimensions_3x3",
+   "p_frozen_matches": true,
+   "brickexp_checker_ok": false,
+   "brickexp_checker_failure": "format"
+  },
+  {
+   "case": "out_of_bounds_x",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "out_of_bounds_brick_0",
+   "p_frozen_matches": true,
+   "brickexp_checker_ok": false,
+   "brickexp_checker_failure": "out_of_bounds"
+  },
+  {
+   "case": "out_of_bounds_z",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "out_of_bounds_brick_0",
+   "p_frozen_matches": true,
+   "brickexp_checker_ok": false,
+   "brickexp_checker_failure": "out_of_bounds"
+  },
+  {
+   "case": "F14_overlapping_pair",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "collision_brick_1",
+   "p_frozen_matches": true,
+   "brickexp_checker_ok": false,
+   "brickexp_checker_failure": "collision"
+  },
+  {
+   "case": "partial_overlap",
+   "expected_p_frozen": "INDETERMINATE",
+   "p_frozen_verdict": "INDETERMINATE",
+   "p_frozen_reason": "collision_brick_1",
+   "p_frozen_matches": true,
+   "brickexp_checker_ok": false,
+   "brickexp_checker_failure": "collision"
+  }
+ ],
+ "code_audit_findings": {
+  "vendor_stability_analysis.py": {
+   "lines_472_474": "Returns np.ones(world_dim) for ALL model.Status != OPTIMAL without distinguishing INFEASIBLE, INF_OR_UNBD, UNBOUNDED, ITERATION_LIMIT, TIME_LIMIT, NUMERIC.",
+   "downstream_brickgpt.py_lines_365_375": "np.ones causes scores[brick.slice] >= 1 at brick index 0, truncating bricks[:0] (wiping entire structure) and consuming one max_regenerations budget.",
+   "brick_structure.py_lines_197_204": "BrickStructure.stability_scores() raises ValueError on collisions and out-of-bounds, but BrickStructure([]) returns np.zeros -> is_stable() == True for empty structure."
+  },
+  "brickexp_stability_patched.py": {
+   "lines_497_499": "Raises RuntimeError(f\"Gurobi status {model.Status}\") for any non-OPTIMAL status; line 499 np.ones fallback is unreachable dead code.",
+   "distinction_gap": "Does not distinguish certified INFEASIBLE (3) from NUMERIC (12)/ITERATION_LIMIT (7)/TIME_LIMIT (9)/UNBOUNDED (5) by itself; callers must inspect status."
+  },
+  "brickexp_checker.py": {
+   "lines_132_135": "Uses grb_params={\"NumericFocus\": 3} and time_limit=120 by default (differs from FROZEN_PROTOCOL defaults grb_params={}, time_limit=None).",
+   "lines_147_168": "Rejects format, out_of_bounds, collision, and floating BEFORE calling Gurobi.",
+   "lines_176_178": "Catches all Exceptions from gurobi_scores and returns failure=\"checker_error\" (does not classify INFEASIBLE as unstable)."
+  },
+  "eval0_lib.py": {
+   "line_109_bug": "run_official sets INDETERMINATE only for status in (7, 9, 11, 12), which misclassifies UNBOUNDED (5) and other non-optimal codes (1, 6, 8, 10, 13, etc.) as UNSTABLE.",
+   "line_139_143_gap": "run_patched maps all Exceptions (including status 3 INFEASIBLE) to INDETERMINATE.",
+   "precheck_gap": "run_official and run_patched call stability_score() directly without collision/bounds/empty prechecks, causing F14_overlapping_pair to return STABLE in fixture_results.tsv."
+  },
+  "t1_fixtures.py": {
+   "F13_empty_bug": "Special-cases empty structure without setting official_tol0, causing agreement=DISAGREE in fixture_results.tsv despite both official and patched returning INDETERMINATE.",
+   "F14_overlapping_pair_bug": "Calls diagnose() without prechecking collisions, producing official=STABLE, patched=STABLE, matches_reading=invariant_FAIL in fixture_results.tsv."
+  }
+ }
+}

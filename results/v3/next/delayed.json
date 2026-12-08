@@ -1,0 +1,102 @@
+{
+ "0": {
+  "gold": {
+   "traj_veto_rate": 0.945,
+   "false_veto_bricks": 26287,
+   "catch_bricks": 0,
+   "never_connected": 0
+  },
+  "H": {
+   "traj_veto_rate": 0.85,
+   "false_veto_bricks": 587,
+   "catch_bricks": 1692,
+   "never_connected": 1696
+  },
+  "N": {
+   "traj_veto_rate": 0.8667,
+   "false_veto_bricks": 443,
+   "catch_bricks": 825,
+   "never_connected": 825
+  }
+ },
+ "1": {
+  "gold": {
+   "traj_veto_rate": 0.098,
+   "false_veto_bricks": 875,
+   "catch_bricks": 0,
+   "never_connected": 0
+  },
+  "H": {
+   "traj_veto_rate": 0.7667,
+   "false_veto_bricks": 163,
+   "catch_bricks": 1696,
+   "never_connected": 1696
+  },
+  "N": {
+   "traj_veto_rate": 0.8333,
+   "false_veto_bricks": 92,
+   "catch_bricks": 825,
+   "never_connected": 825
+  }
+ },
+ "2": {
+  "gold": {
+   "traj_veto_rate": 0.0127,
+   "false_veto_bricks": 102,
+   "catch_bricks": 0,
+   "never_connected": 0
+  },
+  "H": {
+   "traj_veto_rate": 0.7167,
+   "false_veto_bricks": 57,
+   "catch_bricks": 1696,
+   "never_connected": 1696
+  },
+  "N": {
+   "traj_veto_rate": 0.7833,
+   "false_veto_bricks": 16,
+   "catch_bricks": 825,
+   "never_connected": 825
+  }
+ },
+ "3": {
+  "gold": {
+   "traj_veto_rate": 0.0033,
+   "false_veto_bricks": 32,
+   "catch_bricks": 0,
+   "never_connected": 0
+  },
+  "H": {
+   "traj_veto_rate": 0.7167,
+   "false_veto_bricks": 18,
+   "catch_bricks": 1696,
+   "never_connected": 1696
+  },
+  "N": {
+   "traj_veto_rate": 0.7833,
+   "false_veto_bricks": 6,
+   "catch_bricks": 825,
+   "never_connected": 825
+  }
+ },
+ "5": {
+  "gold": {
+   "traj_veto_rate": 0.0003,
+   "false_veto_bricks": 6,
+   "catch_bricks": 0,
+   "never_connected": 0
+  },
+  "H": {
+   "traj_veto_rate": 0.7167,
+   "false_veto_bricks": 3,
+   "catch_bricks": 1696,
+   "never_connected": 1696
+  },
+  "N": {
+   "traj_veto_rate": 0.7833,
+   "false_veto_bricks": 1,
+   "catch_bricks": 825,
+   "never_connected": 825
+  }
+ }
+}

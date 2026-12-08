@@ -1,0 +1,275 @@
+{
+ "n": 200,
+ "sampling": "stratified by category, 200 of 4785 test structures (t2b docstring)",
+ "official_vs_patched": {
+  "agreement": 0.725,
+  "matrix": {
+   "official=UNSTABLE|patched=STABLE": 55,
+   "official=STABLE|patched=STABLE": 145
+  }
+ },
+ "verdict_distribution": {
+  "official": {
+   "UNSTABLE": 55,
+   "STABLE": 145
+  },
+  "patched": {
+   "STABLE": 200
+  }
+ },
+ "status_distribution": {
+  "official": {
+   "OPTIMAL": 200
+  },
+  "patched": {
+   "OPTIMAL": 200
+  }
+ },
+ "input_legality": {
+  "with_collisions": 0,
+  "with_floating": 0,
+  "roundtrip_failures": 0,
+  "connected": 200
+ },
+ "by_category": {
+  "basket": {
+   "n": 4,
+   "official_stable": 2,
+   "patched_stable": 4,
+   "disagree": 2,
+   "agreement": 0.5
+  },
+  "bed": {
+   "n": 4,
+   "official_stable": 3,
+   "patched_stable": 4,
+   "disagree": 1,
+   "agreement": 0.75
+  },
+  "bench": {
+   "n": 8,
+   "official_stable": 7,
+   "patched_stable": 8,
+   "disagree": 1,
+   "agreement": 0.875
+  },
+  "birdhouse": {
+   "n": 4,
+   "official_stable": 3,
+   "patched_stable": 4,
+   "disagree": 1,
+   "agreement": 0.75
+  },
+  "bookshelf": {
+   "n": 4,
+   "official_stable": 1,
+   "patched_stable": 4,
+   "disagree": 3,
+   "agreement": 0.25
+  },
+  "bottle": {
+   "n": 4,
+   "official_stable": 1,
+   "patched_stable": 4,
+   "disagree": 3,
+   "agreement": 0.25
+  },
+  "bowl": {
+   "n": 4,
+   "official_stable": 2,
+   "patched_stable": 4,
+   "disagree": 2,
+   "agreement": 0.5
+  },
+  "bus": {
+   "n": 4,
+   "official_stable": 2,
+   "patched_stable": 4,
+   "disagree": 2,
+   "agreement": 0.5
+  },
+  "camera": {
+   "n": 4,
+   "official_stable": 4,
+   "patched_stable": 4,
+   "disagree": 0,
+   "agreement": 1.0
+  },
+  "car": {
+   "n": 23,
+   "official_stable": 17,
+   "patched_stable": 23,
+   "disagree": 6,
+   "agreement": 0.7391
+  },
+  "chair": {
+   "n": 35,
+   "official_stable": 31,
+   "patched_stable": 35,
+   "disagree": 4,
+   "agreement": 0.8857
+  },
+  "guitar": {
+   "n": 4,
+   "official_stable": 4,
+   "patched_stable": 4,
+   "disagree": 0,
+   "agreement": 1.0
+  },
+  "jar": {
+   "n": 4,
+   "official_stable": 3,
+   "patched_stable": 4,
+   "disagree": 1,
+   "agreement": 0.75
+  },
+  "mug": {
+   "n": 4,
+   "official_stable": 3,
+   "patched_stable": 4,
+   "disagree": 1,
+   "agreement": 0.75
+  },
+  "piano": {
+   "n": 4,
+   "official_stable": 3,
+   "patched_stable": 4,
+   "disagree": 1,
+   "agreement": 0.75
+  },
+  "pot": {
+   "n": 4,
+   "official_stable": 2,
+   "patched_stable": 4,
+   "disagree": 2,
+   "agreement": 0.5
+  },
+  "sofa": {
+   "n": 21,
+   "official_stable": 11,
+   "patched_stable": 21,
+   "disagree": 10,
+   "agreement": 0.5238
+  },
+  "table": {
+   "n": 44,
+   "official_stable": 40,
+   "patched_stable": 44,
+   "disagree": 4,
+   "agreement": 0.9091
+  },
+  "tower": {
+   "n": 4,
+   "official_stable": 1,
+   "patched_stable": 4,
+   "disagree": 3,
+   "agreement": 0.25
+  },
+  "train": {
+   "n": 4,
+   "official_stable": 1,
+   "patched_stable": 4,
+   "disagree": 3,
+   "agreement": 0.25
+  },
+  "vessel": {
+   "n": 9,
+   "official_stable": 4,
+   "patched_stable": 9,
+   "disagree": 5,
+   "agreement": 0.4444
+  }
+ },
+ "by_brick_bucket": {
+  "0-50": {
+   "n": 21,
+   "official_stable": 16,
+   "patched_stable": 21,
+   "disagree": 5,
+   "agreement": 0.7619
+  },
+  "50-100": {
+   "n": 89,
+   "official_stable": 61,
+   "patched_stable": 89,
+   "disagree": 28,
+   "agreement": 0.6854
+  },
+  "100-150": {
+   "n": 43,
+   "official_stable": 32,
+   "patched_stable": 43,
+   "disagree": 11,
+   "agreement": 0.7442
+  },
+  "150-200": {
+   "n": 18,
+   "official_stable": 15,
+   "patched_stable": 18,
+   "disagree": 3,
+   "agreement": 0.8333
+  },
+  "200-300": {
+   "n": 18,
+   "official_stable": 14,
+   "patched_stable": 18,
+   "disagree": 4,
+   "agreement": 0.7778
+  },
+  "300-500": {
+   "n": 11,
+   "official_stable": 7,
+   "patched_stable": 11,
+   "disagree": 4,
+   "agreement": 0.6364
+  }
+ },
+ "by_height_bucket": {
+  "1-4": {
+   "n": 3,
+   "official_stable": 3,
+   "patched_stable": 3,
+   "disagree": 0,
+   "agreement": 1.0
+  },
+  "4-8": {
+   "n": 68,
+   "official_stable": 44,
+   "patched_stable": 68,
+   "disagree": 24,
+   "agreement": 0.6471
+  },
+  "8-12": {
+   "n": 40,
+   "official_stable": 31,
+   "patched_stable": 40,
+   "disagree": 9,
+   "agreement": 0.775
+  },
+  "12-19": {
+   "n": 89,
+   "official_stable": 67,
+   "patched_stable": 89,
+   "disagree": 22,
+   "agreement": 0.7528
+  }
+ },
+ "n_disagreements": 55,
+ "tolerance_sweep": {
+  "n_cases": 55,
+  "flips": {
+   "1e-12": 49,
+   "1e-10": 2,
+   "1e-08": 2,
+   "1e-09": 1,
+   "1e-07": 1
+  },
+  "tol0_solver_replicate_n": 15,
+  "tol0_solver_matches_official": 15,
+  "max_abs_residual_range": [
+   1.1676527752756289e-17,
+   1.9995501817357812e-08
+  ],
+  "all_below_1e6_tol": true
+ }
+}

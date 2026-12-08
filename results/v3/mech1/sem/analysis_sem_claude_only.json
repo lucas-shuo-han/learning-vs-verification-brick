@@ -1,0 +1,401 @@
+{
+ "n_items": 300,
+ "reviewers": [
+  "claude"
+ ],
+ "arm_table": {
+  "H": {
+   "claude.cls": 0.433,
+   "claude.recognizability": 2.6,
+   "claude.completeness": 2.467,
+   "claude.alignment": 2.717,
+   "sem_ok": 0.183,
+   "stable": 0.283,
+   "stable_and_semok": 0.067,
+   "mean_bricks": 157.9
+  },
+  "S": {
+   "claude.cls": 0.317,
+   "claude.recognizability": 2.2,
+   "claude.completeness": 2.133,
+   "claude.alignment": 2.233,
+   "sem_ok": 0.133,
+   "stable": 0.917,
+   "stable_and_semok": 0.133,
+   "mean_bricks": 125.5
+  },
+  "G6": {
+   "claude.cls": 0.367,
+   "claude.recognizability": 2.617,
+   "claude.completeness": 2.517,
+   "claude.alignment": 2.667,
+   "sem_ok": 0.217,
+   "stable": 0.767,
+   "stable_and_semok": 0.183,
+   "mean_bricks": 155.9
+  },
+  "SG": {
+   "claude.cls": 0.317,
+   "claude.recognizability": 2.117,
+   "claude.completeness": 2.083,
+   "claude.alignment": 2.167,
+   "sem_ok": 0.083,
+   "stable": 0.983,
+   "stable_and_semok": 0.083,
+   "mean_bricks": 129.4
+  },
+  "REF": {
+   "claude.cls": 0.683,
+   "claude.recognizability": 3.6,
+   "claude.completeness": 3.433,
+   "claude.alignment": 3.783,
+   "sem_ok": 0.617,
+   "mean_bricks": 130.6
+  }
+ },
+ "paired": {
+  "S-H.cls": [
+   -0.117,
+   -0.233,
+   0.0
+  ],
+  "S-H.recognizability": [
+   -0.4,
+   -0.65,
+   -0.167
+  ],
+  "S-H.completeness": [
+   -0.333,
+   -0.567,
+   -0.117
+  ],
+  "S-H.alignment": [
+   -0.483,
+   -0.733,
+   -0.25
+  ],
+  "S-H.sem_ok": [
+   -0.05,
+   -0.133,
+   0.017
+  ],
+  "S-H.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "S-H.claude.alignment": [
+   -0.483,
+   -0.733,
+   -0.25
+  ],
+  "G6-H.cls": [
+   -0.067,
+   -0.183,
+   0.05
+  ],
+  "G6-H.recognizability": [
+   0.017,
+   -0.183,
+   0.217
+  ],
+  "G6-H.completeness": [
+   0.05,
+   -0.15,
+   0.25
+  ],
+  "G6-H.alignment": [
+   -0.05,
+   -0.25,
+   0.133
+  ],
+  "G6-H.sem_ok": [
+   0.033,
+   0.0,
+   0.083
+  ],
+  "G6-H.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "G6-H.claude.alignment": [
+   -0.05,
+   -0.25,
+   0.133
+  ],
+  "SG-H.cls": [
+   -0.117,
+   -0.233,
+   0.0
+  ],
+  "SG-H.recognizability": [
+   -0.483,
+   -0.75,
+   -0.2
+  ],
+  "SG-H.completeness": [
+   -0.383,
+   -0.633,
+   -0.15
+  ],
+  "SG-H.alignment": [
+   -0.55,
+   -0.817,
+   -0.283
+  ],
+  "SG-H.sem_ok": [
+   -0.1,
+   -0.183,
+   -0.033
+  ],
+  "SG-H.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "SG-H.claude.alignment": [
+   -0.55,
+   -0.833,
+   -0.283
+  ],
+  "SG-G6.cls": [
+   -0.05,
+   -0.183,
+   0.067
+  ],
+  "SG-G6.recognizability": [
+   -0.5,
+   -0.75,
+   -0.267
+  ],
+  "SG-G6.completeness": [
+   -0.433,
+   -0.684,
+   -0.183
+  ],
+  "SG-G6.alignment": [
+   -0.5,
+   -0.767,
+   -0.25
+  ],
+  "SG-G6.sem_ok": [
+   -0.133,
+   -0.217,
+   -0.05
+  ],
+  "SG-G6.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "SG-G6.claude.alignment": [
+   -0.5,
+   -0.767,
+   -0.25
+  ],
+  "SG-S.cls": [
+   0.0,
+   -0.083,
+   0.1
+  ],
+  "SG-S.recognizability": [
+   -0.083,
+   -0.217,
+   0.033
+  ],
+  "SG-S.completeness": [
+   -0.05,
+   -0.167,
+   0.05
+  ],
+  "SG-S.alignment": [
+   -0.067,
+   -0.2,
+   0.05
+  ],
+  "SG-S.sem_ok": [
+   -0.05,
+   -0.117,
+   0.0
+  ],
+  "SG-S.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "SG-S.claude.alignment": [
+   -0.067,
+   -0.183,
+   0.05
+  ],
+  "S-G6.cls": [
+   -0.05,
+   -0.183,
+   0.083
+  ],
+  "S-G6.recognizability": [
+   -0.417,
+   -0.667,
+   -0.167
+  ],
+  "S-G6.completeness": [
+   -0.383,
+   -0.633,
+   -0.133
+  ],
+  "S-G6.alignment": [
+   -0.433,
+   -0.683,
+   -0.2
+  ],
+  "S-G6.sem_ok": [
+   -0.083,
+   -0.167,
+   0.0
+  ],
+  "S-G6.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "S-G6.claude.alignment": [
+   -0.433,
+   -0.7,
+   -0.2
+  ],
+  "H-REF.cls": [
+   -0.25,
+   -0.4,
+   -0.1
+  ],
+  "H-REF.recognizability": [
+   -1.0,
+   -1.333,
+   -0.667
+  ],
+  "H-REF.completeness": [
+   -0.967,
+   -1.3,
+   -0.65
+  ],
+  "H-REF.alignment": [
+   -1.067,
+   -1.383,
+   -0.733
+  ],
+  "H-REF.sem_ok": [
+   -0.433,
+   -0.567,
+   -0.317
+  ],
+  "H-REF.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H-REF.claude.alignment": [
+   -1.067,
+   -1.383,
+   -0.75
+  ],
+  "SG-REF.cls": [
+   -0.367,
+   -0.517,
+   -0.217
+  ],
+  "SG-REF.recognizability": [
+   -1.483,
+   -1.85,
+   -1.117
+  ],
+  "SG-REF.completeness": [
+   -1.35,
+   -1.717,
+   -1.0
+  ],
+  "SG-REF.alignment": [
+   -1.617,
+   -1.983,
+   -1.267
+  ],
+  "SG-REF.sem_ok": [
+   -0.533,
+   -0.65,
+   -0.417
+  ],
+  "SG-REF.claude.cls": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "SG-REF.claude.alignment": [
+   -1.617,
+   -1.967,
+   -1.283
+  ]
+ },
+ "claude_mismatch_control": {
+  "n": 30,
+  "align_true": 2.7,
+  "align_mismatch": 1.2,
+  "true_gt_mismatch": 0.7333333333333333,
+  "tie": 0.23333333333333334
+ },
+ "size_bias": {
+  "claude.recognizability": {
+   "within_arm_spearman_size_vs_score[H,S,G6,SG,REF]": [
+    -0.209,
+    -0.101,
+    -0.295,
+    -0.175,
+    0.274
+   ],
+   "within_prompt_spearman_dlogsize_vs_dscore": 0.168
+  },
+  "claude.alignment": {
+   "within_arm_spearman_size_vs_score[H,S,G6,SG,REF]": [
+    -0.252,
+    -0.131,
+    -0.341,
+    -0.145,
+    0.21
+   ],
+   "within_prompt_spearman_dlogsize_vs_dscore": 0.149
+  }
+ },
+ "stability_x_semantics": {
+  "H": {
+   "unstable&sem_bad": 36,
+   "stable&sem_bad": 13,
+   "unstable&sem_ok": 7,
+   "stable&sem_ok": 4
+  },
+  "S": {
+   "stable&sem_bad": 47,
+   "stable&sem_ok": 8,
+   "unstable&sem_bad": 5
+  },
+  "G6": {
+   "unstable&sem_bad": 12,
+   "stable&sem_bad": 35,
+   "stable&sem_ok": 11,
+   "unstable&sem_ok": 2
+  },
+  "SG": {
+   "stable&sem_bad": 54,
+   "stable&sem_ok": 5,
+   "unstable&sem_bad": 1
+  }
+ },
+ "H_fail_SG_fixed": {
+  "n": 42,
+  "SG_semok": 2,
+  "H_semok": 7,
+  "SG_minus_H_alignment": [
+   -0.69,
+   -1.048,
+   -0.357
+  ]
+ }
+}

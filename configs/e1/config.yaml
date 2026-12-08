@@ -1,0 +1,49 @@
+experiment: e1_learning_vs_verification
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: all_linear_attention_and_mlp
+  bias: none
+training:
+  objective: assistant_only_token_ce
+  prompt_mask_id: -100
+  sampled_structures: 4000
+  sample_seed: 0
+  max_len: 3072
+  dropped_too_long: 211
+  retained_structures: 3789
+  epochs: 5
+  steps: 1185
+  checkpoints:
+    ep1: {step: 237, tokens: 5140000}
+    ep5: {step: 1185, tokens: 25690000}
+  learning_rate: 2.0e-4
+  lr_scheduler: cosine
+  effective_batch_size: 16
+inference:
+  m1:
+    prompts: 90
+    classes: 15
+    budgets: [0, 1, 10, 50]
+    generation_seeds: 3
+    total_outputs: 2160
+  m2:
+    prompts: 42
+    classes: 21
+    checkpoints: [ep5]
+    budgets: [0, 50]
+    generation_seeds: 3
+    total_outputs: 252
+  dev30_exploratory:
+    prompts: 30
+    conditions: [B0, B50_sup, B50_nosup]
+    generation_seeds: 3
+    total_outputs: 540
+  max_retries_per_step: 32
+  fallback: unchecked_completion
+evaluation:
+  physics: p_frozen_gurobi_14.0.0_tol_1e-6
+  semantics: calibrated_openclip_top1
+  bootstrap_resamples: 10000

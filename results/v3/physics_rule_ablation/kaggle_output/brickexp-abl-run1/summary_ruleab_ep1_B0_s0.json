@@ -1,0 +1,12 @@
+{
+ "tag": "ruleab_ep1_B0_s0",
+ "arm": "budget",
+ "n": 30,
+ "ok": 3,
+ "ends": {
+  "eos": 29,
+  "length": 1
+ },
+ "gpu_seconds": 397.22200417518616,
+ "tokens": 74363
+}

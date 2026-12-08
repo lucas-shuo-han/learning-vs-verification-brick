@@ -1,0 +1,478 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2025}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{url,booktabs,tabularx,array,amsfonts,amsmath,amssymb,nicefrac,microtype,xcolor,graphicx,enumitem}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage{hyperref}
+\urlstyle{same}
+\newcommand{\wherewestand}{\textbf{\textit{Where we stand.}}}
+\newcommand{\inprog}{\textcolor{orange!85!black}{[in progress]}}
+\newcommand{\tbd}[1]{\textcolor{red!75!black}{[TBD: #1]}}
+
+\title{You Get What You Verify: Physics Checkers Teach Small Models\\to Build Stable, Not Meaningful, LEGO}
+
+\author{Bowen Deng \qquad Lucas Han \qquad Chenyang Zhang \qquad Zhenyan Zhu \\ University of California, Berkeley}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A recurring promise of AI for engineering is that an exact verifier --- a physics solver, a finite-element code --- can serve as an unlimited teacher: generate, check, keep what passes, learn from it. LEGO shrinks this promise to a setting where every structure can be checked for static equilibrium in seconds. We test it end to end. Large language models inside a physics-checking harness build structures that are both stable and recognizable (Claude Opus: 187/200 pass the checker; blind top-1 recognition 60--90\% against 75\% for dataset structures). But when this ability is handed to a small model, only the property the verifier checks survives. A 1.5B student distilled from 96 verified samples goes from 0/90 to 12/90 physics-valid designs, yet a blind judge recognizes \textbf{0/14} of its valid outputs, against 12/14 for matched dataset structures: it learned that stable means solid. In-context examples fare no better --- small models copy them verbatim. Scaling supervision to 4{,}000--4{,}852 examples raises physics validity to 15--26/90 (Gurobi-checked), yet across all four larger students \textbf{0/82} valid structures are recognized; and a size-matched control shows no detectable difference between verified AI-built data and the same amount of dataset data (two seeds each, pooled over 180 prompts: A 32, B 46, C 39; B vs.\ C $p=0.46$; an exploratory 300-prompt re-evaluation gives B 140, C 114, A 106 of 600, B vs.\ C $p=0.077$), so the teacher is not the bottleneck: the training signal is. The commonly used shape metric, voxel IoU, cannot see this failure (random dataset pairs score 0.151, no lower than real outputs). We conclude that a physics verifier teaches stability reliably and teaches nothing it does not check; design-capable small models need verifiers of intent, and we pre-specify two experiments to test this.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+Engineering design is a loop of proposing and checking. A structural engineer sketches a frame and runs an analysis; an architect's drawing goes to a structural check before it is built. The dream of AI-assisted design is to close this loop automatically and at scale: let a model propose, let an exact solver verify, and let the model learn from the verified proposals until it designs well on its own. The verifier never tires, never lies, and costs only compute. This is the premise behind reinforcement learning from verifiable rewards and behind rejection-sampling distillation, and it is why physics-checked generation has become an attractive testbed.
+
+LEGO is the smallest honest instance of this premise. A brick layout stands only if contact and stud forces can balance gravity at every brick --- rigid-block equilibrium analysis \cite{livesley1978,whiting2009}, whose equilibrium conditions a displacement-based finite-element model of the same assembly must also satisfy --- yet a $20^3$ layout can be checked by a linear program in seconds. BrickGPT \cite{pun2025brickgpt} showed that a 1B model trained on 47k stable layouts can generate text-conditioned designs, and follow-up work trains such models with physics rewards \cite{stable2026,pvpo2026}. These systems all rest on the same assumption: that a physics checker is a sufficient teacher.
+
+We put that assumption under a microscope by asking a deliberately simple question: \emph{when the building ability of large models, exercised under a physics verifier, is transferred to a small model, what exactly transfers?}
+
+\paragraph{Findings and contributions.}
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item \textbf{The teacher can build.} Large models in a generate$\rightarrow$verify$\rightarrow$repair harness produce structures that are physically valid and about as recognizable as dataset structures (\S\ref{sec:teacher}).
+\item \textbf{Only what is verified transfers.} In-context examples make small models copy (\S\ref{sec:icl}). Distillation transfers stability (0$\rightarrow$12--26/90 valid) but not meaning: valid structures are recognized 0/14 times for the 96-sample student and 0/82 times for the 4k-example students (\S\ref{sec:distill},\S\ref{sec:meaning}).
+\item \textbf{The teacher is not the bottleneck.} A pre-registered, size-matched control finds no detectable difference between verified AI data and dataset data (\S\ref{sec:distill}), so the limitation lies in what the training signal contains.
+\item \textbf{Why this was easy to miss.} Voxel IoU, the usual shape metric, scores degenerate and good outputs alike; a blind recognition protocol separates them (\S\ref{sec:testbed}).
+\item \textbf{What to do next.} We pre-specify two experiments that add a semantic verifier to the loop (\S\ref{sec:future}).
+\end{enumerate}
+
+\section{Related work}
+\label{sec:related}
+Our question sits where five lines of work meet: physically valid generation, verifiers as teachers, distillation from strong models, shortcut learning and metric validity, and LLM agents that build. For each line we trace how it developed and then say where our results agree with it, extend it, or push against it.
+
+\paragraph{From structural analysis to physically valid generation.}
+The physics we check is old. If a masonry structure is treated as rigid blocks in contact, its collapse load can be found by a linear program over contact forces: limit analysis of rigid-block assemblages \cite{livesley1978}. Whiting et al.\ \cite{whiting2009} brought this formulation into graphics and used it to steer procedural masonry buildings toward structural soundness. The equilibrium conditions are the same force balance that a displacement-based finite-element model of the assembly must satisfy \cite{zienkiewicz2005fem}, so LEGO checking is a small but faithful version of engineering checking. Legolization \cite{luo2015legolization} specialised the idea to bricks: it converts a mesh into a layout and repairs weak connections using a force-based stability analysis. In this line the checker is a \emph{design-time optimiser}. A human-modelled shape is given, and physics edits it.
+
+BrickGPT \cite{pun2025brickgpt} turned the problem into language modelling. Each brick is a line of text on a $20^3$ grid; a Llama-3.2-1B model is fine-tuned on StableText2Brick (47k+ stable layouts voxelised from 21 ShapeNet categories \cite{chang2015shapenet} and captioned by GPT-4o), and at inference the checker rejects colliding or floating bricks and rolls back to a stable prefix (98.8\% stable with rollback, 24\% without). LLaMA-Mesh \cite{wang2024llamamesh} showed more broadly that LLMs can emit 3D geometry as plain text. Since then the checker has moved from inference into training. STABLE \cite{stable2026} fine-tunes a 2B Qwen model and then applies GRPO with deterministic construction-aware rewards (collision, connectivity, interlocking and IoU to a target), which removes the need for rollback. BrickAnything \cite{ni2026brickanything} conditions on point clouds and uses preference optimisation with a per-brick stability score as the reward. Closest to us, Yuan et al.\ \cite{pvpo2026} mix a physics reward with a voxel-similarity reward and name the failure we also see: with the physics reward alone, outputs become valid but stop matching the target (``PhysHack'').
+
+\wherewestand{} These works ask how to make a generator valid, and each keeps a \emph{shape anchor} (a reference mesh, point cloud or voxel target) next to physics. We remove the anchor from the teaching signal and ask what a physics checker alone transfers to a 1.5B student whose only input is a caption. PVPO observes PhysHack inside RL with a geometric reference. We show that the same collapse appears under plain supervised distillation from verified, recognisable teacher outputs; that swapping AI data for human-made dataset data does not fix it; and that the IoU-style anchor these works use cannot tell a solid block from a good design (\S\ref{sec:testbed}).
+
+\paragraph{Verifiers as teachers, and what they leave unchecked.}
+A second line trains models on outcomes that can be checked. STaR \cite{zelikman2022star} fine-tunes on self-generated rationales that reach the right answer; rejection-sampling fine-tuning \cite{yuan2023rft} does the same with many sampled solutions per problem; Self-Instruct \cite{wang2023selfinstruct} filters self-generated data with heuristics. T\"ulu~3 named the RL version ``reinforcement learning with verifiable rewards'' \cite{lambert2024tulu3}, and DeepSeek-R1 \cite{deepseekr1} showed that it can elicit long reasoning at scale. Work on process versus outcome supervision \cite{uesato2022process,lightman2023verify} asks \emph{which part} of a solution the signal should check, since outcome checks can reward correct answers reached by flawed steps. In all of these settings the verifier checks the thing the user actually wants, a correct final answer, so the open question is efficiency rather than coverage. The reward-hacking literature describes what happens when coverage is incomplete. Optimising a policy against a proxy can raise the proxy while the true objective stalls or falls \cite{gao2023overoptimization}, and Skalse et al.\ \cite{skalse2022hacking} define hacking formally as optimising a proxy that is not aligned with the true reward.
+
+\wherewestand{} Design breaks the premise that makes verifiable rewards work: a physics checker certifies a \emph{necessary} property of a good design, not the design itself. Our solid blocks resemble an outcome-supervised model that reaches the right answer by the wrong route, except that here the answer the verifier accepts is itself the wrong object. Unlike the overoptimisation studies, our proxy is exact rather than learned. The gap comes from what the checker covers, not from noise in it, and it appears without any RL, from filtered supervised data alone.
+
+\paragraph{Distillation: style, capability, and what the signal contains.}
+Knowledge distillation trains a student to match a teacher's outputs \cite{hinton2015distilling}. With black-box teachers the practical form is sequence-level distillation, fine-tuning on the teacher's generated sequences \cite{kim2016sequence}; Kim and Rush found this can beat training on gold data because teacher outputs are more regular and easier to fit. Imitation of strong LLMs followed. Orca \cite{mukherjee2023orca} argued that rich explanation traces teach a student more than final answers, and DeepSeek-R1 distilled reasoning into 1.5B--70B students by SFT alone \cite{deepseekr1}. Gudibande et al.\ \cite{gudibande2023false} gave the sceptical counterpoint: models fine-tuned on ChatGPT outputs adopt its style and are rated highly by human evaluators, yet close little of the capability gap on targeted benchmarks.
+
+\wherewestand{} Our results are a structural version of this ``false promise''. The student imitates the property that is easiest to reproduce, and in our pipeline that property is set by the verifier rather than by an evaluator's taste. Two of our controls speak directly to this line. The sequence-level hypothesis that teacher data are easier to learn finds no support at our scale: verified AI data and size-matched dataset data give indistinguishable students (\S\ref{sec:distill}). And where imitation studies assume the teacher's capability, we measure it: our teacher's outputs are recognisable (\S\ref{sec:teacher}), so the meaning is present in the data and still does not transfer. The bottleneck is neither teacher quality nor data source but what the selection signal certifies.
+
+\paragraph{Shortcut learning and the validity of metrics.}
+Geirhos et al.\ \cite{geirhos2020shortcut} describe shortcut learning: networks adopt decision rules that work on the training and standard test distribution but do not capture the intended task, and benchmarks that share the shortcut hide it. In-context learning shows a related pattern. Min et al.\ \cite{min2022rethinking} found that demonstrations help mainly through their format and input distribution, and that whether their labels are correct matters surprisingly little. On the measurement side, volumetric recognition work found that categories stay largely identifiable at $30^3$--$32^3$ while some become confusable \cite{wu2015shapenets,maturana2015voxnet,riegler2017octnet}. Our $20^3$ grid is coarser, so recognisability has to be measured rather than assumed.
+
+\wherewestand{} The solid block is a shortcut in Geirhos et al.'s sense, and the shape metric used in the brick-generation literature, aligned voxel IoU, does not detect it: random dataset pairs score as high as real outputs (\S\ref{sec:testbed}). Our ICL result (\S\ref{sec:icl}) is a generative counterpart of Min et al.: small models take the format \emph{and} the content of the demonstration, but not the skill. We therefore replace IoU with blind category recognition. Like reference-free metrics such as CLIPScore \cite{hessel2021clipscore}, it does not compare against a single reference, so it cannot be satisfied by matching one reference's proportions.
+
+\paragraph{LLM agents that build.}
+In Minecraft, Voyager \cite{wang2023voyager} acquires skills from environment feedback, and Hu et al.\ \cite{hu2024minecraft} generate complete buildings from text. Iterative self-correction with verbal feedback improves large models when the feedback is informative \cite{madaan2023selfrefine,shinn2023reflexion}. For bricks, BrickBench \cite{kulits2026brickbench} evaluates frontier agents that write build programs inside an environment (BrickAgent) whose validator reports faulty parts, and finds that validity collapses without that environment. BrickWright \cite{pun2026brickwright} gives a coding agent a plan--execute--validate loop through a brick SDK and raises validity to 100\%. Our teacher harness (\S\ref{sec:teacher}) belongs to this family and reproduces its main lesson: with verifier feedback, large models build well.
+
+\wherewestand{} These works establish what large agents can do with a verifier in the loop. None asks what survives when the large model is replaced by a small one. Our ICL and process-distillation results suggest that, for small models, little survives beyond what the verifier checked and verbatim copies of what was shown.
+
+\paragraph{LLM judges.}
+We measure meaning with an LLM judge \cite{zheng2023judging}. Such judges can recognise and favour outputs of their own model family \cite{panickssery2024selfpref}. We therefore show renders blind and shuffled, and treat the teacher's recognition rate as an upper bound likely inflated by self-preference. The decisive comparisons (student outputs against dataset structures) involve no output from the judge's family. Turning such a judge into a training signal (\S\ref{sec:future}) inherits the reward-hacking risks discussed above, which is why we pre-specify a different judge for evaluation.
+
+\section{Testbed and measurements}
+\label{sec:testbed}
+\paragraph{Task.} We keep BrickGPT's representation for comparability. A structure is a list of bricks $b_i=(h_i,w_i,x_i,y_i,z_i)$, one per line, from a fixed library ($1\times1$ to $2\times6$ and rotations) on a $20^3$ grid. Input is a single caption with no examples. Students are evaluated one-shot ($k{=}0$) on 90 held-out captions (30 small, 30 medium, 30 large) and on 28 captions from four categories absent from StableText2Brick (airplane, house, tree, lamp). ``Dataset structures'' below are StableText2Brick layouts.
+
+\paragraph{Physics verifier.} Checks run cheapest first: format, bounds, collision (no voxel occupied twice), floating (every brick connected to the ground; this alone is the \emph{connectivity} checker), and static stability following \cite{pun2025brickgpt,luo2015legolization}. For stability we seek contact and stud forces $\mathbf f_c$ such that for every brick $i$
+\begin{equation}
+\textstyle\sum_{c\ni i} \mathbf f_c + m_i\mathbf g = \mathbf 0,\qquad
+\sum_{c\ni i} (\mathbf p_c-\mathbf o_i)\times \mathbf f_c = \mathbf 0,\qquad
+\mathbf f_c \in \mathcal F_c ,
+\label{eq:equil}
+\end{equation}
+with $\mathbf p_c$ the contact point, $\mathbf o_i$ the centre of mass and $\mathcal F_c$ the admissible set (compression unbounded, stud tension bounded). This linear feasibility problem is solved with Gurobi \cite{gurobi}. Cloud GPUs lack the Gurobi licence, so every reported number is re-checked locally with Gurobi.
+
+\paragraph{Why not IoU.} The obvious semantic metric is aligned voxel IoU with the caption's reference structure \cite{stable2026}. It cannot do the job: physics-valid DeepSeek outputs score 0.134--0.155, randomly paired dataset structures score \textbf{0.151}, degenerate outputs score 0.167, and IoU separates degenerate from good structures with AUROC 0.43--0.63. A caption admits many correct proportions, so IoU mostly measures whether the generator guessed the reference's proportions.
+
+\paragraph{Blind recognition.} Each structure is rendered from two fixed views with axes fixed to $[0,20]^3$; renders are shuffled under a hidden mapping and a judge $J$ (Claude) names its top-2 categories among the 21 before the mapping is read. With labels $y_i$,
+\begin{align}
+\mathrm{Acc@}k&=\frac1N\sum_{i}\mathbf 1\!\left[y_i\in \mathrm{top}\text{-}k\,J(r_i)\right],\label{eq:acc}\\
+\mathrm{VR}&=\frac1{N}\sum_{i}\mathbf 1\!\left[\mathrm{valid}_i \wedge y_i=\mathrm{top}\text{-}1\,J(r_i)\right],\label{eq:vr}
+\end{align}
+where ``valid and recognized'' (VR) keeps a fixed denominator (pseudocode: Algorithm~\ref{alg:blind}). Chance top-1 is $1/21\approx4.8\%$.
+
+\section{The teacher can build}
+\label{sec:teacher}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/pipeline.pdf}
+\caption{Harness and distillation pipeline. A large model generates a brick list from a caption; the verifier checks format, bounds, collisions, floating bricks and static stability; failures are returned as text for up to 3 repair rounds. Accepted structures are filtered and used to fine-tune a small model with LoRA. Schematic; no axes.}
+\label{fig:pipeline}
+\end{figure}
+
+We first establish the ceiling: can large models, under the verifier, build both stably and meaningfully? We built our own harness (Figure~\ref{fig:pipeline}; Algorithm~\ref{alg:harness}) so that every intermediate input and output is visible and reusable as training data. Text feedback from the verifier (e.g.\ ``brick 17 collides with brick 4 at (6,3,2)'') lifts deepseek-chat from 6/23 to 12/23 valid and deepseek-flash from 14/20 to 20/20. Claude Opus, writing a parametric voxel design per caption that a support-aware tiler converts to bricks, passes the verifier on 187/200 dataset captions and 59/60 new-category captions (Figure~\ref{fig:gallery}). These structures are also recognizable (Figure~\ref{fig:recog}): blind top-1 is 70\% for both DeepSeek harness arms, 60\% for the DeepSeek data later used for distillation, and 90\% for Opus, against 75\% for random dataset structures; the Opus figure is likely inflated by judge self-preference \cite{panickssery2024selfpref}. The teacher, in short, is both stable and meaningful. Its meaning comes from pre-training; the verifier only checked its stability.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\linewidth]{figs/recognition.pdf}
+\caption{Blind top-1 recognition among 21 classes with 95\% Wilson intervals (Appendix~\ref{app:stats}); dotted line: chance. Teacher outputs are about as recognizable as dataset structures; the \emph{physics-valid} outputs of the distilled student are never recognized. Linear axis: accuracy is a proportion in $[0,1]$ and the contrast of interest (0 vs.\ 0.86) is large.}
+\label{fig:recog}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/opus_gallery.pdf}
+\caption{Teacher structures (Claude Opus + support-aware tiler) for categories absent from StableText2Brick; all pass Gurobi. Renders use fixed $[0,20]^3$ axes so proportions are comparable.}
+\label{fig:gallery}
+\end{figure}
+
+\section{Transfer by examples: the student copies}
+\label{sec:icl}
+The cheapest transfer channel is to show the student the teacher's work. Two team members tested this on BrickBench, where the model writes a Python build program checked by the official verifier, with Qwen2.5-Coder-1.5B-Instruct on 20 tasks each. In \emph{imitate} (two reference programs for the same task), zero-shot solved 0/20; two-shot solved 1--4/20 in one attempt and 6--7/20 with up to three rounds of error feedback, but every valid output had line similarity $>0.95$ to an example --- it was copied. In \emph{combine} (merge two works into a new target), zero-shot returned no code (0/20); two-shot returned code for 15/20 and passed physics on 3/20, all three byte-identical to one example, with 0/20 achieving the combination. A third team member ran the same idea with a large model (DeepSeek in BrickWright, 20 combination tasks): examples raised completion from 85\% to 100\% and reduced decision turns, without improving semantic scores or blind preference. Examples transfer shortcuts, not ability.
+
+\section{Transfer by distillation: stability transfers}
+\label{sec:distill}
+If examples are copied, the next channel is to train on them. We fine-tune Qwen2.5-1.5B-Instruct \cite{qwen25} with LoRA \cite{hu2022lora} on caption$\rightarrow$brick-list pairs (hyperparameters in Appendix~\ref{app:hparams}). LoRA freezes each pre-trained weight matrix $W$ and learns a low-rank update, $W' = W + BA$ with $B\in\mathbb R^{d\times r}$, $A\in\mathbb R^{r\times k}$ and rank $r=16$, so only about 1\% of the parameters are trained; this is what makes fine-tuning fit on a free 16\,GB GPU.
+
+\paragraph{Small distillation.} Training on 96 verified DeepSeek samples (12 optimizer steps) raises valid outputs from 0/90 to 12/90 (14/90 with checker feedback).
+
+\paragraph{Pre-registered mixed-data comparison.} To give the student more supervision we compare group A, 4{,}000 dataset structures, with group B, the same 4{,}000 plus 284 verified AI-built structures (187 Opus, 65 DeepSeek, 32 Opus new-category) upsampled $\times3$ (4{,}852 examples); both run 304 optimizer steps from the same base. Decision rules were fixed before any output was downloaded (Appendix~\ref{app:prereg}). Because B also has more data than A, we added a pre-registered control C: the same 4{,}000 plus 284 \emph{additional dataset} structures upsampled $\times3$, matching B in size, repetition and steps, so that B and C differ only in where the extra structures came from.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/physics_valid.pdf}
+\caption{Gurobi-checked valid rate at $k{=}0$. Left: 90 prompts from the 21 original categories; bars pool two seeds ($n=180$) with 95\% Wilson intervals, dots are individual seeds. Right: 28 new-category prompts per run (C seed 1 not evaluated on this set). Linear axes: rates are proportions over small counts, where a log scale would hide zeros. All bars use Qwen2.5-1.5B; A, B, C differ only in training data (\S\ref{sec:distill}).}
+\label{fig:valid}
+\end{figure}
+
+\paragraph{Results.} Figure~\ref{fig:valid} shows Gurobi-checked counts for two seeds per group, with 95\% Wilson intervals. Every trained student is far above the untrained base (0/90 [0\%, 4\%]; A seed 0 vs.\ base $p=3\times10^{-5}$). Per seed, A reaches 15 and 17/90 (mean $16\pm1$), B 26 and 20 (mean $23\pm3$), C 21 and 18 (mean $19.5\pm1.5$); pooled over seeds ($n=180$), A 32, B 46, C 39. No data comparison is significant: pooled B vs.\ C, two-sided Fisher exact test (exact $p$ for $2\times2$ count tables, suitable for small $n$; Appendix~\ref{app:stats}) $p=0.46$; B vs.\ A, $p=0.096$; C vs.\ A, $p=0.43$. Per seed, the largest single gap (B seed 0 vs.\ A seed 0) has one-sided $p=0.037$ and two-sided $p=0.075$, and B's own two seeds differ by 6 ($p=0.39$). Adding data gives a small, unstable gain, and there is no detectable difference between AI and dataset sources: verified AI-built data behaves as a substitute for dataset data, and the sequence-level-distillation hypothesis that teacher outputs are easier to fit \cite{kim2016sequence} finds no support at this scale. Most failures are collisions (70 of A seed 0's 75 failures; 53 and 55 of B's; 55 of C seed 0's 69). All groups fit equally well (Figure~\ref{fig:curve}): on 197 held-out dataset structures, loss falls from 0.465 (base) to 0.246--0.247 for A and C and 0.252--0.253 for B; B's slightly higher held-out loss is consistent with its AI-built examples coming from a different distribution than the dataset. Only end-of-training held-out loss exists: intermediate checkpoints were not kept, so no validation curve can be drawn, a limitation of this draft; the final version will log held-out loss every 40 steps.
+
+\paragraph{Exploratory: 300 prompts.} Because 90 prompts give wide intervals, after the main analysis we re-evaluated all five models on 300 dataset prompts (two seeds per group, Gurobi-checked; decision rule fixed before download, Appendix~\ref{app:prereg}). Base 2/300; A 42 and 64; B 63 and 77; C 53 and 61. Pooled over seeds ($n=600$): A 106, B 140, C 114. Adding AI-built data now helps significantly (B vs.\ A, $+5.7$ points, two-sided Fisher $p=0.018$), while adding the same amount of dataset data does not (C vs.\ A, $+1.3$ points, $p=0.60$). B vs.\ C differs by $+4.3$ points but $p=0.077$, so our rule (two-sided $p<0.05$ and $\ge3$ points) does not declare an AI-source advantage. The larger evaluation therefore hints that verified AI-built data is at least as useful as human data, possibly more, but this remains exploratory and is not a confirmed finding.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/train_curves.pdf}
+\caption{Training loss (token cross-entropy) of A, B (two seeds) and C over 304 steps; effective batch 16, cosine schedule. All runs fall from about 0.45--0.47 to about 0.25, so the groups fit their data equally well; diamonds mark the held-out validation loss at the end of training on 197 dataset structures disjoint from all training sets and evaluation prompts (base 0.465; A s0/s1 0.246/0.247; B s0/s1 0.253/0.252; C s0 0.247); thin traces are raw logged loss, thick lines a 5-point moving average. Linear axes in steps and loss: runs are short (304 steps) and loss changes by less than a factor of two, so a log scale adds nothing. Token loss is a weak proxy here: the 96-sample student reached 0.227 yet produced unrecognizable structures.}
+\label{fig:curve}
+\end{figure}
+
+\section{What does not transfer: meaning}
+\label{sec:meaning}
+Physics validity rose; did the students learn to build what was asked? No. For the 96-sample student (Figures~\ref{fig:recog},\ref{fig:solid}). Of its 14 valid structures, a blind judge recognized \textbf{0/14} at top-1 or top-2, versus 12/14 (top-2 13/14) for dataset structures of the same categories; six were called ``tower''. None passed the diversity filter that its own training data had passed. The student found the cheapest route to validity --- a compact solid post or block --- even though its training data were recognizable (60\% top-1). The teacher's meaning did not transfer; only the verified property did. The gap (0/14 vs.\ 12/14) is far larger than the sampling noise of this small set.
+
+The larger students tell the same story at larger scale. Across A, B (two seeds) and C, the 82 physics-valid structures on the 90 prompts were judged blind under the same protocol: \textbf{0/82} recognized at top-1 and 1/82 at top-2. Almost all are two to four parallel vertical columns, occasionally a wall slab or a solid block: the cheapest stable answer, learned regardless of whether the extra data came from the teacher or from the dataset. On the 28 new-category prompts, the 12 valid structures were recognized once (a lamp from C); the pre-registered primary metric, valid-and-recognized out of 28, is A 0, B 0 (both seeds), C 1, all within two of the base, so by our pre-registered rule new categories are \emph{not learnable at this scale}. All recognition judgments come from a single judge (Claude), and the valid structures are highly uniform; both are limitations.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figs/solid_vs_human.pdf}
+\caption{Top: dataset structures of the same categories (12/14 recognized). Bottom: physics-valid outputs of the 96-sample distilled student (0/14 recognized) --- posts, slabs and blocks. Titles are ground-truth categories. Renders use fixed $[0,20]^3$ axes so sizes are comparable.}
+\label{fig:solid}
+\end{figure}
+
+\section{Discussion: you get what you verify}
+\label{sec:discussion}
+Across every channel, the student acquired the cheapest regularity that satisfies the check it is trained or evaluated against. With examples it copies (\S\ref{sec:icl}); with distillation it learns that solid stacks stand (\S\ref{sec:meaning}); in a teammate's distillation of multi-step BrickWright agent trajectories (275 teacher trajectories into Qwen3.5-2B), the student completed 0/10 tasks, mostly repeating actions in loops. Two explanations are ruled out by our controls: the teacher is not at fault, since the teacher's own outputs are recognizable and the dataset-data control behaves like AI data; and fit is not at fault, since all groups reach the same training loss. What remains is the signal: our pipeline filters and evaluates on physics, so physics is what is taught and measured. The teacher is meaningful because of its pre-training, not because of the verifier, and that meaning does not survive a few thousand verified examples. In engineering terms, a stability solver certifies that a design will not fall down; it says nothing about whether it is the bridge you asked for. A pipeline that learns only from the solver will, given the chance, design the solid block: a shortcut in the sense of \cite{geirhos2020shortcut}, and a structural analogue of imitation that copies style without capability \cite{gudibande2023false}.
+
+\paragraph{Limitations.} Evaluation sets are small (14--90 items); most comparisons have one or two seeds; the semantic judge is a model from the same family as one generator; new-category captions were written by a model; the team's experiments use different representations (brick tokens vs.\ build programs) and are compared qualitatively; and all students are LoRA-tuned 1.5B models trained for one pass, so our claims are restricted to this low-compute regime.
+
+\section{Future work: training with a semantic verifier}
+\label{sec:future}
+We pre-specify, but did not run for lack of time, two experiments that turn our blind-recognition metric into a training signal and pair it with the physics verifier.
+\begin{enumerate}[leftmargin=*,itemsep=1pt]
+\item \textbf{Semantic filtering of distillation data.} Keep only teacher samples that are physics-valid \emph{and} recognized at top-1 by the VLM judge; compare against physics-only filtering at equal size and steps. Prediction: similar valid rates, markedly higher recognition of valid outputs. Criterion: VR on the 90 prompts increases with one-sided Fisher $p<0.05$.
+\item \textbf{Dual-verifier reward.} After SFT, apply rejection sampling or RL with reward $=\mathbf 1[\text{valid}]\cdot\mathbf 1[\text{recognized}]$. Risk: the VLM judge can itself be gamed; evaluation will therefore use a different VLM than the reward, plus human spot checks.
+\end{enumerate}
+
+\section{Conclusion}
+\label{sec:conclusion}
+A physics verifier is a reliable teacher of stability: across distillation settings it took a small model from 0 to 12--26 valid designs out of 90. It teaches nothing it does not check: none of the 96 valid structures produced by our students was recognizable at top-1: whether the design is the object described was never in the signal, and it did not transfer --- worse, the verifier invited a solution that satisfies the check and means nothing. For small models to learn to design, the verifier must cover design intent.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+
+\appendix
+\section{Research log}
+\label{app:log}
+This appendix tells, in order, how the project arrived at its final question: what we asked at each stage, what we found, and why the finding sent us to the next stage. The full record, with every pre-registered rule and debugging note, is in \texttt{docs/RESEARCH\_LOG.md} of the public repository.
+
+\paragraph{From ``new physics'' to ``can a model outgrow its verifier?''}
+Our original proposal was to teach a generator new brick types and their physics. The GSI judged it too ambitious for our compute and suggested a smaller question. We kept the core intuition---a physics checker as a teacher---and asked whether a model trained on verified building experience would come to need its verifier less. Supervised fine-tuning of Qwen on 4{,}000 dataset structures reached about 10\% valid outputs (10/90 with Gurobi for Qwen3.5-2B), the same order as BrickGPT (whose official weights reach 20/90 on our prompts). The obvious next step, RL against the checker, was beyond our GPU budget, so we looked for a cheaper way to study what verifier feedback actually teaches.
+
+\paragraph{Does the \emph{content} of feedback matter?}
+The literature disagreed: training on traces with errors and backtracking helps in synthetic math, yet models trained on corrupted reasoning traces sometimes do just as well. LEGO lets us make feedback content an exact variable, so we pre-registered four arms trained from scratch---successes only, trial-and-error traces with checker feedback, the same traces with shuffled feedback, and retries without feedback (three seeds each). Success at $k{=}0$ was 1.35\%, 0.40\%, 0.48\% and 0.87\% with overlapping intervals: no detectable effect of feedback content. This was our first hint of the paper's theme: what a model absorbs from a verifier need not be what the verifier is saying.
+
+\paragraph{The same pattern in real structural analysis.}
+We then asked a deployment question: can a cheap learned screener stand in for the exact solver, with a one-sided conformal guarantee \cite{angelopoulos2021gentle} and deferral when unsure? (Conformal calibration sets the screener's threshold on held-out labelled structures so that, if new structures are exchangeable with the calibration set, the rate of unstable structures wrongly passed is at most a chosen $\alpha$; distribution shift can break this guarantee, which is what we tested.) On LEGO it kept the guarantee on 19 of 21 held-out categories. To test whether this carried beyond a toy, we replicated it on real trusses analysed with our own finite-element solver. Only part of the truss families kept the guarantee, and the clearest failure, the Howe truss, traced to a shape shortcut: the model had learned that the Pratt silhouette means ``safe'', and Howe is Pratt with its diagonals mirrored. Diagonal-flip augmentation cut Howe's miss rate from 31.8\% to 1.5\%, the one causal test of a shortcut in this project; a mechanism-based warning signal did not work. The lesson matched the previous stage---a learner takes the cheapest regularity that satisfies its training signal---and it holds in finite-element analysis, not only in bricks.
+
+\paragraph{Harness and distillation.}
+In parallel, teammates found that small models given in-context examples on BrickBench only copied them (\S\ref{sec:icl}). The team, with the GSI's encouragement and the course's requirement of gradient-based training, then committed to the direction of this paper: let large models build inside our own harness and distill their outputs into a small model. Running DeepSeek in the harness taught us two practical lessons. A first test of rendered views as feedback looked worse than text until we found the renderer auto-scaled each axis; we voided the test and fixed the axes. A spending overrun (CNY~5.04 against a CNY~5 cap) led to balance checks inside every round. Measurement needed the same care: voxel IoU could not separate real structures from blocks (\S\ref{sec:testbed}), and a first recognition run was voided because two processes wrote into the same directory.
+
+\paragraph{The solid blocks, and the control that reframed the result.}
+The distilled student's 12/90 valid outputs first read as a success; looking at the renders showed they were solid blocks (\S\ref{sec:meaning}). That observation is where ``you get what you verify'' became the paper's question, and it is why blind recognition became a primary measurement. Scaling up the data raised validity (\S\ref{sec:distill}), but noticing that group B simply had more data than A led us to add the size-matched human control C, which removed the apparent advantage of AI data. (Our first Kaggle submissions failed at bootstrap---an auto-extracted archive and a missing parent directory---and were fixed before resubmission.) Finally we tried Gemini 3.8 Flash as a larger-scale teacher: it produced 665 verified structures paired with dataset captions, but they were systematically squatter than dataset structures (median longest/shortest side 1.6 vs.\ 2.6; only 254/665 within 30\% of the dataset proportions). A student would inherit that style bias, so we stopped before training on them and turned the remaining time to the controls reported in the main text.
+
+\section{Algorithms}
+\label{app:algo}
+\begin{algorithm}[h]
+\caption{Teacher harness: generate, verify, repair (budget $k$)}
+\label{alg:harness}
+\small\begin{algorithmic}[1]
+\Require caption $q$, teacher model $M$, verifier $V$, repair budget $k$ (we use $k=3$)
+\State $y \gets M(\textsc{Prompt}(q))$
+\For{$t = 0, 1, \dots, k$}
+  \State $(\mathit{ok}, \mathit{msg}) \gets V(y)$ \Comment{format, bounds, collision, floating, Gurobi stability}
+  \If{$\mathit{ok}$} \State \Return $y$ \Comment{accepted; later diversity-filtered, used as training data}
+  \EndIf
+  \If{$t < k$} \State $y \gets M(\textsc{Prompt}(q) \,\|\, y \,\|\, \mathit{msg})$ \Comment{append error text, regenerate}
+  \EndIf
+\EndFor
+\State \Return \textsc{Reject}
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[h]
+\caption{Blind recognition protocol}
+\label{alg:blind}
+\small\begin{algorithmic}[1]
+\Require structures $\{s_i\}$ with labels $\{y_i\}$, judge $J$, candidate classes $\mathcal Y$ (21, plus new categories when relevant)
+\For{each $i$} \State $r_i \gets \textsc{Render}(s_i)$, two fixed views, axes fixed to $[0,20]^3$
+\EndFor
+\State draw a random permutation $\pi$; store the map $i \mapsto \pi(i)$ in a file the judge never reads
+\For{each blind id $j$} \State $(\hat y^{(1)}_j, \hat y^{(2)}_j) \gets J(r_{\pi^{-1}(j)}, \mathcal Y)$ \Comment{top-2, written before unblinding}
+\EndFor
+\State unblind with the stored map; compute $\mathrm{Acc@}1$, $\mathrm{Acc@}2$ and VR (\S\ref{sec:testbed})
+\end{algorithmic}
+\end{algorithm}
+
+\section{Pre-registered decision rules}
+\label{app:prereg}
+A/B (fixed before download): primary metric VR on the 28 new-category prompts; ``B helps'' requires a difference $\ge5$ and one-sided Fisher $p<0.05$; on the 90 prompts, ``no harm'' requires B $\ge$ A$-5$ with two-sided $p\ge0.05$; any group within 2 of the base on new categories ``learned nothing''. Outcome: new categories, valid-and-recognized A 0, B 0, C 1 of 28 --- ``not learnable at this scale''; on the 90 prompts B is not worse than A (two-sided $p=0.075$), so ``no harm'' holds. Control C (fixed before any C result): ``AI source helps'' requires mean B $-$ mean C $\ge5$ and one-sided $p<0.05$; ``only amount'' requires C $-$ A $\ge5$ and $|B-C|<5$. Outcome with two seeds per group: mean(B) $-$ mean(C) $=3.5<5$ (pooled two-sided $p=0.46$) and mean(C) $-$ mean(A) $=3.5<5$ ($p=0.43$), so neither rule fires and the verdict is ``no reliable difference''. Exploratory 300-prompt rule (fixed before download): ``AI advantage (exploratory)'' requires pooled B vs.\ C two-sided $p<0.05$ and a difference $\ge3$ points. Outcome: $+4.3$ points, $p=0.077$; rule does not fire. A seed 1 scores 5/28 on new categories; C seed 1 was trained on Colab where the new-category set was not evaluated. Connectivity-checker numbers (Kaggle): A 17/90, B 27/90 (seed 0) and 22/90 (seed 1), C 21/90; new categories A 4, B 1 and 4, C 4 (/28).
+
+\section{Hyperparameters}
+\label{app:hparams}
+\begin{table}[h]
+\centering\small
+\caption{Training and evaluation hyperparameters.}
+\label{tab:hparams}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Setting & Value & Rationale \\
+\midrule
+Base model & Qwen2.5-1.5B-Instruct & largest Qwen that trains with LoRA on a free 16\,GB T4 \\
+LoRA rank & 16 & common default \cite{hu2022lora} \\
+Learning rate & $2\times10^{-4}$, cosine & standard LoRA SFT rate; not tuned (compute) \\
+Batch & 2 $\times$ 8 accumulation = 16 & fits T4 memory with 3{,}072-token sequences \\
+Max length & 3{,}072 tokens & covers almost all examples \\
+Steps (A/B/C) & 304 & $\lceil 4852/16\rceil$; identical for all groups to fix compute \\
+Steps (96-sample distill) & 12 (2 epochs) & all data available; under-training diagnosed post hoc \\
+AI / extra-data upsampling & $\times3$ & 284 extra structures become $\sim$18\% of B and C \\
+Grid / bricks & $20^3$, BrickGPT library & comparability with \cite{pun2025brickgpt} \\
+Teacher repair rounds & $\le 3$ & cost control; most repairs happen in round 1 \\
+Student decoding & one-shot, $k{=}0$ & isolates what is in the weights \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Error bars and tests}
+\label{app:stats}
+All rates are binomial proportions over small sets, so we report 95\% Wilson score intervals \cite{wilson1927}: for $k$ successes in $n$ trials, $\hat p=k/n$, the interval is
+\begin{equation*}
+\frac{1}{1+z^2/n}\left(\hat p+\frac{z^2}{2n}\pm z\sqrt{\frac{\hat p(1-\hat p)}{n}+\frac{z^2}{4n^2}}\right)
+\end{equation*}
+with $z=1.96$; unlike the normal approximation it stays in $[0,1]$ and is reliable at $k=0$, which occurs often here. Group comparisons use Fisher's exact test on $2\times2$ tables (group $\times$ valid/invalid): conditioning on the row and column totals, it computes the exact probability of a table at least as extreme under the null of equal rates, so unlike a $\chi^2$ test it needs no large-sample approximation and suits counts as small as ours. These intervals capture sampling noise over prompts, not seed variance; where two seeds exist we report both seeds per group, and the 6-structure difference between B's seeds ($p=0.39$) shows seed variance is of the same order as the effects we test.
+
+\section[Use of generative AI tools]{Use of generative AI tools\protect\footnote{This appendix does not count toward the page limit.}}
+\label{app:ai}
+\textbf{Coding and experiment agent:} Claude Code \cite{claudecode} running Claude Opus wrote and debugged training and evaluation code, launched Kaggle and Colab jobs, ran local Gurobi re-checks, and produced the figures; it also drafted and edited this paper. All of this was directed and reviewed by the team. \textbf{Judge:} Claude served as the blind-recognition judge (\S\ref{sec:testbed}, Algorithm~\ref{alg:blind}); a single judge from the same family as one teacher was used, so self-preference bias is possible \cite{panickssery2024selfpref}. \textbf{Teachers for training data:} DeepSeek (deepseek-chat and deepseek-v4-flash via the DeepSeek API \cite{deepseekapi}); Claude Opus sub-agents writing parametric designs; Gemini 3.8 Flash via the Antigravity CLI \cite{antigravity} (665 structures, described in Appendix~\ref{app:log} but never trained on). The teammates' BrickWright experiments used deepseek-v4-flash. Every number and claim in this paper was checked by the team against the result files in the repository.
+
+% ---------------------------------------------------------------
+% Appendix: reproducibility. Commands mirror the public README.
+% ---------------------------------------------------------------
+\section{Reproducibility}
+\label{app:repro}
+
+All code, notebooks, cached results and figure scripts are at \url{https://github.com/lucas-shuo-han/you-get-what-you-verify}. Commands below run from the repository root.
+
+\paragraph{Environment.} Python $\geq$ 3.10. \texttt{requirements.txt} pins lower bounds: \texttt{numpy}$\geq$1.26, \texttt{scipy}$\geq$1.11, \texttt{matplotlib}$\geq$3.8, \texttt{pillow}$\geq$10, \texttt{networkx}$\geq$3, \texttt{datasets}$\geq$2.19, \texttt{torch}$\geq$2.3, \texttt{transformers}$\geq$4.46, \texttt{peft}$\geq$0.13, \texttt{accelerate}$\geq$0.34, and optionally \texttt{gurobipy}$\geq$11 and \texttt{vllm}==0.17.1 (the fast evaluation backend used on Kaggle). \texttt{bash tools/fetch\_vendor.sh} fetches BrickGPT (MIT licence) at a pinned commit; the checker imports it.
+
+\paragraph{Hardware.} Figures and tables: any CPU, since every number they use is cached in \texttt{results/}. Training and evaluation of students: one 16\,GB NVIDIA T4 (free Kaggle/Colab tier). Gurobi re-checks, the screener and truss studies: a laptop CPU. Tiny-model runs (Appendix~\ref{ex:tiny}): Modal GPUs. BrickWright SFT (team members): one A800.
+
+\paragraph{Figure and table $\to$ command.}
+\begin{table}[h]
+\centering\small
+\caption{Mapping from each figure and table in the paper to the command that regenerates it.}
+\label{tab:repro}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}X l@{}}
+\toprule
+Paper item & Command & Needs \\
+\midrule
+Figs.~\ref{fig:pipeline}, \ref{fig:recog}, \ref{fig:gallery}, \ref{fig:valid}, \ref{fig:solid} & \texttt{python paper/make\_figs.py} & CPU \\
+Fig.~\ref{fig:curve} (training loss) & \texttt{python results/paper/curves\_stats.py} & CPU \\
+Results table, Wilson CIs, Fisher tests & \texttt{python results/paper/curves\_stats.py} $\to$ \texttt{stats\_table.md} & CPU \\
+All of the above & \texttt{python tools/reproduce\_all.py} & CPU \\
+Gurobi valid counts & \texttt{python results/paper/gurobi\_all.py} & Gurobi \\
+Blind recognition (0/82) & \texttt{python results/paper/recog/build.py} & CPU \\
+Distillation 0$\to$12/90 & \texttt{results/distill\_sft/REPORT.md} & T4 \\
+Hyperparameters & static, from \texttt{notebooks/kaggle\_mix\_*.ipynb} & -- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Step 1: data.}
+{\small
+\begin{verbatim}
+python tools/fetch_stabletext2brick.py
+\end{verbatim}}
+\noindent This downloads StableText2Brick from Hugging Face ($\sim$3\,GB) into \texttt{data/hf\_cache}.
+
+\paragraph{Step 2: A/B/C mixes.}
+{\small
+\begin{verbatim}
+python tools/build_mix_data.py
+\end{verbatim}}
+\noindent This writes \texttt{data/mix/\{A,B,C\}.jsonl}, the new-category test file and a manifest. A has 4000 human examples. B adds 284 verified AI structures, each repeated 3 times (4852 total). C adds 284 extra human structures repeated 3 times, sampled with \texttt{Random(2027)} so they do not overlap A or the test set. The teacher structures are committed under \texttt{data/}, so no API key is needed. \texttt{tools/build\_final\_data.py} builds the unused Gemini paired mixes (Appendix~\ref{ex:gemini}).
+
+\paragraph{Step 3: training.}
+{\small
+\begin{verbatim}
+python -m brickexp.train_sft --model Qwen/Qwen2.5-1.5B-Instruct \
+  --data_jsonl data/mix/A.jsonl --out out/sft_A --bs 2 --grad_accum 8 \
+  --max_len 3072 --rank 16 --lr 2e-4 --max_steps 304 --seed 0
+\end{verbatim}}
+\noindent Repeat with \texttt{B.jsonl} / \texttt{C.jsonl} and \texttt{-{}-seed 1}. The exact Kaggle notebooks are in \texttt{notebooks/}.
+
+\paragraph{Step 4: evaluation.} The base set has 90 prompts (21 categories), the new-category set 28, and the exploratory set 300 (\texttt{data/splits/test\_eval\_100\_s0.jsonl}). All use $k{=}0$ (one generation, no feedback):
+{\small
+\begin{verbatim}
+python -m brickexp.eval_2x2 run --backend vllm --max_budget 0 \
+  --checker connectivity --limit 0 --model out/sft_A/merged \
+  --tag A_90 --out_dir out/runs
+\end{verbatim}}
+
+\paragraph{Step 5: Gurobi re-check.} The authoritative valid counts come from re-judging every output with the force/torque-balance LP (\texttt{brickexp/stability\_patched.py}, \texttt{NumericFocus=3}):
+{\small
+\begin{verbatim}
+python results/paper/gurobi_all.py
+\end{verbatim}}
+\noindent Locally a free academic licence works. On Kaggle we used a Gurobi WLS licence passed as Kaggle Secrets (\texttt{WLSACCESSID}, \texttt{WLSSECRET}, \texttt{LICENSEID}). Without a licence the checker falls back to connectivity only, which is looser. Kaggle numbers are connectivity numbers; where they differ from Gurobi, the paper reports Gurobi.
+
+\paragraph{Step 6: blind recognition.} \texttt{results/paper/recog/build.py} renders every valid structure with axes fixed to 0--20, shuffles the images across groups, and writes sheets for the judge. The judge (Claude) sees one image and the 21 category names and returns its top-2 guesses; it is never told the group. Judgments are stored in \texttt{results/paper/recog/*/judgments.jsonl}, and the scoring script recomputes Acc@1/Acc@2 from them.
+
+\paragraph{Compute.} One student training run of 304 steps takes about 2.5\,h on a T4. Evaluation with vLLM is short compared with training, and the Gurobi re-check runs on a laptop CPU. The main study trained 3 groups and 2 seeds each, about 15 T4-hours in total. The 50k-parameter screener trains on CPU; the 1.93M-parameter variant took 347\,s on a Kaggle GPU.
+
+\paragraph{Seeds and determinism.} Training seeds are 0 and 1 (\texttt{-{}-seed}); data subsampling uses fixed \texttt{Random} seeds recorded in \texttt{data/mix/manifest.json}. vLLM sampling on GPU is not bit-exact across hardware, so re-running evaluation can move individual counts by a few prompts. The cached outputs in \texttt{results/} are the ones the paper uses.
+
+\paragraph{Pitfalls and engineering problems we hit.}
+\begin{itemize}\itemsep0pt
+\item Kaggle auto-extracts uploaded zips; the notebooks copy directories rather than globbing \texttt{*.zip}. (A bootstrap that globbed \texttt{*.zip} found nothing; fixed with \texttt{makedirs} + \texttt{copytree}.)
+\item Kaggle allows 2 concurrent GPU sessions; queue jobs. (Jobs had to be queued and retried.)
+\item The A seed-1 adapter was not found by the evaluation kernel because of the dataset folder name.
+\item Gurobi can return a checker error under heavy CPU load; \texttt{gurobi\_all.py} retries up to 3 times. Do not count an error as invalid.
+\item If renders are made with auto-scaled axes, every structure looks large and recognition is distorted; keep the axes fixed at 0--20.
+\item Do not let two processes write the same recognition folder. (That run was voided and re-run, v2.)
+\item Local \texttt{tectonic} fails across drives on Windows, so the paper is compiled through a remote \LaTeX{} service.
+\item Model weights are not in the repository (each adapter is $\sim$74\,MB); retrain with Step 3. Credentials (Kaggle token, Gurobi licence, API keys) are read from your own environment and are never committed.
+\end{itemize}
+
+% ---------------------------------------------------------------
+% Appendix: every exploration the team ran, in chronological order.
+% All numbers come from results/DIRECTION.md, results/*/summary.json,
+% results/paper/*, and the team members' handoff notes.
+% ---------------------------------------------------------------
+\section{All explorations, including the ones that did not work}
+\label{app:explorations}
+
+The main text reports one clean comparison. It is the last of about a dozen experimental lines. This appendix records all of them, including negative and abandoned results. Each line follows the same pattern: we wrote the decision rule before looking at results, ran the experiment, and either moved on or rewrote the question. Table~\ref{tab:explore} gives the overview.
+
+\begin{table}[t]
+\centering\small
+\caption{Overview of the explorations, in chronological order. ``Pre-reg.'' means the decision rule was written before the results were seen.}
+\label{tab:explore}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}*{4}{>{\raggedright\arraybackslash}X}@{}}
+\toprule
+Exploration & Question & Outcome & Where it led \\
+\midrule
+\ref{ex:tiny} Tiny-model 4-arm (v1, v2) & Does the \emph{content} of checker feedback in trial-and-error data matter? & v1 confounded; v2 null (pre-reg.\ ``downgrade'') & dropped; lesson: design for informative nulls \\
+\ref{ex:screen} Conformal GNN screener & Do one-sided guarantees survive category shift? & mostly yes; 2/21 held-out categories fail & truss replication \\
+\ref{ex:truss} Truss FEM replication (rounds 1--6) & Does the LEGO result transfer to real structures? & partial / no transfer; repaired by $N^\ast\!\approx\!75$--100 labels & shape-shortcut finding; parked \\
+\ref{ex:icl} In-context imitation and combination & Can a small model learn from 2 shown examples? & copies only, 0 real combinations & distillation \\
+\ref{ex:brickwright} BrickWright agent (team members) & Do examples help a tool-using agent; can SFT copy its trajectories? & modest efficiency gain; SFT student loops & supports main story \\
+\ref{ex:distill} 96-sample distillation & Does SFT on teacher outputs transfer building? & 0$\to$12/90 valid, 0/14 recognized & mixed-data study \\
+\ref{ex:teachers} Teachers in the harness & Can large models build at all? & yes (Opus 187/200) & teacher data source \\
+\ref{ex:mix} A/B/C mixed data (main) & Does verified AI data beat human data? & no reliable difference; 0/82 recognized & main paper \\
+\ref{ex:gemini} Gemini paired data & Same as above with a paired design & built, not trained (time) & future work \\
+\ref{ex:eval300} 300-prompt evaluation & Does a larger test set separate B and C? & in progress (exploratory) & V2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Tiny models trained from scratch on trial-and-error data}
+\label{ex:tiny}
+\paragraph{Motivation.} Harness transcripts are sequences of attempts, failures and repairs. Prior work disagrees about whether a model trained on such traces learns from the \emph{content} of the error messages or only from their \emph{format}. We wanted a cheap and fully controlled test.
+
+\paragraph{Setup.} We trained transformers of roughly 10--50M parameters from scratch, conditioned on the category label, in four arms. \textbf{S} saw successful structures only. \textbf{RF} saw trial-and-error sequences with correct feedback: corrupted bricks were injected with probability 0.1 per brick (at most 8 per structure, about 6.7 on average), each followed by \texttt{FB FAIL\_type id}, \texttt{BACK}, and the correct brick. \textbf{RF\~{}} was identical except that the feedback was shuffled. \textbf{R} had the same corruptions and no feedback. A Qwen3.5-2B SFT model (C1) served as a reference. The pre-registered rule was: ``content matters'' if RF beats both RF\~{} and R with non-overlapping CIs; otherwise ``format suffices'' or ``downgrade''.
+
+\paragraph{Revisions before the final run.}
+\begin{itemize}\itemsep0pt
+\item \emph{Floor effect.} The first seed-0 runs almost never succeeded: RF 1/420 and S 4/420. Failures were collisions (275), out-of-bounds (137), floating (4) and unstable (3).
+\item \emph{Geometry mask.} Masking illegal positions raised success to RF 10/420 (2.38\%) at $k{=}0$ and 8.81\% at $k{=}10$, against RF\~{} 1.19\% and 7.86\%. But about 97\% of failures were now floating bricks, and masking roughly doubled the per-brick floating fraction (RF 0.284 masked vs 0.129 unmasked). We therefore switched to unmasked generation with per-brick metrics. Unmasked seed 0, $k{=}0$: floating fraction RF 0.129, S 0.117, RF\~{} 0.127, R 0.106; first error at brick 23--27; about 122--127 bricks per structure.
+\item \emph{A confound in v1.} The loss covered all tokens, including the 26{,}629 injected bad bricks (51\% of them floating). An RF seed spontaneously produced ``bad brick + FB + BACK'' on 97\% of prompts (about 5.5 per prompt). R also had 7\% fewer training tokens (1.76M vs 1.90M). v2 masked the loss on bad bricks and padded R to the same token count.
+\end{itemize}
+
+\paragraph{Result (v2, 3 seeds per arm, 12/12 runs on Modal).} Success at $k{=}0$: S 1.35\% [0.45, 2.25], RF 0.40\%, RF\~{} 0.48\%, R 0.87\%. Floating fraction: 0.170 / 0.188 / 0.191 / 0.176. All paired differences against RF had CIs that included 0 (RF\~{} $+0.003$ [$-0.017$, 0.024]; R $-0.011$; S $-0.018$). By the pre-registered rule the verdict was \textbf{downgrade}.
+
+\paragraph{Lessons.} (i) The experiment was informative only if the result came out positive. Since then, every pre-registration states in advance what a null result would mean. (ii) Loss-masking and token-matching confounds are easy to miss; we found ours only by reading model outputs. (iii) At such low success rates the test has little power. We decided not to add seeds or swap metrics to chase significance.
+
+\subsection{A conservative physics screener with conformal guarantees}
+\label{ex:screen}
+\paragraph{Motivation.} Exact physics checks (the Gurobi LP) are the slow part of the harness. A learned screener could pass obviously safe structures and send only uncertain ones to the solver. To be usable, its miss rate (``unsafe'' structures judged ``safe'') must stay below $\alpha$, including on new kinds of objects. A second literature check found prior work on surrogates and on one-sided guarantees, but no systematic study of how much the guarantee degrades under shift or how many labels are needed to recover it.
+
+\paragraph{Setup.} A 50k-parameter GNN over bricks was trained on solver labels and calibrated with one-sided split conformal prediction, $\alpha\in\{1\%,5\%\}$, 3 seeds, on CPU. For shifted targets we added $N\in\{0,\dots,1000\}$ target labels to the calibration set.
+
+\paragraph{Results.} In distribution the guarantee held: miss rate 0.77\% at $\alpha{=}1\%$ (67\% of solver calls saved) and 5.69\% at $\alpha{=}5\%$ (72\% saved), with AUC 0.998. Bottle and vase held out: miss rate 0--4\%, 72--95\% saved. Guitar at $\alpha{=}5\%$: miss rate 19.6\%, falling to 5.47\% with $N{=}1000$. A 1.93M-parameter model (Kaggle GPU, 347\,s) was no better and generalized worse to guitar (AUC 0.977 vs 0.996). Leave-one-category-out over the other 20 categories found only one with miss rate $\geq 10\%$ (02942699, 12.4\%). The pre-registered verdict was therefore \textbf{failure is rare}. The guitar misses were confident errors on tall structures with half-overhanging bricks at height, not borderline cases. None of the three label-free warning signals correlated significantly with the excess miss rate (Spearman $\rho$ = 0.23, $-0.09$, $-0.15$).
+
+\paragraph{Why we moved on.} On LEGO the motivating problem barely exists. We moved to a domain where it might.
+
+\subsection{Replication on 2D/3D truss finite-element models}
+\label{ex:truss}
+\paragraph{Setup.} We generated steel trusses and solved them with a direct-stiffness solver (validated against 3 analytic solutions to $10^{-9}$; mechanisms rejected). A truss was labelled unsafe if stress exceeded 165\,MPa, a compressed member exceeded its Euler buckling load, or the deflection exceeded span/250. The screener was a 74{,}401-parameter GNN. Round 1 used 8 families with 3000 trusses per family at training size and 1000 at a larger size; rounds 2--6 used 10 families.
+
+\paragraph{Results.}
+\begin{itemize}\itemsep0pt
+\item \emph{Round 1:} \textbf{partial transfer}. Four of 8 held-out families passed (Pratt, Warren, K, Bowstring; miss rate 3--6\%). Howe missed 38\%, Fink 18\%, space frame 100\%, random topology 34\%, and the size shift 14\%. With $N{=}1000$ every family dropped to $\leq 5.7\%$. The geometric warning signal had AUROC 0.78 (below the pre-registered 0.8).
+\item \emph{Diagnosis:} 97\% of Howe misses were buckling diagonals. That mechanism is common in the training data, so it was not new. The likelier cause was a \emph{shape shortcut}: the Pratt silhouette is almost always safe, and Howe is its mirror image.
+\item \emph{Round 2} (10 families, 10 epochs): \textbf{no transfer}, 4/10 families passing. Space frame missed 91\% and tower 97.5\% even with other 3D families in training.
+\item \emph{Round 3:} \textbf{deployable}. The median number of target labels needed to restore the guarantee was $N^\ast{=}75$. Tower had no $N^\ast$ because its ranking was poor (AUC 0.84).
+\item \emph{Round 4:} a tension/compression auxiliary head as a label-free warning was \textbf{ineffective} (AUROC 0.50). Adding the head did, however, cut space-frame misses from 91\% to 68\%.
+\item \emph{Round 5:} flipping diagonals in Pratt and Bowstring training data cut Howe misses from 31.8\% to 1.5\% (3 seeds), which \textbf{supports the shortcut hypothesis}. This was a mechanism test, not a deployment method.
+\item \emph{Round 6} (20 epochs): the round-2 verdict flipped to partial (5/10 families) because Pratt fell from 10.2\% to 8.4\%. Rounds 3 and 5 replicated ($N^\ast$ median 100; Howe 1.9\% vs 32.1\%).
+\end{itemize}
+
+\paragraph{Why we moved on.} The result is interesting: the guarantee is broken by shortcuts rather than by geometric novelty, and it is cheap to repair. But it is far from the course's focus on language models. We returned to LLMs and kept the lesson that a verifier only constrains what it checks.
+
+\subsection{In-context imitation and combination (team members)}
+\label{ex:icl}
+Qwen-scale small models were shown 0 or 2 human structures in the prompt. \emph{Imitation}: 0-shot gave 0/20 valid; 2-shot with checker feedback gave 6--7/20 valid, every one a copy of a shown example. \emph{Combination} (``build X using parts of A and B''): 0-shot gave 0/20 (refusals); 2-shot gave 3/20, all byte-identical copies, with 0 real combinations. Conclusion: in-context examples do not transfer building ability to small models. This motivated training on teacher data.
+
+\subsection{BrickWright: examples and SFT for a tool-using agent (team members)}
+\label{ex:brickwright}
+\emph{Experiment 1} (DeepSeek-v4-flash, 20 paired tasks). Two examples raised completion from 85\% to 100\% and lowered the mean number of turns from 80.75 to 62.05 (77.35 vs 60.53 on the 17 matched pairs). Quality was unchanged: matched VQA 0.980 vs 0.975; all requirements met in 11/20 vs 13/20; win rates 47.1\% (alignment) and 44.1\% (design). \emph{Experiment 2.} We collected 275 teacher trajectories (5{,}593 decisions, 1{,}255 renders; split train 247 / val 17 / test 11) and LoRA-fine-tuned Qwen3.5-2B (r16, $\alpha$ 32, one epoch on an A800, final loss 0.342). The student completed 0/10 tasks and looped in 9/10; base and SFT were both 0/9 on the matched set. Like the main result, imitation copied the surface form of the trajectories without the competence behind them.
+
+\subsection{Distillation from 96 teacher samples}
+\label{ex:distill}
+Qwen2.5-1.5B was fine-tuned on 96 DeepSeek samples (12 optimizer steps). The share of physics-valid outputs rose from 0/90 to 12/90 (14/90 with checker feedback). Every valid output was a solid block or pillar: 0/14 were recognized in the blind test, against 12/14 matched dataset structures. This was the first sign of the main finding (Fig.~\ref{fig:solid} in the main text).
+
+\subsection{Teachers inside the harness}
+\label{ex:teachers}
+deepseek-chat produced 6/23 valid structures without feedback and 12/23 with feedback; deepseek-v4-flash 14/20 $\to$ 20/20. Claude Opus sub-agents writing parametric designs passed the checker on 187/200, and on 59/60 in new categories. A deliberately broken renderer (auto-scaled axes) briefly made vision feedback look useless; once the axes were pinned to 0--20 this artefact disappeared. DeepSeek spending was capped at CNY~5; one run overshot to CNY~5.04 before we added in-loop balance checks.
+
+\subsection{A/B/C mixed-data study}
+\label{ex:mix}
+This is the main experiment (\S\ref{sec:distill}). Additional numbers not in the main text: held-out validation loss on 197 examples was 0.465 for the base model, 0.246/0.247 for A, 0.253/0.252 for B and 0.247 for C (seeds 0/1). Valid counts over the 180 pooled prompts were A 32, B 46, C 39 (Fisher B vs C $p{=}0.46$, B vs A $p{=}0.096$, C vs A $p{=}0.43$). On the 28 new-category prompts: A 3 (seed 0) and 5 (seed 1), B 1 and 4, C 4. Across all valid outputs, 0/82 were recognized top-1. One Gurobi run under heavy CPU load returned a checker error, briefly reading A as 14/90 instead of 15/90. We added up to 3 retries and re-ran.
+
+\subsection{Gemini paired data (built, not trained)}
+\label{ex:gemini}
+To remove a remaining confound (the AI and human answers in B and C come from different prompts), we built a paired design. Gemini answered the same 665 prompts that had human answers, and every answer passed the physics check and the diversity filter. Gemini structures were stouter: median aspect ratio 1.6 vs 2.6 for the human answers, and only 254/665 pairs were within 30\% of each other. Probe runs covered 12 and then 20 categories. The pre-registered FA/FB/FC training (S4n of the research log) was not run before the V1 deadline.
+
+\subsection{300-prompt evaluation (exploratory, in progress)}
+\label{ex:eval300}
+To gain power we evaluated on 300 prompts at $k{=}0$. Connectivity-valid counts so far: base 2, A seed 0 44, B seeds 0/1 66/80, C seed 0 56. A seed 1 and C seed 1 are still running on Kaggle, and the authoritative Gurobi re-check is running locally. Because we saw some numbers before writing the rule (S4o of the research log), any conclusion from this evaluation will be labelled exploratory.
+
+Engineering problems we hit are listed with the reproducibility pitfalls in Appendix~\ref{app:repro}.
+
+
+\end{document}

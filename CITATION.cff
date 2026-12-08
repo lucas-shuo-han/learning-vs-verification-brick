@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "When Learning and Verification Disagree: An Empirical Study of Training--Inference Mismatch in Physically Constrained Generation"
+message: "If you use this code, data manifests, or paper, please cite it as below."
+type: software
+authors:
+  - family-names: Deng
+    given-names: Bowen
+    affiliation: University of California, Berkeley
+  - family-names: Han
+    given-names: Lucas
+    affiliation: University of California, Berkeley
+  - family-names: Zhang
+    given-names: Chenyang
+    affiliation: University of California, Berkeley
+  - family-names: Zhu
+    given-names: Zhenyan
+    affiliation: University of California, Berkeley
+year: 2026
+license: MIT
+repository-code: "https://github.com/lucas-shuo-han/you-get-what-you-verify"

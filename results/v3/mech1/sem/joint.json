@@ -1,0 +1,49 @@
+{
+ "H": {
+  "completeness_le2": 0.55,
+  "note_mentions_missing": 0.433,
+  "note_mentions_fragment": 0.0,
+  "single_component": 0.217,
+  "sem_ok_B": 0.183,
+  "stable": 0.283,
+  "stable&single_component": 0.217,
+  "stable&single&sem_ok": 0.067
+ },
+ "S": {
+  "completeness_le2": 0.7,
+  "note_mentions_missing": 0.483,
+  "note_mentions_fragment": 0.05,
+  "single_component": 0.4,
+  "sem_ok_B": 0.133,
+  "stable": 0.917,
+  "stable&single_component": 0.383,
+  "stable&single&sem_ok": 0.1
+ },
+ "G6": {
+  "completeness_le2": 0.533,
+  "note_mentions_missing": 0.333,
+  "note_mentions_fragment": 0.0,
+  "single_component": 0.5,
+  "sem_ok_B": 0.217,
+  "stable": 0.767,
+  "stable&single_component": 0.483,
+  "stable&single&sem_ok": 0.15
+ },
+ "SG": {
+  "completeness_le2": 0.683,
+  "note_mentions_missing": 0.45,
+  "note_mentions_fragment": 0.05,
+  "single_component": 0.417,
+  "sem_ok_B": 0.083,
+  "stable": 0.983,
+  "stable&single_component": 0.417,
+  "stable&single&sem_ok": 0.067
+ },
+ "REF": {
+  "completeness_le2": 0.283,
+  "note_mentions_missing": 0.183,
+  "note_mentions_fragment": 0.0,
+  "single_component": 0.817,
+  "sem_ok_B": 0.617
+ }
+}

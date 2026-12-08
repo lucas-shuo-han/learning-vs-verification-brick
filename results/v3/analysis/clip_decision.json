@@ -1,0 +1,7 @@
+{
+ "pass": true,
+ "balanced_acc": 0.828574578326535,
+ "sensitivity": 0.7659574468085106,
+ "specificity": 0.8911917098445595,
+ "max_cell_gap": 0.1
+}

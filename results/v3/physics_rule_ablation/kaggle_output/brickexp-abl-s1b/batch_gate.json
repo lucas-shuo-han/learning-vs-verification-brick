@@ -1,0 +1,141 @@
+{
+ "problems": [],
+ "runs": [
+  {
+   "tag": "ruleab_ep1_B50_nosup_s1",
+   "ckpt": "ep1",
+   "seed": 1,
+   "cond": "B50_nosup",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 944.1,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 3,
+   "tokens": 106548,
+   "checks": 7314,
+   "rejections": 744,
+   "reason_counts": {
+    "ok": 6570,
+    "collision": 633,
+    "out_of_bounds": 107,
+    "format": 3,
+    "dims": 1
+   },
+   "ends": {
+    "eos": 27,
+    "length": 1,
+    "max_bricks": 2
+   },
+   "fallback_reasons": {
+    "budget_exhausted": 8,
+    "None": 20,
+    "step_cap": 2
+   },
+   "n_bricks": 8531,
+   "unsupported": 0,
+   "r1_rejects": 744,
+   "n_empty": 0,
+   "gpu_seconds": 852.2
+  },
+  {
+   "tag": "ruleab_ep5_B0_s1",
+   "ckpt": "ep5",
+   "seed": 1,
+   "cond": "B0",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 277.8,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 1,
+   "tokens": 48533,
+   "checks": 0,
+   "rejections": 0,
+   "reason_counts": {},
+   "ends": {
+    "eos": 30
+   },
+   "fallback_reasons": {
+    "budget_zero": 30
+   },
+   "n_bricks": 4269,
+   "unsupported": 0,
+   "r1_rejects": 0,
+   "n_empty": 0,
+   "gpu_seconds": 169.3
+  },
+  {
+   "tag": "ruleab_ep5_B50_sup_s1",
+   "ckpt": "ep5",
+   "seed": 1,
+   "cond": "B50_sup",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 348.2,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 9,
+   "tokens": 66505,
+   "checks": 2841,
+   "rejections": 970,
+   "reason_counts": {
+    "ok": 1871,
+    "unsupported": 765,
+    "collision": 199,
+    "out_of_bounds": 6
+   },
+   "ends": {
+    "eos": 30
+   },
+   "fallback_reasons": {
+    "step_cap": 16,
+    "budget_exhausted": 6,
+    "None": 8
+   },
+   "n_bricks": 4923,
+   "unsupported": 765,
+   "r1_rejects": 205,
+   "n_empty": 0,
+   "gpu_seconds": 286.1
+  },
+  {
+   "tag": "ruleab_ep5_B50_nosup_s1",
+   "ckpt": "ep5",
+   "seed": 1,
+   "cond": "B50_nosup",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 472.5,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 4,
+   "tokens": 63707,
+   "checks": 4737,
+   "rejections": 592,
+   "reason_counts": {
+    "ok": 4145,
+    "collision": 591,
+    "out_of_bounds": 1
+   },
+   "ends": {
+    "eos": 29,
+    "max_bricks": 1
+   },
+   "fallback_reasons": {
+    "None": 22,
+    "step_cap": 4,
+    "budget_exhausted": 4
+   },
+   "n_bricks": 5080,
+   "unsupported": 0,
+   "r1_rejects": 592,
+   "n_empty": 0,
+   "gpu_seconds": 410.1
+  }
+ ]
+}

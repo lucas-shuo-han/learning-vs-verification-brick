@@ -1,0 +1,1 @@
+{"id":"lucasshuohan/mech1-sem-qwen","title":"mech1-sem-qwen","code_file":"vlm.py","language":"python","kernel_type":"script","is_private":true,"enable_gpu":true,"enable_internet":true,"machine_shape":"NvidiaTeslaT4","dataset_sources":["lucasshuohan/mech1-sem-blind"]}

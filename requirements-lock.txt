@@ -1,0 +1,16 @@
+# Level A & B: CPU paper, figure, and numerical-ledger reproduction
+numpy>=1.26.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+pillow>=10.0.0
+networkx>=3.0
+pypdfium2>=4.30.0
+pytest>=8.0.0
+
+# Level C (optional): full dataset / GPU SFT / Gurobi equilibrium solving
+# datasets>=2.19.0
+# gurobipy>=11.0.0   # requires academic/commercial Gurobi license (tested with 14.0.0)
+# torch>=2.3.0
+# transformers>=4.46.0
+# peft>=0.13.0
+# accelerate>=0.34.0

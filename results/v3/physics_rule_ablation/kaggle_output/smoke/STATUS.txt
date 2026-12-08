@@ -1,0 +1,6 @@
+ep1/B0/s0:EXC
+ep1/B50_sup/s0:EXC
+ep1/B50_nosup/s0:EXC
+ep5/B0/s0:EXC
+ep5/B50_sup/s0:EXC
+ep5/B50_nosup/s0:EXC

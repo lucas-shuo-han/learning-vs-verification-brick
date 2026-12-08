@@ -1,0 +1,25 @@
+experiment: v1_distillation
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: all_linear_attention_and_mlp
+  bias: none
+training:
+  objective: assistant_only_token_ce
+  prompt_mask_id: -100
+  epochs: 1
+  steps: 304
+  learning_rate: 2.0e-4
+  lr_scheduler: cosine
+  effective_batch_size: 16
+  groups:
+    A: 4000_human
+    B: 4000_human_plus_284_ai_upsampled_3x
+    C: 4000_human_plus_284_human_upsampled_3x
+evaluation:
+  prompts: 90_test_plus_28_newcat
+  training_seeds: [0, 1]
+  physics: historical_v1_gurobi
+  semantics: blind_vlm_on_valid_only

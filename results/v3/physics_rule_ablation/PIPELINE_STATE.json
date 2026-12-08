@@ -1,0 +1,74 @@
+{
+ "stages": {
+  "wait": {
+   "ok": true,
+   "note": "kernel=complete files=8",
+   "when": "2026-11-30 01:18:54"
+  },
+  "verify": {
+   "ok": true,
+   "note": "complete=True files=18 outputs=540 seeds=[0, 1, 2]",
+   "when": "2026-11-30 12:50:20"
+  },
+  "gurobi": {
+   "ok": true,
+   "note": "rc=0 seeds=[0, 1, 2] {\"floating\": 126, \"collision\": 281, \"out_of_bounds\": 38, \"format\": 1, \"unstable\": 18, \"ok\": 76}",
+   "when": "2026-11-30 12:51:08"
+  },
+  "render": {
+   "ok": true,
+   "note": "rc=0 images=540",
+   "when": "2026-11-30 12:55:02"
+  },
+  "clip": {
+   "ok": true,
+   "note": "rc=0 scored=540",
+   "when": "2026-11-30 12:59:01"
+  },
+  "analyze": {
+   "ok": true,
+   "note": "rc=0 figs=3/3",
+   "when": "2026-11-30 13:00:09"
+  },
+  "report": {
+   "ok": true,
+   "note": "rc=0 -> D:\\HuaweiMoveData\\Users\\18547\\Desktop\\RLtheLEGO\\results\\v3\\physics_rule_ablation\\REPORT_ABLATION_v2.md",
+   "when": "2026-11-30 13:00:46"
+  },
+  "failmodes": {
+   "ok": true,
+   "note": "rc=0 structures=540 expected=540",
+   "when": "2026-11-30 12:51:26"
+  }
+ },
+ "log": [
+  "01:18:54 wait ok kernel=complete files=8",
+  "01:18:54 verify FAIL complete=False files=8 outputs=240",
+  "01:19:52 verify FAIL exception: ValueError: not enough values to unpack (expected 3, got 2)",
+  "01:20:50 verify ok complete=False files=8 outputs=240 seeds=[0]",
+  "01:21:41 gurobi ok rc=0 seeds=[0] {\"floating\": 48, \"collision\": 90, \"out_of_bounds\": 12, \"format\": 1, \"unstable\": 6, \"ok\": 23}",
+  "01:25:44 render FAIL rc=0 images=180",
+  "01:27:44 render FAIL rc=0 images=180",
+  "01:29:55 render ok rc=0 images=180",
+  "01:33:04 clip ok rc=0 scored=180",
+  "01:33:37 analyze ok rc=0 figs=3/3",
+  "01:33:52 report ok rc=0 -> D:\\HuaweiMoveData\\Users\\18547\\Desktop\\RLtheLEGO\\results\\v3\\physics_rule_ablation\\REPORT_ABLATION.md",
+  "01:37:19 analyze ok rc=0 figs=3/3",
+  "01:37:39 report ok rc=0 -> D:\\HuaweiMoveData\\Users\\18547\\Desktop\\RLtheLEGO\\results\\v3\\physics_rule_ablation\\REPORT_ABLATION.md",
+  "01:38:19 report ok rc=0 -> D:\\HuaweiMoveData\\Users\\18547\\Desktop\\RLtheLEGO\\results\\v3\\physics_rule_ablation\\REPORT_ABLATION.md",
+  "10:57:57 verify ok complete=False files=12 outputs=360 seeds=[0, 1]",
+  "11:00:40 gurobi ok rc=0 seeds=[0, 1] {\"floating\": 88, \"collision\": 183, \"out_of_bounds\": 25, \"format\": 1, \"unstable\": 14, \"ok\": 49}",
+  "11:00:49 failmodes ok rc=0 structures=360 expected=360",
+  "11:04:30 render ok rc=0 images=360",
+  "11:06:08 clip ok rc=0 scored=360",
+  "11:06:59 analyze ok rc=0 figs=3/3",
+  "11:07:25 report ok rc=0 -> D:\\HuaweiMoveData\\Users\\18547\\Desktop\\RLtheLEGO\\results\\v3\\physics_rule_ablation\\REPORT_ABLATION_v2.md",
+  "12:50:20 verify ok complete=True files=18 outputs=540 seeds=[0, 1, 2]",
+  "12:51:08 gurobi ok rc=0 seeds=[0, 1, 2] {\"floating\": 126, \"collision\": 281, \"out_of_bounds\": 38, \"format\": 1, \"unstable\": 18, \"ok\": 76}",
+  "12:51:26 failmodes ok rc=0 structures=540 expected=540",
+  "12:55:02 render ok rc=0 images=540",
+  "12:59:01 clip ok rc=0 scored=540",
+  "13:00:09 analyze ok rc=0 figs=3/3",
+  "13:00:46 report ok rc=0 -> D:\\HuaweiMoveData\\Users\\18547\\Desktop\\RLtheLEGO\\results\\v3\\physics_rule_ablation\\REPORT_ABLATION_v2.md"
+ ]
+}

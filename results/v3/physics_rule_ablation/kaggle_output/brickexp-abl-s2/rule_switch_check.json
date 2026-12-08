@@ -1,0 +1,62 @@
+[
+ {
+  "check": "R2-on rejects unsupported",
+  "got": "unsupported",
+  "want": "unsupported",
+  "ok": true
+ },
+ {
+  "check": "R2-on accepts supported",
+  "got": "None",
+  "want": "None",
+  "ok": true
+ },
+ {
+  "check": "R2-off accepts unsupported (patch asked for support)",
+  "got": "None",
+  "want": "None",
+  "ok": true
+ },
+ {
+  "check": "R2-off accepts unsupported (patch no support)",
+  "got": "None",
+  "want": "None",
+  "ok": true
+ },
+ {
+  "check": "R2-off accepts supported",
+  "got": "None",
+  "want": "None",
+  "ok": true
+ },
+ {
+  "check": "R1 dims still fires",
+  "got": "dims",
+  "want": "dims",
+  "ok": true
+ },
+ {
+  "check": "R1 collision still fires",
+  "got": "collision",
+  "want": "collision",
+  "ok": true
+ },
+ {
+  "check": "R1 bounds still fires",
+  "got": "out_of_bounds",
+  "want": "out_of_bounds",
+  "ok": true
+ },
+ {
+  "check": "R1 format still fires",
+  "got": "format",
+  "want": "format",
+  "ok": true
+ },
+ {
+  "check": "R2-on collision still fires first",
+  "got": "collision",
+  "want": "collision",
+  "ok": true
+ }
+]

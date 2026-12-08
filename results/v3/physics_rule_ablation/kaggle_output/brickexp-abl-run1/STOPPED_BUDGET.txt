@@ -1,0 +1,1 @@
+stopping on budget: 101 min elapsed, next run ~12.3 min, budget 110 min; 10 runs pending: ['ep1/B50_nosup/s1', 'ep5/B0/s1', 'ep5/B50_sup/s1', 'ep5/B50_nosup/s1', 'ep1/B0/s2', 'ep1/B50_sup/s2', 'ep1/B50_nosup/s2', 'ep5/B0/s2', 'ep5/B50_sup/s2', 'ep5/B50_nosup/s2']

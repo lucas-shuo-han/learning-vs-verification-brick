@@ -1,0 +1,446 @@
+{
+"items": {
+"cb7f83ae94": {
+"sid": "ba4f89ae-8f76-4828-ac1e-4dd34d5e7567",
+"arm": "H",
+"label": "vessel"
+},
+"6819601945": {
+"sid": "ba4f89ae-8f76-4828-ac1e-4dd34d5e7567",
+"arm": "S",
+"label": "vessel"
+},
+"f16e5c1565": {
+"sid": "ba4f89ae-8f76-4828-ac1e-4dd34d5e7567",
+"arm": "G6",
+"label": "vessel"
+},
+"1968281f8f": {
+"sid": "ba4f89ae-8f76-4828-ac1e-4dd34d5e7567",
+"arm": "SG",
+"label": "vessel"
+},
+"7e3ffeae49": {
+"sid": "ba4f89ae-8f76-4828-ac1e-4dd34d5e7567",
+"arm": "REF",
+"label": "vessel"
+},
+"bbee6a6db8": {
+"sid": "2593131a-a4b8-4445-a1d3-b3c63a4831be",
+"arm": "H",
+"label": "basket"
+},
+"162eaa8afd": {
+"sid": "2593131a-a4b8-4445-a1d3-b3c63a4831be",
+"arm": "S",
+"label": "basket"
+},
+"dc99b9c8d6": {
+"sid": "2593131a-a4b8-4445-a1d3-b3c63a4831be",
+"arm": "G6",
+"label": "basket"
+},
+"caa4eab969": {
+"sid": "2593131a-a4b8-4445-a1d3-b3c63a4831be",
+"arm": "SG",
+"label": "basket"
+},
+"5afa55472e": {
+"sid": "2593131a-a4b8-4445-a1d3-b3c63a4831be",
+"arm": "REF",
+"label": "basket"
+},
+"2660036a87": {
+"sid": "02f78540-b714-4d05-95fc-6e142977590c",
+"arm": "H",
+"label": "train"
+},
+"a94ff486fc": {
+"sid": "02f78540-b714-4d05-95fc-6e142977590c",
+"arm": "S",
+"label": "train"
+},
+"1a3beb549d": {
+"sid": "02f78540-b714-4d05-95fc-6e142977590c",
+"arm": "G6",
+"label": "train"
+},
+"9e121ecfd4": {
+"sid": "02f78540-b714-4d05-95fc-6e142977590c",
+"arm": "SG",
+"label": "train"
+},
+"fef979b7be": {
+"sid": "02f78540-b714-4d05-95fc-6e142977590c",
+"arm": "REF",
+"label": "train"
+},
+"4ae33af3f9": {
+"sid": "c7b7f275-b92e-4c2a-85a8-87e62fa9cacf",
+"arm": "H",
+"label": "bowl"
+},
+"de54592fc8": {
+"sid": "c7b7f275-b92e-4c2a-85a8-87e62fa9cacf",
+"arm": "S",
+"label": "bowl"
+},
+"554bf56d0f": {
+"sid": "c7b7f275-b92e-4c2a-85a8-87e62fa9cacf",
+"arm": "G6",
+"label": "bowl"
+},
+"b9719fa6c0": {
+"sid": "c7b7f275-b92e-4c2a-85a8-87e62fa9cacf",
+"arm": "SG",
+"label": "bowl"
+},
+"c775d786db": {
+"sid": "c7b7f275-b92e-4c2a-85a8-87e62fa9cacf",
+"arm": "REF",
+"label": "bowl"
+},
+"0a816c0220": {
+"sid": "51a3d590-83fe-4262-89f3-8b5fe6f68768",
+"arm": "H",
+"label": "basket"
+},
+"b8654e8b02": {
+"sid": "51a3d590-83fe-4262-89f3-8b5fe6f68768",
+"arm": "S",
+"label": "basket"
+},
+"71d3c60414": {
+"sid": "51a3d590-83fe-4262-89f3-8b5fe6f68768",
+"arm": "G6",
+"label": "basket"
+},
+"dc02792064": {
+"sid": "51a3d590-83fe-4262-89f3-8b5fe6f68768",
+"arm": "SG",
+"label": "basket"
+},
+"576e56cd79": {
+"sid": "51a3d590-83fe-4262-89f3-8b5fe6f68768",
+"arm": "REF",
+"label": "basket"
+},
+"114a61d7e4": {
+"sid": "49e56bbd-a9ac-4026-8996-01c8abd9b644",
+"arm": "H",
+"label": "guitar"
+},
+"ab362c1792": {
+"sid": "49e56bbd-a9ac-4026-8996-01c8abd9b644",
+"arm": "S",
+"label": "guitar"
+},
+"b43a6d4adb": {
+"sid": "49e56bbd-a9ac-4026-8996-01c8abd9b644",
+"arm": "G6",
+"label": "guitar"
+},
+"668a7cbac0": {
+"sid": "49e56bbd-a9ac-4026-8996-01c8abd9b644",
+"arm": "SG",
+"label": "guitar"
+},
+"ad619338f2": {
+"sid": "49e56bbd-a9ac-4026-8996-01c8abd9b644",
+"arm": "REF",
+"label": "guitar"
+},
+"5674d401a3": {
+"sid": "489fcf1c-b09e-47f9-a695-232c66114645",
+"arm": "H",
+"label": "mug"
+},
+"dd4961648b": {
+"sid": "489fcf1c-b09e-47f9-a695-232c66114645",
+"arm": "S",
+"label": "mug"
+},
+"09c5b4167c": {
+"sid": "489fcf1c-b09e-47f9-a695-232c66114645",
+"arm": "G6",
+"label": "mug"
+},
+"150aa42941": {
+"sid": "489fcf1c-b09e-47f9-a695-232c66114645",
+"arm": "SG",
+"label": "mug"
+},
+"0706639542": {
+"sid": "489fcf1c-b09e-47f9-a695-232c66114645",
+"arm": "REF",
+"label": "mug"
+},
+"812bf60943": {
+"sid": "2eef56f4-d1a4-4738-95d6-c3a84534efd5",
+"arm": "H",
+"label": "bookshelf"
+},
+"777683610e": {
+"sid": "2eef56f4-d1a4-4738-95d6-c3a84534efd5",
+"arm": "S",
+"label": "bookshelf"
+},
+"6875321cae": {
+"sid": "2eef56f4-d1a4-4738-95d6-c3a84534efd5",
+"arm": "G6",
+"label": "bookshelf"
+},
+"81425f90c0": {
+"sid": "2eef56f4-d1a4-4738-95d6-c3a84534efd5",
+"arm": "SG",
+"label": "bookshelf"
+},
+"6f361c960c": {
+"sid": "2eef56f4-d1a4-4738-95d6-c3a84534efd5",
+"arm": "REF",
+"label": "bookshelf"
+},
+"baee2e852a": {
+"sid": "e93aa6a8-139e-4349-a6d4-18ba81840e76",
+"arm": "H",
+"label": "car"
+},
+"77d19c9e42": {
+"sid": "e93aa6a8-139e-4349-a6d4-18ba81840e76",
+"arm": "S",
+"label": "car"
+},
+"c2f9e5d370": {
+"sid": "e93aa6a8-139e-4349-a6d4-18ba81840e76",
+"arm": "G6",
+"label": "car"
+},
+"b23dd3c21a": {
+"sid": "e93aa6a8-139e-4349-a6d4-18ba81840e76",
+"arm": "SG",
+"label": "car"
+},
+"3ea3e43372": {
+"sid": "e93aa6a8-139e-4349-a6d4-18ba81840e76",
+"arm": "REF",
+"label": "car"
+},
+"a32959f11f": {
+"sid": "253ee9a4-a07b-4e65-8753-011551935aba",
+"arm": "H",
+"label": "piano"
+},
+"a46e243089": {
+"sid": "253ee9a4-a07b-4e65-8753-011551935aba",
+"arm": "S",
+"label": "piano"
+},
+"e26df35500": {
+"sid": "253ee9a4-a07b-4e65-8753-011551935aba",
+"arm": "G6",
+"label": "piano"
+},
+"8ca4e8463b": {
+"sid": "253ee9a4-a07b-4e65-8753-011551935aba",
+"arm": "SG",
+"label": "piano"
+},
+"7056db7fec": {
+"sid": "253ee9a4-a07b-4e65-8753-011551935aba",
+"arm": "REF",
+"label": "piano"
+},
+"c458d64845": {
+"sid": "c16ac17e-0e8a-42bc-94c9-713a306baeeb",
+"arm": "H",
+"label": "vessel"
+},
+"d536b72024": {
+"sid": "c16ac17e-0e8a-42bc-94c9-713a306baeeb",
+"arm": "S",
+"label": "vessel"
+},
+"f3cd7ac860": {
+"sid": "c16ac17e-0e8a-42bc-94c9-713a306baeeb",
+"arm": "G6",
+"label": "vessel"
+},
+"5fb8f4965d": {
+"sid": "c16ac17e-0e8a-42bc-94c9-713a306baeeb",
+"arm": "SG",
+"label": "vessel"
+},
+"da47deb6bb": {
+"sid": "c16ac17e-0e8a-42bc-94c9-713a306baeeb",
+"arm": "REF",
+"label": "vessel"
+},
+"ba7903d941": {
+"sid": "d0222e56-0865-4cca-8480-11d29a0a3889",
+"arm": "H",
+"label": "pot"
+},
+"3ec10fff91": {
+"sid": "d0222e56-0865-4cca-8480-11d29a0a3889",
+"arm": "S",
+"label": "pot"
+},
+"ba24eb31e8": {
+"sid": "d0222e56-0865-4cca-8480-11d29a0a3889",
+"arm": "G6",
+"label": "pot"
+},
+"f41b5b38a5": {
+"sid": "d0222e56-0865-4cca-8480-11d29a0a3889",
+"arm": "SG",
+"label": "pot"
+},
+"9a778782a9": {
+"sid": "d0222e56-0865-4cca-8480-11d29a0a3889",
+"arm": "REF",
+"label": "pot"
+},
+"a36cbd0d98": {
+"sid": "990739e2-cbb0-495e-8e9a-d48e472ac2db",
+"arm": "H",
+"label": "bottle"
+},
+"5d3c2db18a": {
+"sid": "990739e2-cbb0-495e-8e9a-d48e472ac2db",
+"arm": "S",
+"label": "bottle"
+},
+"6cc83a36d9": {
+"sid": "990739e2-cbb0-495e-8e9a-d48e472ac2db",
+"arm": "G6",
+"label": "bottle"
+},
+"9e32b310fb": {
+"sid": "990739e2-cbb0-495e-8e9a-d48e472ac2db",
+"arm": "SG",
+"label": "bottle"
+},
+"f7e394768a": {
+"sid": "990739e2-cbb0-495e-8e9a-d48e472ac2db",
+"arm": "REF",
+"label": "bottle"
+},
+"2b3eb224a4": {
+"sid": "2147ae8c-569f-4622-a1a4-93105077316e",
+"arm": "H",
+"label": "train"
+},
+"30b08c9858": {
+"sid": "2147ae8c-569f-4622-a1a4-93105077316e",
+"arm": "S",
+"label": "train"
+},
+"84630b67ed": {
+"sid": "2147ae8c-569f-4622-a1a4-93105077316e",
+"arm": "G6",
+"label": "train"
+},
+"132bab4376": {
+"sid": "2147ae8c-569f-4622-a1a4-93105077316e",
+"arm": "SG",
+"label": "train"
+},
+"21d32a9326": {
+"sid": "2147ae8c-569f-4622-a1a4-93105077316e",
+"arm": "REF",
+"label": "train"
+},
+"ebc295fc58": {
+"sid": "ac68e9b5-0f9c-4061-8965-160e02968f24",
+"arm": "H",
+"label": "camera"
+},
+"7b275160be": {
+"sid": "ac68e9b5-0f9c-4061-8965-160e02968f24",
+"arm": "S",
+"label": "camera"
+},
+"8716efe013": {
+"sid": "ac68e9b5-0f9c-4061-8965-160e02968f24",
+"arm": "G6",
+"label": "camera"
+},
+"d33461cd31": {
+"sid": "ac68e9b5-0f9c-4061-8965-160e02968f24",
+"arm": "SG",
+"label": "camera"
+},
+"c6db0d8780": {
+"sid": "ac68e9b5-0f9c-4061-8965-160e02968f24",
+"arm": "REF",
+"label": "camera"
+},
+"e39848f1c6": {
+"sid": "7ccff005-88aa-4066-9bf9-dc0f0f4c2fd5",
+"arm": "H",
+"label": "bed"
+},
+"ade7393577": {
+"sid": "7ccff005-88aa-4066-9bf9-dc0f0f4c2fd5",
+"arm": "S",
+"label": "bed"
+},
+"1553b91c0a": {
+"sid": "7ccff005-88aa-4066-9bf9-dc0f0f4c2fd5",
+"arm": "G6",
+"label": "bed"
+},
+"4c739eb9d3": {
+"sid": "7ccff005-88aa-4066-9bf9-dc0f0f4c2fd5",
+"arm": "SG",
+"label": "bed"
+},
+"53590eb173": {
+"sid": "7ccff005-88aa-4066-9bf9-dc0f0f4c2fd5",
+"arm": "REF",
+"label": "bed"
+}
+},
+"controls": [
+{
+"id": "ecd126e700",
+"src": "7e3ffeae49",
+"caption": "Boxy camera with a central open section."
+},
+{
+"id": "b1bb7f904a",
+"src": "1968281f8f",
+"caption": "Boxy camera with a central open section."
+},
+{
+"id": "8462418c73",
+"src": "a94ff486fc",
+"caption": "Rectangular bookshelf with three horizontal openings."
+},
+{
+"id": "aa9fcf351a",
+"src": "b43a6d4adb",
+"caption": "Abstract chair with a rounded backrest and curved seat."
+},
+{
+"id": "93ee63311b",
+"src": "ad619338f2",
+"caption": "Abstract chair with a rounded backrest and curved seat."
+},
+{
+"id": "1261b69605",
+"src": "f7e394768a",
+"caption": "Stepped circular bowl with jagged exterior and layered edges."
+},
+{
+"id": "1e93518f5c",
+"src": "4c739eb9d3",
+"caption": "A tall, geometric pot with vertical components."
+},
+{
+"id": "8096dde9fb",
+"src": "7b275160be",
+"caption": "An abstract jar with a unique, intricate shape."
+}
+]
+}

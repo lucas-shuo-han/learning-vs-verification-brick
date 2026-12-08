@@ -1,0 +1,17 @@
+id	family	probe	n_bricks	expected	rigid_reading	glue_reading	official_verdict	official_status	official_max_score	official_n_unstable	official_tol0_verdict	tol0_status	patched_verdict	patched_status	patched_max_score	patched_n_unstable	agreement	matches_reading	conn_floating	conn_connected
+F01_single_ground_brick	baseline	False	1	STABLE	None	None	STABLE	OPTIMAL	0.0	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.0	0	all_equal	invariant_ok	False	True
+F02_vertical_stack_3	baseline	False	3	STABLE	None	None	STABLE	OPTIMAL	0.0	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.0	0	all_equal	invariant_ok	False	True
+F03_floating_single	no_contact	False	1	UNSTABLE	None	None	UNSTABLE	OPTIMAL	1.0	8	UNSTABLE	OPTIMAL	UNSTABLE	OPTIMAL	1.0	8	all_equal	invariant_ok	True	False
+F04_floating_pair	no_contact	False	2	UNSTABLE	None	None	UNSTABLE	OPTIMAL	1.0	16	UNSTABLE	OPTIMAL	UNSTABLE	OPTIMAL	1.0	16	all_equal	invariant_ok	False	False
+F05_single_stud_contact	tipping	True	2	PROBE	UNSTABLE	STABLE	STABLE	OPTIMAL	0.1080000000000001	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.1080000000000001	0	all_equal	glue_allowed	False	True
+F06_half_overhang	tipping	True	3	PROBE	UNSTABLE	STABLE	STABLE	OPTIMAL	0.00539999999999996	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.00539999999999996	0	all_equal	glue_allowed	False	True
+F07_table_2layer_top	table	True	30	PROBE	UNSTABLE	STABLE	STABLE	OPTIMAL	0.011699999999999933	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.011699999999999933	0	all_equal	glue_allowed	False	True
+F08_table_disconnected_top	table	False	8	UNSTABLE	None	None	UNSTABLE	OPTIMAL	1.0	32	UNSTABLE	OPTIMAL	UNSTABLE	OPTIMAL	1.0	32	all_equal	invariant_ok	True	False
+F09_connected_unsupported_span	span	True	9	PROBE	UNSTABLE	STABLE	UNSTABLE	OPTIMAL	1.0	24	UNSTABLE	OPTIMAL	UNSTABLE	OPTIMAL	1.0	24	all_equal	rigid_no_glue	True	False
+F10_l_arm_6high	span	True	7	PROBE	UNSTABLE	STABLE	STABLE	OPTIMAL	0.011362500000000053	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.011362500000000053	0	all_equal	glue_allowed	False	True
+F11_tall_1x1_column_20	capacity	False	20	STABLE	None	None	STABLE	OPTIMAL	0.0	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.0	0	all_equal	invariant_ok	False	True
+F12_edge_contact_only	no_contact	False	2	UNSTABLE	None	None	UNSTABLE	OPTIMAL	1.0	8	UNSTABLE	OPTIMAL	UNSTABLE	OPTIMAL	1.0	8	all_equal	invariant_ok	True	False
+F13_empty	degenerate	True	0	INDETERMINATE	None	None	INDETERMINATE	None	None	None	None	None	INDETERMINATE	None	None	None	DISAGREE	invariant_ok	None	None
+F14_overlapping_pair	degenerate	True	2	INDETERMINATE	None	None	STABLE	OPTIMAL	0.0	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.0	0	all_equal	invariant_FAIL	False	False
+F15_prefix_table_legs_only	table_prefix	False	12	STABLE	None	None	STABLE	OPTIMAL	0.0	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.0	0	all_equal	invariant_ok	False	True
+F16_prefix_table_one_top_brick	table_prefix	True	13	PROBE	UNSTABLE	STABLE	STABLE	OPTIMAL	0.0010799999999999699	0	STABLE	OPTIMAL	STABLE	OPTIMAL	0.0010799999999999699	0	all_equal	glue_allowed	False	True

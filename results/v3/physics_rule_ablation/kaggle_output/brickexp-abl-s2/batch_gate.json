@@ -1,0 +1,201 @@
+{
+ "problems": [],
+ "runs": [
+  {
+   "tag": "ruleab_ep1_B0_s2",
+   "ckpt": "ep1",
+   "seed": 2,
+   "cond": "B0",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 535.9,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 2,
+   "tokens": 92760,
+   "checks": 0,
+   "rejections": 0,
+   "reason_counts": {},
+   "ends": {
+    "length": 2,
+    "eos": 28
+   },
+   "fallback_reasons": {
+    "budget_zero": 30
+   },
+   "n_bricks": 8144,
+   "unsupported": 0,
+   "r1_rejects": 0,
+   "n_empty": 0,
+   "gpu_seconds": 474.3
+  },
+  {
+   "tag": "ruleab_ep1_B50_sup_s2",
+   "ckpt": "ep1",
+   "seed": 2,
+   "cond": "B50_sup",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 680.0,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 13,
+   "tokens": 83633,
+   "checks": 4032,
+   "rejections": 824,
+   "reason_counts": {
+    "ok": 3208,
+    "unsupported": 546,
+    "collision": 246,
+    "out_of_bounds": 32
+   },
+   "ends": {
+    "max_bricks": 1,
+    "length": 1,
+    "eos": 28
+   },
+   "fallback_reasons": {
+    "step_cap": 11,
+    "None": 14,
+    "budget_exhausted": 5
+   },
+   "n_bricks": 6474,
+   "unsupported": 546,
+   "r1_rejects": 278,
+   "n_empty": 0,
+   "gpu_seconds": 619.7
+  },
+  {
+   "tag": "ruleab_ep1_B50_nosup_s2",
+   "ckpt": "ep1",
+   "seed": 2,
+   "cond": "B50_nosup",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 747.5,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 2,
+   "tokens": 93200,
+   "checks": 7265,
+   "rejections": 580,
+   "reason_counts": {
+    "ok": 6685,
+    "collision": 483,
+    "out_of_bounds": 97
+   },
+   "ends": {
+    "max_bricks": 3,
+    "eos": 27
+   },
+   "fallback_reasons": {
+    "None": 23,
+    "budget_exhausted": 3,
+    "step_cap": 4
+   },
+   "n_bricks": 7650,
+   "unsupported": 0,
+   "r1_rejects": 580,
+   "n_empty": 0,
+   "gpu_seconds": 660.0
+  },
+  {
+   "tag": "ruleab_ep5_B0_s2",
+   "ckpt": "ep5",
+   "seed": 2,
+   "cond": "B0",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 268.2,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 1,
+   "tokens": 47454,
+   "checks": 0,
+   "rejections": 0,
+   "reason_counts": {},
+   "ends": {
+    "eos": 30
+   },
+   "fallback_reasons": {
+    "budget_zero": 30
+   },
+   "n_bricks": 4256,
+   "unsupported": 0,
+   "r1_rejects": 0,
+   "n_empty": 0,
+   "gpu_seconds": 163.9
+  },
+  {
+   "tag": "ruleab_ep5_B50_sup_s2",
+   "ckpt": "ep5",
+   "seed": 2,
+   "cond": "B50_sup",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 423.0,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 6,
+   "tokens": 74746,
+   "checks": 2678,
+   "rejections": 1084,
+   "reason_counts": {
+    "ok": 1594,
+    "unsupported": 815,
+    "collision": 269
+   },
+   "ends": {
+    "eos": 30
+   },
+   "fallback_reasons": {
+    "step_cap": 13,
+    "None": 5,
+    "budget_exhausted": 12
+   },
+   "n_bricks": 5543,
+   "unsupported": 815,
+   "r1_rejects": 269,
+   "n_empty": 0,
+   "gpu_seconds": 363.3
+  },
+  {
+   "tag": "ruleab_ep5_B50_nosup_s2",
+   "ckpt": "ep5",
+   "seed": 2,
+   "cond": "B50_nosup",
+   "limit": 0,
+   "rc": 0,
+   "wall_s": 439.2,
+   "eval_exists": true,
+   "summary_exists": true,
+   "n_rows": 30,
+   "n_ok_connectivity": 4,
+   "tokens": 62662,
+   "checks": 4806,
+   "rejections": 759,
+   "reason_counts": {
+    "ok": 4047,
+    "collision": 759
+   },
+   "ends": {
+    "eos": 30
+   },
+   "fallback_reasons": {
+    "None": 18,
+    "budget_exhausted": 6,
+    "step_cap": 6
+   },
+   "n_bricks": 4886,
+   "unsupported": 0,
+   "r1_rejects": 759,
+   "n_empty": 0,
+   "gpu_seconds": 373.6
+  }
+ ]
+}
