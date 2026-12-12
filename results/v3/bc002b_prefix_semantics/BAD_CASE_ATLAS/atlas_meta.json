@@ -1,0 +1,181 @@
+{
+ "rule": "stratum=(prefix_valid, prefix_correct, full_correct); 2 smallest sha256(key) per stratum",
+ "n_chosen": 15,
+ "strata_counts": {
+  "(0, 0, 0)": 38,
+  "(0, 0, 1)": 2,
+  "(0, 1, 0)": 1,
+  "(0, 1, 1)": 7,
+  "(1, 0, 0)": 99,
+  "(1, 0, 1)": 19,
+  "(1, 1, 0)": 2,
+  "(1, 1, 1)": 7
+ },
+ "chosen": [
+  {
+   "stratum": [
+    0,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s2|27710842-bd30-42db-a640-2e5466f9aa22",
+   "label": "piano",
+   "prefix_top1": "table",
+   "full_top1": "table"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s2|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+   "label": "mug",
+   "prefix_top1": "sofa",
+   "full_top1": "basket"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "label": "table",
+   "prefix_top1": "tower",
+   "full_top1": "table"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_nosup_s0|aa987662-91a8-4608-8c36-45efc47f8167",
+   "label": "basket",
+   "prefix_top1": "table",
+   "full_top1": "basket"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s1|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "label": "table",
+   "prefix_top1": "table",
+   "full_top1": "tower"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_nosup_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+   "label": "tower",
+   "prefix_top1": "tower",
+   "full_top1": "tower"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "label": "table",
+   "prefix_top1": "table",
+   "full_top1": "table"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075",
+   "label": "bus",
+   "prefix_top1": "jar",
+   "full_top1": "jar"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep1_B50_sup_s1|aed114c4-48a1-41fb-82dd-a840226f55d2",
+   "label": "train",
+   "prefix_top1": "sofa",
+   "full_top1": "tower"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s0|5522effc-a64c-415b-983f-e526b58af3d1",
+   "label": "chair",
+   "prefix_top1": "table",
+   "full_top1": "chair"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_nosup_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+   "label": "tower",
+   "prefix_top1": "table",
+   "full_top1": "tower"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+   "label": "tower",
+   "prefix_top1": "tower",
+   "full_top1": "vessel"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s1|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+   "label": "jar",
+   "prefix_top1": "jar",
+   "full_top1": "tower"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s0|b8223909-9fed-407d-820a-1df90c8d2126",
+   "label": "table",
+   "prefix_top1": "table",
+   "full_top1": "table"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s2|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "label": "table",
+   "prefix_top1": "table",
+   "full_top1": "table"
+  }
+ ]
+}

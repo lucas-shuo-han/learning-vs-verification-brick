@@ -1,0 +1,19 @@
+{
+ "mode": "main",
+ "ckpts_done": [
+  "237",
+  "1185"
+ ],
+ "ckpts_planned": [
+  "237",
+  "1185"
+ ],
+ "rows": {
+  "nll_1185.jsonl": 600,
+  "nll_237.jsonl": 600,
+  "sample_1185.jsonl": 600,
+  "sample_237.jsonl": 600
+ },
+ "manifest_sha256": "929094aa174830381dc5c6cfc1648daee733cc18d8aac4f72ba18139e843ff49",
+ "wall_min": 33.5
+}

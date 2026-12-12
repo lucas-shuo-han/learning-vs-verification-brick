@@ -1,0 +1,51 @@
+check	result	detail
+V5:V1-01	PASS	0; 15,17; 26,20; 21,18
+V5:V1-02	PASS	0/82 (35 unjudged)
+V5:E1-01	PASS	0.475->0.247->0.222->0.203
+V5:M1-01	PASS	+39.6 vs +27.4 pp
+V5:M1-02	PASS	-12.2 pp [-20.4, -3.7]
+V5:M1-03	PASS	J<=17/270; I_J +1.1 pp
+V5:M2-01	PASS	9/126 -> 36/126 (+21.4 pp)
+V5:DIAG-01	PASS	145/200 vs 200/200
+V5:DIAG-02	PASS	3,260/3,789 (86.0%); 100/100 sample valid
+V5:DIAG-03	PASS	Interaction +22.2 pp; validity 33->6, 17->10
+V5:MECH-01	PASS	17, 55, 46, 59 / 60
+V5:MECH-02	PASS	-13 pp; -0.48
+V5:GOLD-01	PASS	87.2% seq; 9.1% direct (14.0% cascade)
+V5:GOLD-02	PASS	94.5% -> 1.27% -> 0.03%
+V5:M1-02-CI	PASS	I_P -12.2 [-20.4,-3.7]
+V5:M1-03-IJ	PASS	I_J +1.1 [-2.6,4.8]
+V5:M1-03-S	PASS	S_clip ep5-ep1 B0 +23.0 B50 +22.6
+V5:M1-03-Jmax	PASS	max J cell = 17/270
+R1:ratio	PASS	ratio ep1 4.69x ep5 4.89x (reviewer: 4.7x/4.9x)
+M1:fallback:ep1	INFO	"B50 fallback reasons {""step_cap"": 90, ""None"": 145, ""budget_exhausted"": 35}"
+M1:fallback:ep5	INFO	"B50 fallback reasons {""None"": 86, ""step_cap"": 134, ""budget_exhausted"": 50}"
+M1:stepcap_allB:ep1	INFO	step_cap over B in (1,10,50) = 90
+M1:stepcap_allB:ep5	INFO	step_cap over B in (1,10,50) = 134
+WO001:analyze_rerun	PASS	0 differing lines vs frozen main_table.md
+WO001:pass@1:B	PASS	43.1->45.1 (n=300,300)
+WO001:pass@32:B	PASS	84.3->77.7 (n=300,300)
+WO001:mode_prob:A	PASS	42.4->55.2 (n=300,300)
+WO001:mode_prob:B	PASS	42.0->53.0 (n=300,300)
+WO001:pass@1:A	PASS	66.8->77.5 (n=300,300)
+A1:rerun	PASS	0 differing lines vs frozen A1_RESULTS.txt
+M4:decomp	PASS	with fallback 0/53 vs 2/72; without 33/37 vs 15/18
+M4:nosup_exh	PASS	rule OFF exhausted 25 vs 25
+M4:B0	PASS	dev30 B0 valid 7/90 vs 3/90
+MECH1:conn:H	INFO	connected (phys.conn) 17/60 = 28%
+MECH1:conn:S	INFO	connected (phys.conn) 60/60 = 100%
+MECH1:conn:G6	INFO	connected (phys.conn) 47/60 = 78%
+MECH1:conn:SG	INFO	connected (phys.conn) 60/60 = 100%
+MECH1:onepiece:H	INFO	one-piece 13/60 = 22%; multi-component 47/60
+MECH1:onepiece:S	INFO	one-piece 24/60 = 40%; multi-component 36/60
+MECH1:onepiece:G6	INFO	one-piece 30/60 = 50%; multi-component 30/60
+MECH1:onepiece:SG	INFO	one-piece 25/60 = 42%; multi-component 35/60
+SEM:mismatch	PASS	Claude 0.733 (n=30) vs Qwen 0.470 (n=300)
+EVAL1:flips	PASS	152/1214 flips, 0 reverse
+EVAL1:n_obs	INFO	3940 observations, 3289 unique struct_id
+AUDIT:86	PASS	3260/3789 string present in frozen audit_cheap.md
+AUDIT:g100	PASS	gurobi100.json + 8-item recheck merged: 100/100 ok; violators 89/89 ok
+AUDIT:g100_recheck	INFO	gurobi100_recheck type=list len=8
+CLIP:calib	PASS	n=240, bal acc 0.829 string in calibration.md
+BC002:149/175	PASS	149/175 identical first fallback brick (report text)
+DIST:2x2	PASS	SFT 12/90, 14/90 (connectivity checker) frozen table

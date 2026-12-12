@@ -1,0 +1,19 @@
+scope	prefix_phys	prefix_sem	full_sem	full_phys	n
+semantic_2x2					137
+semantic_2x2					21
+semantic_2x2					3
+semantic_2x2					14
+phys_sem_prefix	0	0			40
+phys_sem_prefix	0	1			8
+phys_sem_prefix	1	0			118
+phys_sem_prefix	1	1			9
+phys_sem_full			0	0	139
+phys_sem_full			1	0	34
+phys_sem_full			0	1	1
+phys_sem_full			1	1	1
+semantic_full_phys		0	0	0	136
+semantic_full_phys		0	0	1	1
+semantic_full_phys		0	1	0	21
+semantic_full_phys		1	0	0	3
+semantic_full_phys		1	1	0	13
+semantic_full_phys		1	1	1	1

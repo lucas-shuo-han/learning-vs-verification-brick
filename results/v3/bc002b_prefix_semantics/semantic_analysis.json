@@ -1,0 +1,595 @@
+{
+ "n_samples": 175,
+ "n_prompts": 30,
+ "semantic": {
+  "prefix_top1_acc": 9.71,
+  "full_top1_acc": 20.0,
+  "prefix_rank_median": 8,
+  "full_rank_median": 6,
+  "prefix_rank_mean": 10.04,
+  "full_rank_mean": 8.41,
+  "prefix_rank_le3": 47,
+  "full_rank_le3": 62,
+  "prefix_margin_mean": -0.0306,
+  "full_margin_mean": -0.0257,
+  "prefix_margin_pos": 17,
+  "full_margin_pos": 35,
+  "same_top1_pct": 37.71,
+  "prefix_top1_hist": {
+   "table": 73,
+   "tower": 50,
+   "bench": 17,
+   "sofa": 12,
+   "jar": 8,
+   "basket": 6,
+   "bookshelf": 2,
+   "bottle": 2,
+   "piano": 2,
+   "bed": 2,
+   "chair": 1
+  },
+  "full_top1_hist": {
+   "table": 63,
+   "tower": 59,
+   "jar": 18,
+   "basket": 11,
+   "chair": 9,
+   "bed": 4,
+   "sofa": 4,
+   "bench": 3,
+   "bookshelf": 2,
+   "vessel": 1,
+   "car": 1
+  },
+  "prefix_rank_hist": {
+   "1": 17,
+   "2": 19,
+   "3": 11,
+   "4": 9,
+   "5": 5,
+   "6": 11,
+   "7": 4,
+   "8": 16,
+   "9": 6,
+   "10": 3,
+   "11": 3,
+   "12": 4,
+   "13": 5,
+   "15": 3,
+   "16": 6,
+   "17": 6,
+   "18": 9,
+   "19": 20,
+   "20": 7,
+   "21": 11
+  },
+  "full_rank_hist": {
+   "1": 35,
+   "2": 13,
+   "3": 14,
+   "4": 10,
+   "5": 5,
+   "6": 11,
+   "7": 8,
+   "8": 8,
+   "9": 6,
+   "10": 1,
+   "11": 6,
+   "12": 3,
+   "13": 7,
+   "14": 5,
+   "15": 11,
+   "16": 1,
+   "17": 3,
+   "18": 5,
+   "19": 5,
+   "20": 5,
+   "21": 13
+  }
+ },
+ "semantic_2x2": {
+  "both_correct": 14,
+  "prefix_only": 3,
+  "full_only": 21,
+  "neither": 137
+ },
+ "phys_sem_prefix": {
+  "valid_correct": 9,
+  "valid_wrong": 118,
+  "invalid_correct": 8,
+  "invalid_wrong": 40
+ },
+ "phys_sem_full": {
+  "valid_correct": 1,
+  "valid_wrong": 1,
+  "invalid_correct": 34,
+  "invalid_wrong": 139
+ },
+ "sixteen_cells": [
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 1,
+   "full_sem": 1,
+   "full_phys": 1,
+   "n": 1
+  },
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 1,
+   "full_sem": 1,
+   "full_phys": 0,
+   "n": 6
+  },
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 1,
+   "full_sem": 0,
+   "full_phys": 1,
+   "n": 0
+  },
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 1,
+   "full_sem": 0,
+   "full_phys": 0,
+   "n": 2
+  },
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 0,
+   "full_sem": 1,
+   "full_phys": 1,
+   "n": 0
+  },
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 0,
+   "full_sem": 1,
+   "full_phys": 0,
+   "n": 19
+  },
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 0,
+   "full_sem": 0,
+   "full_phys": 1,
+   "n": 1
+  },
+  {
+   "prefix_phys": 1,
+   "prefix_sem": 0,
+   "full_sem": 0,
+   "full_phys": 0,
+   "n": 98
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 1,
+   "full_sem": 1,
+   "full_phys": 1,
+   "n": 0
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 1,
+   "full_sem": 1,
+   "full_phys": 0,
+   "n": 7
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 1,
+   "full_sem": 0,
+   "full_phys": 1,
+   "n": 0
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 1,
+   "full_sem": 0,
+   "full_phys": 0,
+   "n": 1
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 0,
+   "full_sem": 1,
+   "full_phys": 1,
+   "n": 0
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 0,
+   "full_sem": 1,
+   "full_phys": 0,
+   "n": 2
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 0,
+   "full_sem": 0,
+   "full_phys": 1,
+   "n": 0
+  },
+  {
+   "prefix_phys": 0,
+   "prefix_sem": 0,
+   "full_sem": 0,
+   "full_phys": 0,
+   "n": 38
+  }
+ ],
+ "q1_prefix_keeps_outline": {
+  "prefix_correct": 17,
+  "prefix_rank_le3": 47,
+  "prefix_rank_median": 8
+ },
+ "q2_fallback_adds_semantics": {
+  "prefix_acc": 9.71,
+  "full_acc": 20.0,
+  "gained": 21,
+  "lost": 3,
+  "kept": 14,
+  "never": 137,
+  "full_correct_mean_suffix": 181.3,
+  "full_wrong_mean_suffix": 186.2
+ },
+ "q3_fallback_only_adds_bricks": {
+  "suffix_median": 102,
+  "prefix_median": 44,
+  "physics_valid_prefix": 127,
+  "physics_valid_full": 2,
+  "both_phys_and_sem_broken": 100,
+  "A_valid_and_prefix_correct_and_B_invalid": 8
+ },
+ "q4_by_category": {
+  "car": {
+   "n": 39,
+   "prefix_correct": 0,
+   "full_correct": 1,
+   "prefix_acc": 0.0,
+   "full_acc": 2.56,
+   "delta": 2.56,
+   "prefix_n_median": 30,
+   "suffix_n_median": 105
+  },
+  "table": {
+   "n": 23,
+   "prefix_correct": 12,
+   "full_correct": 21,
+   "prefix_acc": 52.17,
+   "full_acc": 91.3,
+   "delta": 39.13,
+   "prefix_n_median": 40,
+   "suffix_n_median": 56
+  },
+  "chair": {
+   "n": 15,
+   "prefix_correct": 0,
+   "full_correct": 4,
+   "prefix_acc": 0.0,
+   "full_acc": 26.67,
+   "delta": 26.67,
+   "prefix_n_median": 43,
+   "suffix_n_median": 82
+  },
+  "basket": {
+   "n": 9,
+   "prefix_correct": 0,
+   "full_correct": 1,
+   "prefix_acc": 0.0,
+   "full_acc": 11.11,
+   "delta": 11.11,
+   "prefix_n_median": 91,
+   "suffix_n_median": 167
+  },
+  "tower": {
+   "n": 9,
+   "prefix_correct": 3,
+   "full_correct": 7,
+   "prefix_acc": 33.33,
+   "full_acc": 77.78,
+   "delta": 44.44,
+   "prefix_n_median": 31,
+   "suffix_n_median": 71
+  },
+  "bookshelf": {
+   "n": 8,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 13.0,
+   "suffix_n_median": 127.0
+  },
+  "bench": {
+   "n": 8,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 59.5,
+   "suffix_n_median": 56.0
+  },
+  "bed": {
+   "n": 8,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 69.5,
+   "suffix_n_median": 85.5
+  },
+  "sofa": {
+   "n": 7,
+   "prefix_correct": 1,
+   "full_correct": 1,
+   "prefix_acc": 14.29,
+   "full_acc": 14.29,
+   "delta": 0.0,
+   "prefix_n_median": 56,
+   "suffix_n_median": 68
+  },
+  "pot": {
+   "n": 7,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 76,
+   "suffix_n_median": 356
+  },
+  "piano": {
+   "n": 7,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 69,
+   "suffix_n_median": 94
+  },
+  "bowl": {
+   "n": 6,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 95.5,
+   "suffix_n_median": 250.0
+  },
+  "birdhouse": {
+   "n": 6,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 80.5,
+   "suffix_n_median": 178.5
+  },
+  "bus": {
+   "n": 5,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 41,
+   "suffix_n_median": 52
+  },
+  "mug": {
+   "n": 4,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 41.5,
+   "suffix_n_median": 128.0
+  },
+  "bottle": {
+   "n": 3,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 177,
+   "suffix_n_median": 148
+  },
+  "camera": {
+   "n": 3,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 21,
+   "suffix_n_median": 142
+  },
+  "vessel": {
+   "n": 3,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 22,
+   "suffix_n_median": 24
+  },
+  "jar": {
+   "n": 3,
+   "prefix_correct": 1,
+   "full_correct": 0,
+   "prefix_acc": 33.33,
+   "full_acc": 0.0,
+   "delta": -33.33,
+   "prefix_n_median": 39,
+   "suffix_n_median": 115
+  },
+  "guitar": {
+   "n": 1,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 20,
+   "suffix_n_median": 1042
+  },
+  "train": {
+   "n": 1,
+   "prefix_correct": 0,
+   "full_correct": 0,
+   "prefix_acc": 0.0,
+   "full_acc": 0.0,
+   "delta": 0.0,
+   "prefix_n_median": 53,
+   "suffix_n_median": 153
+  }
+ },
+ "q5_prefix_valid_and_correct": [
+  {
+   "key": "eval_ruleab_ep1_B50_sup_s0|b8223909-9fed-407d-820a-1df90c8d2126",
+   "label": "table",
+   "caption": "Minimal table with slab top and open sides.",
+   "prefix_n": 22,
+   "suffix_n": 28,
+   "prefix_top1": "table",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0092,
+   "full_top1": "table",
+   "full_rank": 1
+  },
+  {
+   "key": "eval_ruleab_ep1_B50_sup_s0|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "label": "table",
+   "caption": "Simple rectangular table with four legs.",
+   "prefix_n": 28,
+   "suffix_n": 56,
+   "prefix_top1": "table",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0008,
+   "full_top1": "table",
+   "full_rank": 1
+  },
+  {
+   "key": "eval_ruleab_ep5_B50_nosup_s2|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "label": "table",
+   "caption": "Simple rectangular table with four legs.",
+   "prefix_n": 75,
+   "suffix_n": 1,
+   "prefix_top1": "table",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0491,
+   "full_top1": "table",
+   "full_rank": 1
+  },
+  {
+   "key": "eval_ruleab_ep5_B50_sup_s0|b8223909-9fed-407d-820a-1df90c8d2126",
+   "label": "table",
+   "caption": "Minimal table with slab top and open sides.",
+   "prefix_n": 31,
+   "suffix_n": 21,
+   "prefix_top1": "table",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0029,
+   "full_top1": "table",
+   "full_rank": 1
+  },
+  {
+   "key": "eval_ruleab_ep5_B50_sup_s1|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+   "label": "sofa",
+   "caption": "Compact sofa with articulated backrest and armrests.",
+   "prefix_n": 99,
+   "suffix_n": 8,
+   "prefix_top1": "sofa",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0055,
+   "full_top1": "sofa",
+   "full_rank": 1
+  },
+  {
+   "key": "eval_ruleab_ep5_B50_sup_s1|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+   "label": "jar",
+   "caption": "Unique jar with a tiered, geometric profile.",
+   "prefix_n": 39,
+   "suffix_n": 110,
+   "prefix_top1": "jar",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0006,
+   "full_top1": "tower",
+   "full_rank": 3
+  },
+  {
+   "key": "eval_ruleab_ep5_B50_sup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "label": "table",
+   "caption": "Simple rectangular table with four legs.",
+   "prefix_n": 74,
+   "suffix_n": 42,
+   "prefix_top1": "table",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0191,
+   "full_top1": "table",
+   "full_rank": 1
+  },
+  {
+   "key": "eval_ruleab_ep5_B50_sup_s1|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "label": "table",
+   "caption": "Square table with a recessed compartment.",
+   "prefix_n": 31,
+   "suffix_n": 246,
+   "prefix_top1": "table",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0235,
+   "full_top1": "table",
+   "full_rank": 1
+  },
+  {
+   "key": "eval_ruleab_ep5_B50_sup_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+   "label": "tower",
+   "caption": "Tall, angular tower with stepped top.",
+   "prefix_n": 10,
+   "suffix_n": 71,
+   "prefix_top1": "tower",
+   "prefix_rank": 1,
+   "prefix_margin": 0.0036,
+   "full_top1": "vessel",
+   "full_rank": 3
+  }
+ ],
+ "bootstrap_prompt_level": {
+  "unit": "prompt (30 clusters), 2000 resamples",
+  "prefix_acc": [
+   9.71,
+   2.5,
+   17.5
+  ],
+  "full_acc": [
+   20.0,
+   7.2,
+   33.5
+  ],
+  "delta_acc": [
+   10.29,
+   3.9,
+   17.1
+  ],
+  "prefix_mean_rank": [
+   10.04,
+   7.73,
+   12.82
+  ],
+  "full_mean_rank": [
+   8.41,
+   6.26,
+   10.9
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "n_structures": 355,
+ "n_suffix_bricks": 64157,
+ "viol": {
+  "illegal": 21487,
+  "unsupported": 7252,
+  "unsupported_bricks": 7252,
+  "floats_final_bricks": 4011,
+  "ungrounded_at_insert": 15731,
+  "collision": 4656,
+  "collides_bricks": 4656,
+  "out_of_bounds": 9578,
+  "format": 11,
+  "dims": 12,
+  "dup_of_prefix_bricks": 12,
+  "dup_in_suffix_bricks": 5
+ },
+ "fib_type": {
+  "unsupported": 197,
+  "collision": 137,
+  "out_of_bounds": 12
+ },
+ "struct_with_fib": 346,
+ "struct_clean": 9
+}

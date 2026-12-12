@@ -1,102 +1,83 @@
-﻿# When Learning and Verification Disagree: An Empirical Study of Training鈥揑nference Mismatch in Physically Constrained Generation
+# When Learning and Verification Disagree
 
-**Authors:** Bowen Deng, Lucas Han, Chenyang Zhang, Zhenyan Zhu (University of California, Berkeley)
+**An Empirical Study of Training–Inference Mismatch in Physically Constrained Generation**
 
-**Central Research Question:** *How do supervised fine-tuning and test-time verification interact in physically constrained generation, and what explains their observed failure to improve task performance together?*
+Bowen Deng, Lucas Han, Chenyang Zhang, Zhenyan Zhu — UC Berkeley CS182/282A final project, December 2026.
 
----
+- Paper: [`paper/paper.pdf`](paper/paper.pdf) (LaTeX source in [`paper/final/`](paper/final/))
+- Every number in the paper is listed in [`paper/final/evidence/CLAIM_LEDGER.tsv`](paper/final/evidence/CLAIM_LEDGER.tsv) together with the file it comes from.
 
-## Summary of Findings
+## What the paper finds
 
-In constrained generation, stronger learned weights and test-time verification are commonly expected to act complementarily. We test this assumption in text-to-brick assembly on a $20^3$ grid, evaluating rigid-block equilibrium (`P-frozen`) separately from semantic recognisability:
+We fine-tune `Qwen2.5-1.5B-Instruct` to generate brick structures from text, one brick at a time, and pair it with a local check that rejects bricks that have no support underneath. Training five epochs instead of one improves held-out loss and semantic alignment, but the physical-validity gain from the verifier shrinks by 12.2 percentage points (95% CI [−20.4, −3.7]). The main reason we find is that 86.0% of training sequences place a temporarily unsupported brick on the way to a final structure that is stable. The local rule therefore conflicts with valid data. At such prefixes the later checkpoint has fewer acceptable candidates, uses up its retry budget more often, and then falls back to unchecked placements. A separate study on BrickGPT shows the same trade-off between stability and recognizability. An offline replay suggests that delaying the connectivity check by two layers removes most false rejections.
 
-1. **Discovery (Learning $\times$ Verification):** Across 2,160 seeded generations from a Qwen2.5-1.5B LoRA model (`M1`: 90 prompts $\times$ 2 checkpoints $\times$ 4 rejection budgets $B \in \{0,1,10,50\} \times 3$ seeds), extending SFT from 1 to 5 epochs improves held-out token cross-entropy (`0.247 -> 0.203`) and calibrated OpenCLIP recognition (`+23.0 pp` at $B{=}0$), yet **reduces** the physical-validity gain from verification (`+39.6 pp` at ep1 vs. `+27.4 pp` at ep5; interaction $I_P = -12.2\text{ pp}$ `[-20.4, -3.7]`), while proxy-defined joint success remains $\le 6.3\%$.
-2. **Diagnosis & Exploratory Intervention:** Replaying all 3,789 retained E1 training targets reveals that **86.0% (3,260/3,789)** contain at least one placement rejected by our local per-brick support rule, even though 100/100 sampled targets pass final Gurobi equilibrium. Disabling that rule on an exploratory 30-prompt development set (`dev30`, 540 outputs) flips $I_P$ by `+22.2 pp [8.9, 35.6]` while collapsing absolute $B{=}50$ validity due to floating bricks (`110/180`).
-3. **Independent Mechanistic Evidence (`MECH-1`):** On fixed official BrickGPT (60 unseen test prompts, 9 CRN arms), enforcing the per-brick support rule raises Stable-and-EOS completion from `28.3%` (`17/60`, arm `H`) to `91.7%` (`55/60`, arm `S`, `+63.3 pp [50.0, 76.7]`) while lowering blind VLM 21-way identification by `13 pp [-22, -5]` and Reviewer B caption match by `-0.48 [-0.73, -0.25]`. Across all 42,604 StableText2Brick training structures, `37,146 (87.2%)` contain at least one support-rule violation.
-
----
-
-## Experimental Lines
-
-| Line | Model / Adapter | Eval Split | Key Scope |
-|---|---|---|---|
-| **V1** | `Qwen2.5-1.5B-Instruct` LoRA (1 epoch) | 90 test, 28 newcat | Initial distillation pilot (`0/82` blind VLM on valid outputs) |
-| **E1 (M1 / M2 / dev30)** | `Qwen2.5-1.5B-Instruct` LoRA (ep1 vs. ep5) | 90 test (`M1`), 42 test (`M2`, $B \in \{0,50\}$), 30 dev (`dev30`) | Checkpoint $\times$ budget interaction & rule ablation |
-| **MECH-1** | Official `BrickGPT` (`Llama-3.2-1B`, fixed) | 60 unseen test, 42 train | Independent 9-arm CRN attribution & blind VLM study |
-
-Results are never pooled across Qwen (V1/E1) and BrickGPT (MECH-1). See [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) for full details.
-
----
-
-## Repository Structure
+## Repository layout
 
 ```text
-RLtheLEGO/
-鈹溾攢鈹€ README.md                  # Project overview & quick-start
-鈹溾攢鈹€ CITATION.cff               # Citation metadata
-鈹溾攢鈹€ LICENSE                    # MIT License
-鈹溾攢鈹€ Makefile                   # Executable reproduction targets
-鈹溾攢鈹€ environment.yml            # Conda environment specification
-鈹溾攢鈹€ requirements-lock.txt      # Pinned CPU reproduction dependencies
-鈹溾攢鈹€ configs/{v1,e1,mech1}/     # Declarative YAML experiment configs
-鈹溾攢鈹€ data/README.md             # StableText2Brick acquisition & split manifests
-鈹溾攢鈹€ docs/
-鈹?  鈹溾攢鈹€ REPRODUCIBILITY.md     # Levels A / B / C reproduction guide
-鈹?  鈹斺攢鈹€ EXPERIMENTS.md         # Experimental-line reference
-鈹溾攢鈹€ paper/v5/
-鈹?  鈹溾攢鈹€ main.tex / main.pdf    # V5 working paper source and compiled PDF
-鈹?  鈹溾攢鈹€ refs.bib               # Bibliography
-鈹?  鈹溾攢鈹€ check_numbers.py       # Numerical verification & CLAIM_LEDGER.tsv generator
-鈹?  鈹溾攢鈹€ make_figs_v5.py        # Reproducible figure generator (Figs. 1-6)
-鈹?  鈹溾攢鈹€ CLAIM_LEDGER.tsv       # 14 audited claims with sources & CIs
-鈹?  鈹溾攢鈹€ REVIEW_RESPONSE_V5.md  # First-round reviewer response matrix
-鈹?  鈹斺攢鈹€ poster/                # 3-page poster & oral brief
-鈹溾攢鈹€ results/                   # Frozen raw/summary artifacts (results/v3/, results/paper/)
-鈹溾攢鈹€ scripts/reproduce_lite.py  # End-to-end Level A+B reproduction script
-鈹斺攢鈹€ brickexp/ & tools/         # Training, inference, and Gurobi evaluation codebase
+paper/
+  paper.pdf                 final paper
+  final/                    LaTeX source, figures, bibliography
+    evidence/               claim ledger, experiment registry, figure inventory, content map
+    verify_v6_claims.py     checks every claim against the frozen results (CPU, seconds)
+  v5/                       earlier working paper and its figure scripts (archived)
+results/
+  v3/                       main experiments: E1 training curves, M1/M2, data audit, rule ablation,
+                            MECH-1 (BrickGPT), delayed connectivity, fallback audits (bc00*)
+  exp_wo001/                fixed-prefix recoverability (600 prefixes), live-rollout (a1) and fallback (m4) analyses
+  distill_sft/              agent-trajectory distillation into Qwen3.5-2B
+  paper/                    early SFT pilots (V1) and recognition judgments
+brickexp/, tools/           training, sampling, and Gurobi static-equilibrium evaluation code
+configs/                    experiment configurations
+data/README.md              how to obtain StableText2Brick and the split manifests
+docs/                       reproduction levels and experiment reference
 ```
 
----
+## Reproducing the results
 
-## Installation & Quick-Start Reproduction
+There are three levels.
 
-### Level A & B (Immediate CPU Reproduction, < 20s)
+**Level A: check the numbers (CPU, under a minute).**
+
 ```bash
 pip install -r requirements-lock.txt
-python paper/v5/check_numbers.py      # Verifies 14 claims -> paper/v5/CLAIM_LEDGER.tsv
-python paper/v5/make_figs_v5.py       # Regenerates Figs. 1-6 in paper/v5/figs/
-cd paper/v5 && tectonic -X compile main.tex
-# Or run all steps together:
-python scripts/reproduce_lite.py
-# Or with Make:
-make verify && make figures && make paper
+python paper/final/verify_v6_claims.py      # expects: 36 PASS, 0 FAIL
 ```
 
-### Figure & Table Reproduction Mapping
+**Level B: rebuild the paper.**
 
-| Artifact | Manuscript Location | Source Data | Generating Script |
-|---|---|---|---|
-| **Fig. 1** | 搂1 | `paper/v5/figs_data/gold_example.json` | `make_figs_v5.py` (`fig1`) |
-| **Fig. 2** | 搂4.2 | `results/v3/loss/train_loss_E1.tsv`, `val_loss_E1.json` | `make_figs_v5.py` (`fig2`) |
-| **Fig. 3 & Table 2** | 搂4.3 | `results/v3/analysis/per_sample.tsv`, `eval1_historical_reevaluation/` | `make_figs_v5.py` (`fig3`), `check_numbers.py` |
-| **Fig. 4** | 搂5.2鈥?.3 | `results/v3/data_audit/`, `physics_rule_ablation/per_sample.tsv` | `make_figs_v5.py` (`fig4`), `check_numbers.py` |
-| **Fig. 5 & Table 3** | 搂6 | `results/v3/mech1/main_final.jsonl`, `sem/analysis_sem_final.json` | `make_figs_v5.py` (`fig5`), `check_numbers.py` |
-| **Fig. 6** | App. E | `results/v3/next/delayed.json` (**offline replay only**) | `make_figs_v5.py` (`fig6`), `check_numbers.py` |
+```bash
+cd paper/final
+pdflatex main && bibtex main && pdflatex main && pdflatex main
+```
 
----
+**Level C: rerun the experiments (GPU and a Gurobi license).** Training, sampling, and evaluation code is in `brickexp/` and `tools/`, configurations are in `configs/`, and the step-by-step guide is in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md). The fixed-prefix study runs as a Kaggle kernel (`results/exp_wo001/kaggle_kernel_main/`) on the manifest in `results/exp_wo001/manifest/`; `results/exp_wo001/analyze.py` turns its raw output into the tables and figure.
 
-## Datasets, Checkpoints, Compute & Limitations
-- **Datasets & Checkpoints:** Raw StableText2Brick data and third-party model weights (`Qwen2.5-1.5B-Instruct`, `AvaLovelace/BrickGPT`) are not redistributed; see [`data/README.md`](data/README.md) and [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for acquisition. Local Qwen LoRA adapters are slated for release by Dec 12.
-- **Compute Requirements:** Level A & B run on any CPU in seconds. Level C (E1 5-epoch SFT, 2,952 Qwen rollouts, 9-arm MECH-1, and Gurobi 14.0.0 equilibrium solving) requires GPU compute, a Gurobi license, and VLM API access.
-- **Known Limitations:** Single E1 training trajectory (3 generation seeds); OpenCLIP calibrated against machine judges rather than human labels; `dev30` intervention is exploratory on a previously inspected split; delayed-connectivity check (`Fig. 6`) is an offline replay only.
+## Where each result comes from
+
+| Paper item | Data | Script |
+|---|---|---|
+| Training curve (Fig. 2) | `results/v3/loss/train_loss_E1.tsv`, `results/v3/val_loss_E1.json` | `paper/v5/make_figs_v5.py` |
+| M1/M2 verification results (Fig. 3) | `results/v3/analysis/per_sample.tsv`, `results/v3/eval1_historical_reevaluation/` | `paper/v5/make_figs_v5.py` |
+| Training-data audit, rule ablation (Fig. 4) | `results/v3/data_audit/`, `results/v3/physics_rule_ablation/` | `paper/v5/make_figs_v5.py` |
+| Fixed-prefix recoverability (Fig. 5) | `results/exp_wo001/main_out/`, `results/exp_wo001/manifest/` | `results/exp_wo001/analyze.py` |
+| Live rollouts and fallback (Table 2) | `results/exp_wo001/a1/`, `results/exp_wo001/m4/`, `results/v3/bc002_fallback_audit/` | `paper/final/verify_v6_claims.py` |
+| BrickGPT decoding study (Fig. 6) | `results/v3/mech1/` | `paper/v5/make_figs_v5.py` |
+| Delayed connectivity (Fig. 7, offline only) | `results/v3/next/delayed.json` | `paper/v5/make_figs_v5.py` |
+| Early SFT pilots, agent distillation (appendix) | `results/paper/`, `results/distill_sft/` | `paper/final/verify_v6_claims.py` |
+
+The BrickWright appendix reports a teammate's separate agent project; its raw data are not in this repository.
+
+## Limits
+
+All checkpoint comparisons come from a single five-epoch training run, so checkpoint and learning-rate schedule are confounded. Semantic alignment is measured with a calibrated OpenCLIP proxy rather than human labels. The delayed-connectivity result is an offline replay on reference sequences, not an online generation test. StableText2Brick and third-party model weights are not redistributed (see `data/README.md`).
 
 ## Citation
-See [`CITATION.cff`](CITATION.cff) or cite:
+
 ```bibtex
 @misc{deng2026whenlearning,
-  title={When Learning and Verification Disagree: An Empirical Study of Training--Inference Mismatch in Physically Constrained Generation},
-  author={Deng, Bowen and Han, Lucas and Zhang, Chenyang and Zhu, Zhenyan},
-  year={2026},
-  note={UC Berkeley CS182/282A Working Paper V5}
+  title  = {When Learning and Verification Disagree: An Empirical Study of Training--Inference Mismatch in Physically Constrained Generation},
+  author = {Deng, Bowen and Han, Lucas and Zhang, Chenyang and Zhu, Zhenyan},
+  year   = {2026},
+  note   = {UC Berkeley CS182/282A final project}
 }
 ```

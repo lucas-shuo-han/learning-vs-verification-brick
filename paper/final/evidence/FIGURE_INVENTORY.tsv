@@ -1,0 +1,28 @@
+figure_path	content	generating_script	data	status
+paper/v5/figs/fig1_pipeline.pdf	Fig1 pipeline + gold example (locally unsupported, globally stable)	paper/v5/make_figs_v5.py::fig1	paper/v5/figs_data/gold_example.json	V5 main
+paper/v5/figs/fig2_e1_loss.pdf	Fig2 E1 train loss + val markers	paper/v5/make_figs_v5.py::fig2	results/v3/loss/train_loss_E1.tsv; results/v3/val_loss_E1.json	V5 main
+paper/v5/figs/fig3_m1_m2.pdf	Fig3 M1/M2 validity, S_clip, J (panel d flagged illegible by R2-R1)	paper/v5/make_figs_v5.py::fig3	results/v3/analysis/per_sample.tsv; results/v3/eval1_historical_reevaluation/per_observation_results.tsv	V5 main; legibility fix needed
+paper/v5/figs/fig4_audit_ablation.pdf	Fig4 data audit + dev30 ablation (panels b,c flagged illegible by R2-R1)	paper/v5/make_figs_v5.py::fig4	results/v3/physics_rule_ablation/per_sample.tsv; results/v3/data_audit/gurobi100_recheck.json	V5 main; legibility fix needed
+paper/v5/figs/fig5_mech1.pdf	Fig5 MECH-1 stability vs semantics	paper/v5/make_figs_v5.py::fig5	results/v3/mech1/main_final.jsonl; results/v3/mech1/sem/analysis_sem_final.json	V5 main
+paper/v5/figs/fig6_delayed.pdf	Fig6 delayed connectivity false-veto (appendix in V5; R2-R4 asks to integrate)	paper/v5/make_figs_v5.py::fig6	results/v3/next/delayed.json	V5 appendix
+paper/v5/figs/contact_sheet.png	Contact sheet of all V5 figs	paper/v5/make_figs_v5.py::make_contact_sheet	paper/v5/figs/*	internal
+paper/v5/figs/brickwright_icl_combinations.pdf	BrickWright ICL combinations	unknown (teammate)	not in repo	V5 App G; no data
+paper/v5/figs/brickwright_distillation_loss.png	BrickWright distillation loss	unknown (teammate)	not in repo	V5 App G; no data
+results/exp_wo001/main_analysis/fig_wo001.pdf	EXP-WO-001 fixed-prefix 4-panel (NLL, pass@k, mode prob)	results/exp_wo001/analyze.py	results/exp_wo001/main_out/raw; results/exp_wo001/manifest/prefixes_main.jsonl	candidate V6 main (Act III)
+results/exp_wo001/pilot_analysis/fig_wo001.pdf	EXP-WO-001 pilot version	results/exp_wo001/analyze.py	results/exp_wo001/pilot_out	superseded
+results/v3/analysis/core1_validity.png	M1 validity by budget	results/v3/analyze_m.py	results/v3/analysis/per_sample.tsv	historical
+results/v3/analysis/core2_semantic.png	M1 semantic	results/v3/analyze_m.py	results/v3/analysis/per_sample.tsv	historical
+results/v3/analysis/core3_joint.png	M1 joint	results/v3/analyze_m.py	results/v3/analysis/per_sample.tsv	historical
+results/v3/analysis/cases_B50.png	M1 B50 example builds	results/v3/analyze_m.py / final_checks.py	results/v3/img	candidate for generated-builds figure (R2-R1, R2-R2)
+results/v3/analysis/fig_validity.png; fig_semantic_*.png; fig_joint_*.png; judge_*.png	M1/M2 variant panels	results/v3/analyze_m.py	results/v3/analysis/per_sample.tsv	historical
+results/v3/physics_rule_ablation/fig_validity.png; fig_semantic.png; fig_joint.png	dev30 ablation panels	results/v3/physics_rule_ablation/analyze_ablation.py	results/v3/physics_rule_ablation/per_sample.tsv	historical
+results/v3/mech1/fig_bad_cases.png; fig_cost_quality.png; fig_failure_types.png	MECH-1 cases / cost-quality / failure types	results/v3/mech1/figs.py	results/v3/mech1/main_final.jsonl	candidate (rollback cost, examples)
+results/v3/eval1_historical_reevaluation/fig1_metric_reconciliation.png; fig2_r2_budget_ckpt_effects.png; fig3_phys_vs_clip_quadrants.png	EVAL-1 reconciliation	results/v3/eval1_historical_reevaluation/s4_figures.py	results/v3/eval1_historical_reevaluation/per_observation_results.tsv	historical
+results/v3/bc001_unsupported_retry/fig_*.png (6)	BC-001 retry classes/episodes/fallback/hazard/repair/signals	results/v3/bc001_unsupported_retry/figures.py	results/v3/bc001_unsupported_retry/*.tsv	historical
+results/v3/bc002_fallback_audit/failure_mechanisms.png; prefix_vs_full.png	BC-002 fallback mechanisms	results/v3/bc002_fallback_audit/figures.py	results/v3/bc002_fallback_audit/fallback_audit.json	candidate (Act IV)
+results/v3/bc002b_prefix_semantics/fig_prefix_full_semantics.png	BC-002B prefix vs full semantics	results/v3/bc002b_prefix_semantics/figures.py	results/v3/bc002b_prefix_semantics/prefix_full_semantics.tsv	historical
+results/v3/sr001_data_baseline/fig1_table_case.png; fig2_rule_vs_data.png; fig3_sup_ablation.png	SR-001 rule vs data	results/v3/sr001_data_baseline/s13_figs.py	results/v3/sr001_data_baseline/s3_summary.json	historical
+results/paper/train_curves.png	V1 training curves	results/paper/curves_stats.py	results/paper	V1 only
+results/figs/*.png (4)	Truss/LOCO/screener figures	unknown	results/truss*	out of scope
+paper/v5/poster/poster.pdf	V5 poster	paper/v5/poster/poster.tex	paper/v5/figs	poster
+(no figure)	A1/M4 rollout exposure + fallback decomposition	-	results/exp_wo001/a1/A1_RESULTS.txt; results/exp_wo001/m4/m4_counts.txt	GAP: Act IV table/figure not yet generated

@@ -1,0 +1,21 @@
+{
+ "stage": "nll",
+ "ckpt": "237",
+ "n_prefixes": 60,
+ "K": 32,
+ "backend": "vllm",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 1.0,
+  "top_k": -1,
+  "max_tokens": 24,
+  "stop": [
+   "\n"
+  ]
+ },
+ "seconds": 10.2,
+ "manifest": "/kaggle/input/brickexp-wo001/manifest/prefixes_pilot.jsonl",
+ "manifest_sha256": "c5b230476ead116680a0db8781647bf32de0ebb31effc00b87cd72bf8b826647",
+ "model": "/kaggle/temp/merged_237",
+ "adapter": null
+}

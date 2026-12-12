@@ -1,0 +1,17 @@
+exp_id	scientific_role	main_text	appendix	evidence	status
+V1-ABC	Stage 1: can direct SFT learn to build (human vs human+AI-teacher vs human 3x)	Sec 4 opening paragraph (2-3 sentences, historical evaluator caveat)	App Early pilots	results/paper/gurobi_all.json	verified (historical evaluator)
+DIST-1	Stage 5: agent-trajectory distillation negative result	Sec 6 short paragraph	App BrickWright/distillation	results/distill_sft/TABLE_2x2.md	string-verified
+E1	Stage 2: training fit	Sec 4.1 + Fig 2	App A	ledger	verified
+E1-milestones	Stage 2 supplement	none	App Early pilots (with caveat)	results/long_A/STATUS.md	unverified log only
+M1	Stage 3 core interaction	Sec 4.2 + Fig 3	App A	ledger	verified
+M2	Stage 3 held-out check	Sec 4.2	App A	ledger	verified
+CLIP-CAL	semantic proxy validity	Sec 3 (1-2 sentences)	App B	ledger	verified
+EVAL-0/EVAL-1	evaluator reconciliation	Sec 3 (1 sentence)	App B	ledger	verified
+AUDIT-E1/GOLD-VETO	Stage 4: local rule vs valid targets	Sec 5.1 + Fig 4	App C	ledger	verified
+ABL-dev30	Stage 4: rule ablation	Sec 5.1 + Fig 4	App C	ledger	verified
+EXP-WO-001	Stage 4: fixed-prefix recoverability	Sec 5.2 + Fig 5	App A.3	ledger	verified
+A1/M4/BC-002	Stage 4: live rollouts and fallback	Sec 5.3 + Table 2	App C	ledger	verified
+MECH-1	Stage 3: separate BrickGPT decoding study	Sec 4.3 + Fig 6	App A.2	ledger	verified
+DELAYED	Stage 5: delayed connectivity (offline)	Sec 5.4 or 6 + Fig 7	-	ledger	verified
+BRICKWRIGHT	Stage 5: tool-feedback agent + two-shot ICL (teammate)	Sec 6 short paragraph	App BrickWright (full, unchanged, 2 figures)	brickwright_h5.tex	teammate-reported
+BC-003	human audit	Limitations (not done)	-	-	not completed

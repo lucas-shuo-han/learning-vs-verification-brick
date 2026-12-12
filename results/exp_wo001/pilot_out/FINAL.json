@@ -1,0 +1,19 @@
+{
+ "mode": "pilot",
+ "ckpts_done": [
+  "237",
+  "1185"
+ ],
+ "ckpts_planned": [
+  "237",
+  "1185"
+ ],
+ "rows": {
+  "nll_1185.jsonl": 60,
+  "nll_237.jsonl": 60,
+  "sample_1185.jsonl": 60,
+  "sample_237.jsonl": 60
+ },
+ "manifest_sha256": "c5b230476ead116680a0db8781647bf32de0ebb31effc00b87cd72bf8b826647",
+ "wall_min": 13.5
+}

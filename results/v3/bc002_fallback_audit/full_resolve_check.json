@@ -1,0 +1,611 @@
+{
+ "n": 40,
+ "n_agree": 40,
+ "n_disagree": 0,
+ "sample_keys": [
+  "eval_ruleab_ep1_B0_s0|27710842-bd30-42db-a640-2e5466f9aa22",
+  "eval_ruleab_ep1_B0_s0|95e2ced3-f996-4611-9acc-d91300a7b77a",
+  "eval_ruleab_ep1_B0_s0|aa987662-91a8-4608-8c36-45efc47f8167",
+  "eval_ruleab_ep1_B0_s0|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+  "eval_ruleab_ep1_B0_s0|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+  "eval_ruleab_ep1_B0_s1|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "eval_ruleab_ep1_B0_s1|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "eval_ruleab_ep1_B0_s1|b8223909-9fed-407d-820a-1df90c8d2126",
+  "eval_ruleab_ep1_B0_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "eval_ruleab_ep1_B0_s1|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "eval_ruleab_ep1_B0_s2|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+  "eval_ruleab_ep1_B0_s2|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+  "eval_ruleab_ep1_B0_s2|5522effc-a64c-415b-983f-e526b58af3d1",
+  "eval_ruleab_ep1_B0_s2|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "eval_ruleab_ep1_B0_s2|aed114c4-48a1-41fb-82dd-a840226f55d2",
+  "eval_ruleab_ep1_B0_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "eval_ruleab_ep1_B50_sup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "eval_ruleab_ep1_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "eval_ruleab_ep1_B50_sup_s1|aed114c4-48a1-41fb-82dd-a840226f55d2",
+  "eval_ruleab_ep1_B50_sup_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "eval_ruleab_ep1_B50_sup_s2|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "eval_ruleab_ep5_B0_s0|27710842-bd30-42db-a640-2e5466f9aa22",
+  "eval_ruleab_ep5_B0_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "eval_ruleab_ep5_B0_s1|20f81ef8-1c42-4deb-bbcf-f08f06a6ff50",
+  "eval_ruleab_ep5_B0_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "eval_ruleab_ep5_B0_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "eval_ruleab_ep5_B0_s2|20f81ef8-1c42-4deb-bbcf-f08f06a6ff50",
+  "eval_ruleab_ep5_B50_nosup_s2|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+  "eval_ruleab_ep5_B50_sup_s0|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "eval_ruleab_ep5_B50_sup_s0|238f3f92-1634-4a71-b93a-8d0c84f43075",
+  "eval_ruleab_ep5_B50_sup_s0|5522effc-a64c-415b-983f-e526b58af3d1",
+  "eval_ruleab_ep5_B50_sup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "eval_ruleab_ep5_B50_sup_s0|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+  "eval_ruleab_ep5_B50_sup_s1|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "eval_ruleab_ep5_B50_sup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+  "eval_ruleab_ep5_B50_sup_s1|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+  "eval_ruleab_ep5_B50_sup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075",
+  "eval_ruleab_ep5_B50_sup_s2|27710842-bd30-42db-a640-2e5466f9aa22",
+  "eval_ruleab_ep5_B50_sup_s2|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+  "eval_ruleab_ep5_B50_sup_s2|fa9b528d-a81e-4104-90ad-cea2893ce1dd"
+ ],
+ "frozen": {
+  "eval_ruleab_ep1_B0_s0|27710842-bd30-42db-a640-2e5466f9aa22": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72
+  },
+  "eval_ruleab_ep1_B0_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 28
+  },
+  "eval_ruleab_ep1_B0_s1|b8223909-9fed-407d-820a-1df90c8d2126": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72
+  },
+  "eval_ruleab_ep1_B0_s0|95e2ced3-f996-4611-9acc-d91300a7b77a": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72
+  },
+  "eval_ruleab_ep5_B0_s0|27710842-bd30-42db-a640-2e5466f9aa22": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 41
+  },
+  "eval_ruleab_ep5_B0_s1|20f81ef8-1c42-4deb-bbcf-f08f06a6ff50": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 18
+  },
+  "eval_ruleab_ep1_B0_s2|68df3cdc-213a-4caf-ac07-583b7a6a981d": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 73
+  },
+  "eval_ruleab_ep1_B0_s2|5522effc-a64c-415b-983f-e526b58af3d1": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72
+  },
+  "eval_ruleab_ep5_B0_s2|20f81ef8-1c42-4deb-bbcf-f08f06a6ff50": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 24
+  },
+  "eval_ruleab_ep1_B0_s0|e6f85d0f-0d13-48d6-9fc7-767fa612f902": {
+   "ok": false,
+   "failure": "out_of_bounds",
+   "n_bricks": 997
+  },
+  "eval_ruleab_ep5_B0_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae": {
+   "ok": false,
+   "failure": "floating",
+   "n_bricks": 49
+  },
+  "eval_ruleab_ep1_B0_s1|b56185e7-868e-4e8b-9097-f27433a989d2": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 91
+  },
+  "eval_ruleab_ep5_B50_sup_s0|5522effc-a64c-415b-983f-e526b58af3d1": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 78
+  },
+  "eval_ruleab_ep1_B0_s0|aa987662-91a8-4608-8c36-45efc47f8167": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 76
+  },
+  "eval_ruleab_ep5_B50_sup_s2|27710842-bd30-42db-a640-2e5466f9aa22": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 119
+  },
+  "eval_ruleab_ep1_B50_sup_s1|aed114c4-48a1-41fb-82dd-a840226f55d2": {
+   "ok": false,
+   "failure": "floating",
+   "n_bricks": 206
+  },
+  "eval_ruleab_ep1_B0_s2|aed114c4-48a1-41fb-82dd-a840226f55d2": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 66
+  },
+  "eval_ruleab_ep1_B0_s2|44124566-4ee9-4b87-99d4-2231f2d7fdd7": {
+   "ok": false,
+   "failure": "out_of_bounds",
+   "n_bricks": 1036
+  },
+  "eval_ruleab_ep5_B50_sup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 46
+  },
+  "eval_ruleab_ep1_B50_sup_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 159
+  },
+  "eval_ruleab_ep5_B50_sup_s0|c81a229b-552a-45b9-a2cf-9997ab2a9be7": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 152
+  },
+  "eval_ruleab_ep5_B50_sup_s1|c81a229b-552a-45b9-a2cf-9997ab2a9be7": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 128
+  },
+  "eval_ruleab_ep5_B50_sup_s2|44124566-4ee9-4b87-99d4-2231f2d7fdd7": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 184
+  },
+  "eval_ruleab_ep1_B0_s2|277f829c-cf44-4cc0-b801-b3b75b5e0e7b": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 43
+  },
+  "eval_ruleab_ep1_B50_sup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 157
+  },
+  "eval_ruleab_ep5_B50_sup_s0|238f3f92-1634-4a71-b93a-8d0c84f43075": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 133
+  },
+  "eval_ruleab_ep5_B50_sup_s2|fa9b528d-a81e-4104-90ad-cea2893ce1dd": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 173
+  },
+  "eval_ruleab_ep1_B0_s1|7007ed42-d338-429b-87c9-bc9fa2344605": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 69
+  },
+  "eval_ruleab_ep5_B0_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 46
+  },
+  "eval_ruleab_ep1_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 78
+  },
+  "eval_ruleab_ep5_B0_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 166
+  },
+  "eval_ruleab_ep1_B0_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 235
+  },
+  "eval_ruleab_ep1_B50_sup_s2|68df3cdc-213a-4caf-ac07-583b7a6a981d": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 185
+  },
+  "eval_ruleab_ep5_B50_sup_s0|049bb4cc-3e37-42bc-a888-c2e62e7cafc4": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 141
+  },
+  "eval_ruleab_ep5_B50_nosup_s2|db947f4b-87ae-4ad3-819f-ebe94a14b78a": {
+   "ok": false,
+   "failure": "out_of_bounds",
+   "n_bricks": 138
+  },
+  "eval_ruleab_ep1_B0_s1|eb1114f6-18c4-4f1a-bc54-ed5059a229af": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 154
+  },
+  "eval_ruleab_ep5_B50_sup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 275
+  },
+  "eval_ruleab_ep1_B0_s0|ae6b4b93-d94d-413e-adf8-58a39d2d35ff": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 108
+  },
+  "eval_ruleab_ep5_B50_sup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 102
+  },
+  "eval_ruleab_ep5_B50_sup_s1|1f43dca5-ef49-4039-9f32-6beef2f2a4ac": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 107
+  }
+ },
+ "resolved": {
+  "eval_ruleab_ep1_B0_s0|27710842-bd30-42db-a640-2e5466f9aa22": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 1.19
+  },
+  "eval_ruleab_ep1_B0_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 28,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 0.58
+  },
+  "eval_ruleab_ep1_B0_s1|b8223909-9fed-407d-820a-1df90c8d2126": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 1.93
+  },
+  "eval_ruleab_ep1_B0_s0|95e2ced3-f996-4611-9acc-d91300a7b77a": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 1.97
+  },
+  "eval_ruleab_ep5_B0_s0|27710842-bd30-42db-a640-2e5466f9aa22": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 41,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 0.98
+  },
+  "eval_ruleab_ep5_B0_s1|20f81ef8-1c42-4deb-bbcf-f08f06a6ff50": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 18,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 0.55
+  },
+  "eval_ruleab_ep1_B0_s2|68df3cdc-213a-4caf-ac07-583b7a6a981d": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 73,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 2.12
+  },
+  "eval_ruleab_ep1_B0_s2|5522effc-a64c-415b-983f-e526b58af3d1": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 72,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 2.03
+  },
+  "eval_ruleab_ep5_B0_s2|20f81ef8-1c42-4deb-bbcf-f08f06a6ff50": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 24,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 0.51
+  },
+  "eval_ruleab_ep1_B0_s0|e6f85d0f-0d13-48d6-9fc7-767fa612f902": {
+   "ok": false,
+   "failure": "out_of_bounds",
+   "n_bricks": 997,
+   "first_bad_index": 924,
+   "msg": "Brick 925 '1x2 (17,11,20)' is outside the 20x20x20 grid.",
+   "method": "",
+   "runtime": 0.02
+  },
+  "eval_ruleab_ep5_B0_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae": {
+   "ok": false,
+   "failure": "floating",
+   "n_bricks": 49,
+   "first_bad_index": 34,
+   "msg": "Brick 35 '1x8 (10,11,7)' is floating: nothing above or below it.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s1|b56185e7-868e-4e8b-9097-f27433a989d2": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 91,
+   "first_bad_index": 13,
+   "msg": "Brick 14 '2x1 (11,19,0)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s0|5522effc-a64c-415b-983f-e526b58af3d1": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 78,
+   "first_bad_index": 38,
+   "msg": "Brick 39 '2x2 (7,11,7)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s0|aa987662-91a8-4608-8c36-45efc47f8167": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 76,
+   "first_bad_index": 55,
+   "msg": "Brick 56 '6x2 (8,11,7)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s2|27710842-bd30-42db-a640-2e5466f9aa22": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 119,
+   "first_bad_index": 70,
+   "msg": "Brick 71 '6x2 (10,10,13)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B50_sup_s1|aed114c4-48a1-41fb-82dd-a840226f55d2": {
+   "ok": false,
+   "failure": "floating",
+   "n_bricks": 206,
+   "first_bad_index": 53,
+   "msg": "Brick 54 '1x6 (3,6,4)' is floating: nothing above or below it.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s2|aed114c4-48a1-41fb-82dd-a840226f55d2": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 66,
+   "first_bad_index": 35,
+   "msg": "Brick 36 '2x6 (0,11,5)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s2|44124566-4ee9-4b87-99d4-2231f2d7fdd7": {
+   "ok": false,
+   "failure": "out_of_bounds",
+   "n_bricks": 1036,
+   "first_bad_index": 783,
+   "msg": "Brick 784 '1x1 (11,16,20)' is outside the 20x20x20 grid.",
+   "method": "",
+   "runtime": 0.01
+  },
+  "eval_ruleab_ep5_B50_sup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 46,
+   "first_bad_index": 22,
+   "msg": "Brick 23 '2x1 (0,3,2)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B50_sup_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 159,
+   "first_bad_index": 26,
+   "msg": "Brick 27 '4x1 (3,14,2)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s0|c81a229b-552a-45b9-a2cf-9997ab2a9be7": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 152,
+   "first_bad_index": 26,
+   "msg": "Brick 27 '4x2 (1,17,1)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s1|c81a229b-552a-45b9-a2cf-9997ab2a9be7": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 128,
+   "first_bad_index": 21,
+   "msg": "Brick 22 '2x6 (0,5,1)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s2|44124566-4ee9-4b87-99d4-2231f2d7fdd7": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 184,
+   "first_bad_index": 87,
+   "msg": "Brick 88 '6x2 (1,15,3)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s2|277f829c-cf44-4cc0-b801-b3b75b5e0e7b": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 43,
+   "first_bad_index": 9,
+   "msg": "Brick 10 '2x6 (1,2,1)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B50_sup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 157,
+   "first_bad_index": 77,
+   "msg": "Brick 78 '6x2 (2,11,5)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s0|238f3f92-1634-4a71-b93a-8d0c84f43075": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 133,
+   "first_bad_index": 41,
+   "msg": "Brick 42 '4x1 (1,19,3)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s2|fa9b528d-a81e-4104-90ad-cea2893ce1dd": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 173,
+   "first_bad_index": 21,
+   "msg": "Brick 22 '2x2 (0,17,0)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s1|7007ed42-d338-429b-87c9-bc9fa2344605": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 69,
+   "first_bad_index": 51,
+   "msg": "Brick 52 '2x6 (6,12,16)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B0_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 46,
+   "first_bad_index": 35,
+   "msg": "Brick 36 '2x2 (1,10,3)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 78,
+   "first_bad_index": 65,
+   "msg": "Brick 66 '8x1 (10,18,15)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B0_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 166,
+   "first_bad_index": 26,
+   "msg": "Brick 27 '6x2 (0,16,1)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 235,
+   "first_bad_index": 23,
+   "msg": "Brick 24 '2x6 (16,12,1)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B50_sup_s2|68df3cdc-213a-4caf-ac07-583b7a6a981d": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 185,
+   "first_bad_index": 51,
+   "msg": "Brick 52 '6x2 (12,13,8)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s0|049bb4cc-3e37-42bc-a888-c2e62e7cafc4": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 141,
+   "first_bad_index": 19,
+   "msg": "Brick 20 '6x2 (0,16,1)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_nosup_s2|db947f4b-87ae-4ad3-819f-ebe94a14b78a": {
+   "ok": false,
+   "failure": "out_of_bounds",
+   "n_bricks": 138,
+   "first_bad_index": 111,
+   "msg": "Brick 112 '4x2 (9,19,9)' is outside the 20x20x20 grid.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s1|eb1114f6-18c4-4f1a-bc54-ed5059a229af": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 154,
+   "first_bad_index": 17,
+   "msg": "Brick 18 '2x1 (6,16,1)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep5_B50_sup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4": {
+   "ok": false,
+   "failure": "collision",
+   "n_bricks": 275,
+   "first_bad_index": 13,
+   "msg": "Brick 14 '2x1 (0,19,0)' overlaps a previously placed brick.",
+   "method": "",
+   "runtime": 0.0
+  },
+  "eval_ruleab_ep1_B0_s0|ae6b4b93-d94d-413e-adf8-58a39d2d35ff": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 108,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 17.23
+  },
+  "eval_ruleab_ep5_B50_sup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 102,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 16.6
+  },
+  "eval_ruleab_ep5_B50_sup_s1|1f43dca5-ef49-4039-9f32-6beef2f2a4ac": {
+   "ok": true,
+   "failure": "ok",
+   "n_bricks": 107,
+   "first_bad_index": null,
+   "msg": "OK: structure is valid and stable.",
+   "method": "gurobi",
+   "runtime": 50.36
+  }
+ }
+}

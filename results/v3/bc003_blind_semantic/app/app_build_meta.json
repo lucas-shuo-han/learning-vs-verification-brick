@@ -1,0 +1,334 @@
+{
+ "size_px": 800,
+ "webp_quality": 82,
+ "pad_px": 24,
+ "bg_threshold": 250,
+ "crop_rule": "one square box per pair = union of both sides' content bbox + pad, translated to stay inside the frame; identical for A and B",
+ "n_pairs": 20,
+ "n_images": 40,
+ "webp_total_bytes": 1165740,
+ "base64_chars": 1555292,
+ "html_bytes": 1584004,
+ "pairs": [
+  {
+   "pair": "P01",
+   "prompt": "Compact sofa with articulated backrest and armrests.",
+   "crop_box": [
+    85,
+    122,
+    963,
+    1000
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s1__1f43dca5-ef49-4039-9f32-6beef2f2a4ac__full.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s1__1f43dca5-ef49-4039-9f32-6beef2f2a4ac__prefix.png",
+   "webp_bytes": [
+    41456,
+    38482
+   ]
+  },
+  {
+   "pair": "P02",
+   "prompt": "Simple rectangular table with four legs.",
+   "crop_box": [
+    30,
+    13,
+    1017,
+    1000
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s1__c207f87d-f81b-432e-9bbc-1eeda7addfae__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s1__c207f87d-f81b-432e-9bbc-1eeda7addfae__full.png",
+   "webp_bytes": [
+    31020,
+    42748
+   ]
+  },
+  {
+   "pair": "P03",
+   "prompt": "Minimal table with slab top and open sides.",
+   "crop_box": [
+    108,
+    138,
+    970,
+    1000
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s0__b8223909-9fed-407d-820a-1df90c8d2126__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s0__b8223909-9fed-407d-820a-1df90c8d2126__full.png",
+   "webp_bytes": [
+    12924,
+    23534
+   ]
+  },
+  {
+   "pair": "P04",
+   "prompt": "Unique jar with a tiered, geometric profile.",
+   "crop_box": [
+    56,
+    39,
+    984,
+    967
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s1__44124566-4ee9-4b87-99d4-2231f2d7fdd7__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s1__44124566-4ee9-4b87-99d4-2231f2d7fdd7__full.png",
+   "webp_bytes": [
+    13476,
+    22892
+   ]
+  },
+  {
+   "pair": "P05",
+   "prompt": "Tall, angular tower with stepped top.",
+   "crop_box": [
+    20,
+    27,
+    1017,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s2__b7597989-a802-44dd-8c3f-a064e3d1c13a__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s2__b7597989-a802-44dd-8c3f-a064e3d1c13a__full.png",
+   "webp_bytes": [
+    10384,
+    18228
+   ]
+  },
+  {
+   "pair": "P06",
+   "prompt": "Square table with a recessed compartment.",
+   "crop_box": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s2__b56185e7-868e-4e8b-9097-f27433a989d2__full.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s2__b56185e7-868e-4e8b-9097-f27433a989d2__prefix.png",
+   "webp_bytes": [
+    43062,
+    20836
+   ]
+  },
+  {
+   "pair": "P07",
+   "prompt": "A compact car with a boxy outline and flat surfaces.",
+   "crop_box": [
+    7,
+    7,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s2__eb1114f6-18c4-4f1a-bc54-ed5059a229af__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s2__eb1114f6-18c4-4f1a-bc54-ed5059a229af__full.png",
+   "webp_bytes": [
+    9178,
+    22200
+   ]
+  },
+  {
+   "pair": "P08",
+   "prompt": "Unique chair with angular backrest and intricate base.",
+   "crop_box": [
+    28,
+    0,
+    1021,
+    993
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s1__486d944e-9744-4fe1-82f5-9884272ef03a__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s1__486d944e-9744-4fe1-82f5-9884272ef03a__full.png",
+   "webp_bytes": [
+    17760,
+    32820
+   ]
+  },
+  {
+   "pair": "P09",
+   "prompt": "Bus with a rectangular, elongated body and flat top surface.",
+   "crop_box": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_sup_s0__238f3f92-1634-4a71-b93a-8d0c84f43075__full.png",
+   "side_B_file": "eval_ruleab_ep5_B50_sup_s0__238f3f92-1634-4a71-b93a-8d0c84f43075__prefix.png",
+   "webp_bytes": [
+    37362,
+    16514
+   ]
+  },
+  {
+   "pair": "P10",
+   "prompt": "Small, blocky bookshelf with two shelves.",
+   "crop_box": [
+    34,
+    0,
+    1012,
+    978
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_nosup_s0__8c74910b-f16f-49c8-b28d-785b50c82de4__full.png",
+   "side_B_file": "eval_ruleab_ep5_B50_nosup_s0__8c74910b-f16f-49c8-b28d-785b50c82de4__prefix.png",
+   "webp_bytes": [
+    33360,
+    7766
+   ]
+  },
+  {
+   "pair": "P11",
+   "prompt": "Small, blocky bookshelf with two shelves.",
+   "crop_box": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep1_B50_sup_s2__8c74910b-f16f-49c8-b28d-785b50c82de4__full.png",
+   "side_B_file": "eval_ruleab_ep1_B50_sup_s2__8c74910b-f16f-49c8-b28d-785b50c82de4__prefix.png",
+   "webp_bytes": [
+    40858,
+    5992
+   ]
+  },
+  {
+   "pair": "P12",
+   "prompt": "Simple rectangular table with four legs.",
+   "crop_box": [
+    68,
+    114,
+    978,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_nosup_s1__c207f87d-f81b-432e-9bbc-1eeda7addfae__full.png",
+   "side_B_file": "eval_ruleab_ep5_B50_nosup_s1__c207f87d-f81b-432e-9bbc-1eeda7addfae__prefix.png",
+   "webp_bytes": [
+    34936,
+    28272
+   ]
+  },
+  {
+   "pair": "P13",
+   "prompt": "Simple rectangular table with four legs.",
+   "crop_box": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep1_B50_sup_s2__c207f87d-f81b-432e-9bbc-1eeda7addfae__full.png",
+   "side_B_file": "eval_ruleab_ep1_B50_sup_s2__c207f87d-f81b-432e-9bbc-1eeda7addfae__prefix.png",
+   "webp_bytes": [
+    42104,
+    15902
+   ]
+  },
+  {
+   "pair": "P14",
+   "prompt": "Minimal table with slab top and open sides.",
+   "crop_box": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep1_B50_nosup_s1__b8223909-9fed-407d-820a-1df90c8d2126__full.png",
+   "side_B_file": "eval_ruleab_ep1_B50_nosup_s1__b8223909-9fed-407d-820a-1df90c8d2126__prefix.png",
+   "webp_bytes": [
+    48280,
+    40808
+   ]
+  },
+  {
+   "pair": "P15",
+   "prompt": "Square table with a recessed compartment.",
+   "crop_box": [
+    12,
+    0,
+    1020,
+    1008
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_nosup_s1__b56185e7-868e-4e8b-9097-f27433a989d2__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_nosup_s1__b56185e7-868e-4e8b-9097-f27433a989d2__full.png",
+   "webp_bytes": [
+    35376,
+    60316
+   ]
+  },
+  {
+   "pair": "P16",
+   "prompt": "Open-top basket with square, angular sides and vertical alignment.",
+   "crop_box": [
+    19,
+    25,
+    1018,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep1_B50_nosup_s0__aa987662-91a8-4608-8c36-45efc47f8167__prefix.png",
+   "side_B_file": "eval_ruleab_ep1_B50_nosup_s0__aa987662-91a8-4608-8c36-45efc47f8167__full.png",
+   "webp_bytes": [
+    37828,
+    51822
+   ]
+  },
+  {
+   "pair": "P17",
+   "prompt": "Square table with a recessed compartment.",
+   "crop_box": [
+    19,
+    0,
+    1024,
+    1005
+   ],
+   "side_A_file": "eval_ruleab_ep1_B50_sup_s0__b56185e7-868e-4e8b-9097-f27433a989d2__prefix.png",
+   "side_B_file": "eval_ruleab_ep1_B50_sup_s0__b56185e7-868e-4e8b-9097-f27433a989d2__full.png",
+   "webp_bytes": [
+    17274,
+    25990
+   ]
+  },
+  {
+   "pair": "P18",
+   "prompt": "Compact chair with vertical backrest and square seat.",
+   "crop_box": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep1_B50_nosup_s1__5522effc-a64c-415b-983f-e526b58af3d1__full.png",
+   "side_B_file": "eval_ruleab_ep1_B50_nosup_s1__5522effc-a64c-415b-983f-e526b58af3d1__prefix.png",
+   "webp_bytes": [
+    50226,
+    47374
+   ]
+  },
+  {
+   "pair": "P19",
+   "prompt": "Chair with angular backrest and segmented base.",
+   "crop_box": [
+    7,
+    7,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_nosup_s2__ae6b4b93-d94d-413e-adf8-58a39d2d35ff__prefix.png",
+   "side_B_file": "eval_ruleab_ep5_B50_nosup_s2__ae6b4b93-d94d-413e-adf8-58a39d2d35ff__full.png",
+   "webp_bytes": [
+    14952,
+    24506
+   ]
+  },
+  {
+   "pair": "P20",
+   "prompt": "Boxy car with a distinct stepped roofline.",
+   "crop_box": [
+    7,
+    7,
+    1024,
+    1024
+   ],
+   "side_A_file": "eval_ruleab_ep5_B50_nosup_s1__c81a229b-552a-45b9-a2cf-9997ab2a9be7__full.png",
+   "side_B_file": "eval_ruleab_ep5_B50_nosup_s1__c81a229b-552a-45b9-a2cf-9997ab2a9be7__prefix.png",
+   "webp_bytes": [
+    25306,
+    21616
+   ]
+  }
+ ]
+}

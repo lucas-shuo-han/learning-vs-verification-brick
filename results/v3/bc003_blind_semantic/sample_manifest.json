@@ -1,0 +1,300 @@
+{
+ "seed": "bc003-blind-review",
+ "rule": "stratum=(prefix_phys, prefix_sem, full_sem); quota as QUOTA; sha256 order; prefer unseen prompt",
+ "amendment_1": {
+  "what": "pairs whose prefix and full PNG are byte-identical are excluded from the sampling frame",
+  "why": "an identical pair is not a valid forced-choice item and leaks its own identity",
+  "criterion": "render identity only; independent of physics verdicts and CLIP scores",
+  "n_excluded": 12,
+  "excluded_keys": [
+   "eval_ruleab_ep1_B50_nosup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+   "eval_ruleab_ep1_B50_nosup_s0|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+   "eval_ruleab_ep1_B50_nosup_s1|7007ed42-d338-429b-87c9-bc9fa2344605",
+   "eval_ruleab_ep1_B50_nosup_s1|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+   "eval_ruleab_ep1_B50_nosup_s1|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+   "eval_ruleab_ep1_B50_nosup_s1|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+   "eval_ruleab_ep1_B50_nosup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075",
+   "eval_ruleab_ep1_B50_nosup_s2|dc53319f-8040-4d14-be59-13376722d7c0",
+   "eval_ruleab_ep1_B50_nosup_s2|5522effc-a64c-415b-983f-e526b58af3d1",
+   "eval_ruleab_ep1_B50_sup_s1|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+   "eval_ruleab_ep1_B50_sup_s2|dc53319f-8040-4d14-be59-13376722d7c0",
+   "eval_ruleab_ep5_B50_sup_s1|aa987662-91a8-4608-8c36-45efc47f8167"
+  ],
+  "frame_size_after": 163
+ },
+ "quota": {
+  "[1, 1, 1]": 3,
+  "[1, 1, 0]": 2,
+  "[1, 0, 1]": 3,
+  "[1, 0, 0]": 3,
+  "[0, 1, 1]": 3,
+  "[0, 1, 0]": 1,
+  "[0, 0, 1]": 2,
+  "[0, 0, 0]": 3
+ },
+ "stratum_available": {
+  "[0, 0, 0]": 30,
+  "[0, 0, 1]": 2,
+  "[0, 1, 0]": 1,
+  "[0, 1, 1]": 7,
+  "[1, 0, 0]": 95,
+  "[1, 0, 1]": 19,
+  "[1, 1, 0]": 2,
+  "[1, 1, 1]": 7
+ },
+ "picked": [
+  {
+   "stratum": [
+    1,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s1|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s0|b8223909-9fed-407d-820a-1df90c8d2126",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s1|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    1,
+    1,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s2|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s2|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s1|486d944e-9744-4fe1-82f5-9884272ef03a",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_sup_s0|238f3f92-1634-4a71-b93a-8d0c84f43075",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    1,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep1_B50_sup_s2|8c74910b-f16f-49c8-b28d-785b50c82de4",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_sup_s2|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_nosup_s1|b8223909-9fed-407d-820a-1df90c8d2126",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s1|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_nosup_s0|aa987662-91a8-4608-8c36-45efc47f8167",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep1_B50_nosup_s1|5522effc-a64c-415b-983f-e526b58af3d1",
+   "side_A": "full",
+   "side_B": "prefix"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s2|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+   "side_A": "prefix",
+   "side_B": "full"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s1|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+   "side_A": "full",
+   "side_B": "prefix"
+  }
+ ],
+ "n_prompts_used": 14,
+ "prompt_repeats": [
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "prompt": "c207f87d-f81b-432e-9bbc-1eeda7addfae"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_sup_s2|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+   "prompt": "c207f87d-f81b-432e-9bbc-1eeda7addfae"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_nosup_s1|b8223909-9fed-407d-820a-1df90c8d2126",
+   "prompt": "b8223909-9fed-407d-820a-1df90c8d2126"
+  },
+  {
+   "stratum": [
+    0,
+    1,
+    0
+   ],
+   "key": "eval_ruleab_ep5_B50_nosup_s1|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "prompt": "b56185e7-868e-4e8b-9097-f27433a989d2"
+  },
+  {
+   "stratum": [
+    0,
+    0,
+    1
+   ],
+   "key": "eval_ruleab_ep1_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2",
+   "prompt": "b56185e7-868e-4e8b-9097-f27433a989d2"
+  }
+ ],
+ "side_balance": {
+  "full": 10,
+  "prefix": 10
+ },
+ "n_distinct_prompts": 14
+}

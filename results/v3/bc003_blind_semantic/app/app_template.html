@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f4f4f1">
+<title>BC-003 盲评</title>
+<style>
+:root{
+  --bg:#f4f4f1; --card:#ffffff; --ink:#17181a; --ink2:#5b5f66; --line:#dcdcd6;
+  --accent:#1d4ed8; --accent-bg:#eaeffd; --ok:#17795e; --warn:#a4570b; --r:14px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink)}
+body{font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",system-ui,sans-serif;
+  -webkit-text-size-adjust:100%;overscroll-behavior:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+#app{display:flex;flex-direction:column;height:100vh;height:100dvh;
+  padding:calc(env(safe-area-inset-top) + 6px) 0 calc(env(safe-area-inset-bottom) + 4px)}
+
+/* header */
+header{flex:none;padding:0 16px 8px}
+.hrow{display:flex;align-items:baseline;gap:8px}
+.hcnt{font-size:13px;font-weight:600;color:var(--ink2);letter-spacing:.02em}
+.hcnt b{color:var(--ink);font-weight:800}
+.hsp{flex:1}
+.hbtn{font-size:13px;font-weight:700;color:var(--accent);padding:6px 2px}
+.track{height:3px;border-radius:2px;background:#e3e3dd;margin-top:8px;overflow:hidden}
+#fill{height:100%;width:0;background:var(--accent);border-radius:2px;transition:width .25s ease}
+
+/* scroll area */
+main{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;
+  overflow-y:auto;-webkit-overflow-scrolling:touch;padding:2px 16px 6px}
+.prompt{flex:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:8px 12px;font-size:14px;line-height:1.4}
+.prompt .lab{display:block;font-size:10px;font-weight:800;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink2);margin-bottom:2px}
+.side{position:relative;flex:1 1 0;min-height:118px;border-radius:var(--r);overflow:hidden;
+  background:#fff;border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;margin:0}
+.side img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;
+  object-fit:contain}
+.side .tag{position:absolute;top:6px;left:6px;z-index:2;background:rgba(255,255,255,.95);
+  border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:800;
+  letter-spacing:.06em;padding:1px 8px;color:#111}
+.side .zoom{position:absolute;right:6px;bottom:6px;z-index:2;background:rgba(255,255,255,.95);
+  border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:700;
+  color:var(--ink2);padding:5px 9px}
+.hint{flex:none;font-size:11px;line-height:1.4;color:var(--ink2);margin:0 2px}
+
+/* question sheet */
+#sheet{flex:none;background:var(--card);border-top:1px solid var(--line);
+  padding:10px 16px 2px;box-shadow:0 -8px 24px rgba(0,0,0,.05)}
+#qhead{font-size:10px;font-weight:800;letter-spacing:.1em;color:var(--ink2)}
+#qtext{font-size:16px;font-weight:600;line-height:1.32;margin:2px 0 8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:50px;
+  padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:#fff;text-align:center;
+  transition:background .12s,border-color .12s,transform .06s;min-width:0}
+.opt.wide{grid-column:1 / -1}
+.opt:active{transform:scale(.988)}
+.opt .v{min-width:0}
+.opt .v b{display:block;font-size:15px;font-weight:700;line-height:1.25}
+.opt .v i{display:block;font-style:normal;font-size:11px;color:var(--ink2);margin-top:1px;line-height:1.3}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-bg)}
+.opt[aria-pressed="true"] .v b{color:var(--accent)}
+#noteWrap{margin:2px 0 6px}
+#note{width:100%;min-height:68px;resize:none;border:1px solid var(--line);border-radius:12px;
+  padding:9px 12px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+#note:focus{outline:none;border-color:var(--accent)}
+.nrow{display:flex;gap:8px;margin-top:8px}
+.nrow .opt{justify-content:center}
+.primary{background:var(--accent);border-color:var(--accent)}
+.primary .v b{color:#fff}
+.qfoot{display:flex;align-items:center;gap:12px;padding:6px 0 2px;min-height:30px}
+.linkbtn{font-size:13px;font-weight:700;color:var(--ink2);padding:6px 2px}
+.linkbtn[disabled]{opacity:.3}
+.qfoot .sp{flex:1}
+#qcount{font-size:11px;font-weight:700;color:var(--ink2)}
+
+/* layers */
+.layer{position:fixed;inset:0;z-index:50;background:rgba(12,13,15,.94);display:flex;flex-direction:column;
+  padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 8px)}
+.layer[hidden]{display:none}
+#zoomBox{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;display:flex;align-items:center;justify-content:center}
+#zoomImg{max-width:100%;max-height:100%;display:block}
+#zoomImg.z1{max-width:none;max-height:none}
+#zoomBar{flex:none;display:flex;gap:10px;justify-content:center;padding:10px}
+#zoomBar button{background:rgba(255,255,255,.16);border-radius:10px;color:#fff;font-size:14px;font-weight:600;padding:10px 16px}
+#zoomBar .x{background:#fff;color:#111}
+#panelLayer{background:rgba(12,13,15,.5)}
+.panelWrap{margin:auto;width:100%;max-width:680px;height:100%;display:flex;flex-direction:column;background:var(--bg)}
+@media (min-width:560px){
+  .panelWrap{height:auto;max-height:88vh;border-radius:18px;overflow:hidden}
+}
+.phead{flex:none;display:flex;align-items:center;gap:10px;padding:14px 16px 6px}
+.phead h2{margin:0;font-size:17px;font-weight:700}
+.phead .sp{flex:1}
+.pbody{flex:1;overflow-y:auto;padding:0 16px 10px;-webkit-overflow-scrolling:touch}
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:8px 0 12px}
+.chip{aspect-ratio:1/1;min-height:0;border:1px solid var(--line);border-radius:10px;background:#fff;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.chip small{font-size:9px;font-weight:700;color:var(--ink2);margin-top:1px}
+.chip.done{background:#e9f4ef;border-color:#b8ddcd;color:var(--ok)}
+.chip.done small{color:var(--ok)}
+.chip.part{border-color:#e6c9a8;background:#fdf4ea;color:var(--warn)}
+.chip.part small{color:var(--warn)}
+#ta{width:100%;min-height:150px;border:1px solid var(--line);border-radius:12px;padding:10px;
+  font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#fff;color:var(--ink);
+  white-space:pre;overflow:auto;tab-size:8}
+body.kbd main,body.kbd .hint{display:none}
+.btns{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 2px}
+.btns button{border:1px solid var(--line);border-radius:11px;background:#fff;font-size:14px;font-weight:700;padding:11px 14px}
+.btns button.p{background:var(--accent);border-color:var(--accent);color:#fff}
+.note2{font-size:12px;color:var(--ink2);line-height:1.5;margin:6px 0}
+.warn2{font-size:12px;line-height:1.5;color:var(--warn);background:#fdf4ea;border:1px solid #e6c9a8;
+  border-radius:10px;padding:8px 10px;margin:8px 0}
+
+/* intro */
+#intro{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 20px}
+#intro .body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+#intro h1{font-size:21px;line-height:1.32;margin:0}
+#intro ul{margin:0;padding-left:19px}
+#intro li{font-size:14px;line-height:1.5;color:var(--ink2);margin:3px 0}
+#intro p{font-size:13px;line-height:1.5;color:var(--ink2);margin:0}
+.big{width:100%;min-height:54px;border-radius:14px;background:var(--accent);color:#fff;font-size:17px;font-weight:800}
+.sub{text-align:center;font-size:11px;color:var(--ink2);padding:8px 0 4px}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 96px);transform:translateX(-50%);
+  background:rgba(20,21,24,.93);color:#fff;font-size:13px;font-weight:700;padding:9px 14px;
+  border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99;white-space:nowrap}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="hrow">
+      <span class="hcnt" id="hPair"></span>
+      <span class="hsp"></span>
+      <button class="hbtn" id="btnList">列表 / 导出</button>
+    </div>
+    <div class="track"><div id="fill"></div></div>
+  </header>
+
+  <main id="scr">
+    <div class="prompt"><span class="lab">prompt</span><span id="promptTxt"></span></div>
+    <figure class="side">
+      <span class="tag">A</span>
+      <img id="imgA" alt="A 侧结构渲染，四个视角">
+      <button class="zoom" id="zoomA">放大</button>
+    </figure>
+    <figure class="side">
+      <span class="tag">B</span>
+      <img id="imgB" alt="B 侧结构渲染，四个视角">
+      <button class="zoom" id="zoomB">放大</button>
+    </figure>
+    <p class="hint">A 在上、B 在下；两侧同一台相机、同一比例渲染，大小可直接比较。点「放大」看细节。</p>
+  </main>
+
+  <section id="sheet">
+    <div id="qhead"></div>
+    <div id="qtext"></div>
+    <div class="opts" id="opts"></div>
+    <div id="noteWrap" hidden>
+      <textarea id="note" placeholder="例：B 有桌面但四条腿歪了（可留空）"></textarea>
+      <div class="nrow">
+        <button class="opt" id="btnSkipNote" type="button"><span class="v"><b>跳过</b></span></button>
+        <button class="opt primary" id="btnSaveNote" type="button"><span class="v"><b>保存并继续</b></span></button>
+      </div>
+    </div>
+    <div class="qfoot">
+      <button class="linkbtn" id="btnBack" type="button" disabled>← 上一问</button>
+      <span class="sp"></span>
+      <span id="qcount"></span>
+    </div>
+  </section>
+</div>
+
+<div class="layer" id="zoomLayer" hidden>
+  <div id="zoomBox"><img id="zoomImg" alt="放大查看"></div>
+  <div id="zoomBar">
+    <button id="btnFit" type="button">1:1 / 适应</button>
+    <button class="x" id="btnCloseZoom" type="button">关闭</button>
+  </div>
+</div>
+
+<div class="layer" id="panelLayer" hidden>
+  <div class="panelWrap">
+    <div class="phead">
+      <h2 id="pTitle">进度</h2>
+      <span class="sp"></span>
+      <button class="linkbtn" id="btnClosePanel" type="button">关闭</button>
+    </div>
+    <div class="pbody" id="pBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+var PAIRS = __PAYLOAD__;
+
+var Q = [
+  {id:"q1", text:"哪一侧更符合 prompt 描述的那个物体？", opts:[
+    ["A","A（上面那张）",""],
+    ["B","B（下面那张）",""],
+    ["Tie","一样","两边差不多的对/差不多的不对"],
+    ["Neither","都不符合","两边都不像"]
+  ]},
+  {id:"q2", text:"只看单独一侧，哪一侧能被独立辨认出是 prompt 里的东西？", opts:[
+    ["A","只有 A 能",""],
+    ["B","只有 B 能",""],
+    ["Both","两边都能",""],
+    ["Neither","两边都不能",""],
+    ["Uncertain","拿不准","不勉强，记 Uncertain"]
+  ]},
+  {id:"q3", text:"有没有明显缺失的关键结构？（桌子没桌面、椅子没靠背、瓶子没开口）", opts:[
+    ["A","A 缺","上面那张缺关键结构"],
+    ["B","B 缺","下面那张缺关键结构"],
+    ["Both","两边都缺",""],
+    ["Neither","都不缺",""],
+    ["Uncertain","拿不准","不勉强，记 Uncertain"]
+  ]}
+];
+
+var KEY = "bc003.blind.app.v1";
+var TOTAL = PAIRS.length * 4;
+var S = {v:1, ans:{}, pos:0, rev:[], started:false, finished:false};
+
+/* ---------- storage with fallbacks ---------- */
+var Store = (function(){
+  var mem = {}, kind = "memory";
+  try{ localStorage.setItem("__probe","1"); localStorage.removeItem("__probe"); kind="local"; }
+  catch(e){
+    try{ sessionStorage.setItem("__probe","1"); sessionStorage.removeItem("__probe"); kind="session"; }
+    catch(e2){ kind="memory"; }
+  }
+  function rawGet(k){
+    try{
+      if(kind==="local") return localStorage.getItem(k);
+      if(kind==="session") return sessionStorage.getItem(k);
+    }catch(e){}
+    return (k in mem)? mem[k] : null;
+  }
+  function rawSet(k,v){
+    try{
+      if(kind==="local"){ localStorage.setItem(k,v); return; }
+      if(kind==="session"){ sessionStorage.setItem(k,v); return; }
+    }catch(e){}
+    mem[k]=v;
+  }
+  return {kind:function(){return kind;}, get:rawGet, set:rawSet};
+})();
+
+function save(){ try{ Store.set(KEY, JSON.stringify(S)); }catch(e){} }
+function load(){
+  var raw = Store.get(KEY); if(!raw) return false;
+  try{
+    var o = JSON.parse(raw); if(!o || o.v!==1) return false;
+    S.ans = o.ans||{}; S.rev = o.rev||[];
+    S.pos = Math.min(Math.max(0, o.pos|0), TOTAL-1);
+    S.started = !!o.started; S.finished = !!o.finished;
+    return true;
+  }catch(e){ return false; }
+}
+
+/* ---------- misc ---------- */
+function cellAt(pos){
+  return {p: Math.floor(pos/4), kind: ["q1","q2","q3","note"][pos%4]};
+}
+function ansOf(id){
+  if(!S.ans[id]) S.ans[id] = {q1:null, q2:null, q3:null, note:""};
+  return S.ans[id];
+}
+function pairFilled(i){
+  var a = S.ans[PAIRS[i].id] || {}, n = 0;
+  if(a.q1) n++; if(a.q2) n++; if(a.q3) n++;
+  return n;
+}
+function completedCount(){
+  var n=0;
+  for(var i=0;i<PAIRS.length;i++) if(pairFilled(i)===3) n++;
+  return n;
+}
+var toastT=null;
+function toast(m){
+  var el=document.getElementById("toast");
+  el.textContent=m; el.classList.add("on");
+  clearTimeout(toastT); toastT=setTimeout(function(){ el.classList.remove("on"); },1600);
+}
+
+/* ---------- paint ---------- */
+var shownPair = null;
+function paint(){
+  var c = cellAt(S.pos), pair = PAIRS[c.p], a = ansOf(pair.id);
+
+  document.getElementById("hPair").innerHTML = "<b>"+pair.id+"</b> · 第 "+(c.p+1)+" / "+PAIRS.length+" 对";
+  document.getElementById("fill").style.width = ((S.pos+1)/TOTAL*100).toFixed(2)+"%";
+  document.getElementById("promptTxt").textContent = pair.p;
+  if(shownPair !== pair.id){
+    document.getElementById("imgA").src = pair.a;
+    document.getElementById("imgB").src = pair.b;
+    shownPair = pair.id;
+    document.getElementById("scr").scrollTop = 0;
+  }
+  document.getElementById("btnBack").disabled = (S.pos<=0);
+
+  var opts = document.getElementById("opts");
+  var noteWrap = document.getElementById("noteWrap");
+  var qhead = document.getElementById("qhead");
+  var qtext = document.getElementById("qtext");
+  var qcount = document.getElementById("qcount");
+  opts.innerHTML = "";
+  opts.className = "opts";
+
+  if(c.kind === "note"){
+    qhead.textContent = "最后一问 · 备注（可跳过）";
+    qtext.textContent = "这一对还有什么想说的？";
+    noteWrap.hidden = false;
+    document.getElementById("note").value = a.note || "";
+    qcount.textContent = "第 "+(c.p+1)+" / "+PAIRS.length+" 对";
+    return;
+  }
+  noteWrap.hidden = true;
+
+  var qi = c.kind==="q1"?0:(c.kind==="q2"?1:2), q = Q[qi];
+  qhead.textContent = "第 "+(qi+1)+" 问 / 共 3 问";
+  qtext.textContent = q.text;
+  qcount.textContent = "第 "+(c.p+1)+" / "+PAIRS.length+" 对";
+
+  for(var j=0;j<q.opts.length;j++){
+    var o = q.opts[j];
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "opt";
+    if(q.opts.length === 5 && j === 4) b.className = "opt wide";
+    b.setAttribute("aria-pressed", (a[q.id]===o[0]) ? "true":"false");
+    var html = '<span class="v"><b>'+o[1]+'</b>';
+    if(o[2]) html += '<i>'+o[2]+'</i>';
+    b.innerHTML = html + '</span>';
+    b.setAttribute("data-val", o[0]);
+    b.onclick = (function(val){ return function(){ choose(q.id, val, this); }; })(o[0]);
+    opts.appendChild(b);
+  }
+}
+
+function choose(qid, val, btn){
+  var c = cellAt(S.pos), id = PAIRS[c.p].id, a = ansOf(id);
+  if(a[qid] && a[qid] !== val && S.rev.indexOf(id) < 0) S.rev.push(id);
+  a[qid] = val; save();
+  if(btn) btn.setAttribute("aria-pressed","true");
+  setTimeout(advance, 130);
+}
+
+function advance(){
+  if(S.pos >= TOTAL-1){ S.finished = true; save(); paintFinish(); return; }
+  S.pos++; save(); paint();
+}
+
+function paintFinish(){
+  var n = completedCount();
+  document.getElementById("fill").style.width = "100%";
+  document.getElementById("hPair").innerHTML = "<b>完成</b>";
+  document.getElementById("qhead").textContent = "全部 20 对已走完";
+  document.getElementById("qtext").textContent = n + " / " + PAIRS.length + " 对已答完三问";
+  document.getElementById("noteWrap").hidden = true;
+  document.getElementById("btnBack").disabled = false;
+  document.getElementById("qcount").textContent = "";
+  var opts = document.getElementById("opts");
+  opts.innerHTML = ""; opts.className = "opts";
+  var b1 = document.createElement("button");
+  b1.type="button"; b1.className="opt primary";
+  b1.innerHTML = '<span class="v"><b>导出标注结果</b></span>';
+  b1.onclick = openExport; opts.appendChild(b1);
+  var b2 = document.createElement("button");
+  b2.type="button"; b2.className="opt";
+  b2.innerHTML = '<span class="v"><b>回到最后一对检查</b></span>';
+  b2.onclick = function(){ S.finished=false; S.pos=TOTAL-1; save(); paint(); };
+  opts.appendChild(b2);
+}
+
+/* ---------- export ---------- */
+function tsvText(){
+  var rows = [[
+    "pair","prompt",
+    "q1_better_matches_prompt(A/B/Tie/Neither)",
+    "q2_which_is_recognisable(A/B/Both/Neither/Uncertain)",
+    "q3_missing_key_structure(A/B/Both/Neither/Uncertain)",
+    "notes"].join("\t")];
+  for(var i=0;i<PAIRS.length;i++){
+    var p = PAIRS[i], a = S.ans[p.id] || {};
+    var note = (a.note||"").replace(/[\t\r\n]+/g," ").trim();
+    rows.push([p.id, p.p, a.q1||"", a.q2||"", a.q3||"", note].join("\t"));
+  }
+  return rows.join("\n") + "\n";
+}
+function returnText(){
+  var L = ["=== BC-003 HUMAN ANNOTATION RETURN ==="], abst=[], chg=[];
+  for(var i=0;i<PAIRS.length;i++){
+    var p = PAIRS[i], a = S.ans[p.id] || {};
+    var note = (a.note||"").replace(/[\t\r\n]+/g," ").trim();
+    L.push([p.id, a.q1||"", a.q2||"", a.q3||"", note||"-"].join(" "));
+    if(a.q2==="Uncertain" || a.q3==="Uncertain") abst.push(p.id);
+    if(S.rev.indexOf(p.id)>=0) chg.push(p.id);
+  }
+  L.push("---");
+  L.push("completed: "+completedCount()+"/"+PAIRS.length);
+  L.push("abstained_pairs: "+(abst.length?abst.join(","):"none"));
+  L.push("changed_answers: "+(chg.length?chg.join(","):"none"));
+  L.push("hard_pairs: "+(chg.length?chg.join(","):"none"));
+  L.push("deviations_from_script: 无（单文件 App 直接收集，无主持人介入）");
+  L.push("reviewer_notes: App 直接记录评审者的原始点选，未经过自然语言转写");
+  L.push("=== END ===");
+  return L.join("\n") + "\n";
+}
+function download(name, text, mime){
+  try{
+    var blob = new Blob([text], {type:(mime||"text/plain")+";charset=utf-8"});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href=url; a.download=name; a.style.display="none";
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(url); a.remove(); }, 2000);
+    toast("已生成 "+name);
+  }catch(e){ toast("下载失败，请用「复制」"); }
+}
+function copyText(t){
+  function legacy(){
+    var ta = document.getElementById("ta");
+    var old = ta.value; ta.value = t; ta.focus(); ta.select();
+    var ok = false;
+    try{ ok = document.execCommand("copy"); }catch(e){}
+    ta.value = old;
+    toast(ok ? "已复制" : "请长按全选复制");
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(function(){ toast("已复制"); }, legacy);
+  }else legacy();
+}
+function openExport(){
+  var layer = document.getElementById("panelLayer");
+  var body = document.getElementById("pBody");
+  document.getElementById("pTitle").textContent = "导出标注结果";
+  var done = completedCount(), miss = [];
+  for(var i=0;i<PAIRS.length;i++) if(pairFilled(i)<3) miss.push(PAIRS[i].id);
+  body.innerHTML =
+    '<p class="note2">已完成 <b>'+done+' / '+PAIRS.length+'</b> 对。'+
+      (miss.length ? '缺：'+miss.join("、") : '全部完成。')+
+      (miss.length ? '<br>（未完成也能导出，回收块会标成部分进度。）' : '')+'</p>'+
+    '<textarea id="ta" readonly wrap="off"></textarea>'+
+    '<div class="btns">'+
+      '<button class="p" id="cpTsv" type="button">复制 TSV</button>'+
+      '<button id="dlTsv" type="button">下载 .tsv</button>'+
+      '<button id="cpRet" type="button">复制回收块</button>'+
+      '<button id="dlRet" type="button">下载 .txt</button>'+
+    '</div>'+
+    '<p class="note2">TSV 列名与 <code>ANNOTATION_TEMPLATE.tsv</code> 完全一致，可直接粘进表格；'+
+    '回收块是给 Research Worker 的机器可解析格式。两者内容等价。<br>'+
+    '如果「复制」没反应：长按上面的文本 → 全选 → 拷贝。</p>';
+  layer.hidden = false;
+  var ta0 = document.getElementById("ta");
+  ta0.value = tsvText();
+  ta0.style.height = Math.min(400, (ta0.value.split("\n").length) * 16 + 26) + "px";
+  document.getElementById("cpTsv").onclick = function(){ copyText(tsvText()); };
+  document.getElementById("dlTsv").onclick = function(){ download("bc003_annotation_lucas.tsv", tsvText(), "text/tab-separated-values"); };
+  document.getElementById("cpRet").onclick = function(){ copyText(returnText()); };
+  document.getElementById("dlRet").onclick = function(){ download("bc003_human_annotation_return.txt", returnText(), "text/plain"); };
+}
+
+/* ---------- list ---------- */
+function openList(){
+  var layer = document.getElementById("panelLayer");
+  var body = document.getElementById("pBody");
+  document.getElementById("pTitle").textContent = "点编号可跳转";
+  var cur = cellAt(S.pos).p, h = '<div class="pgrid">';
+  for(var i=0;i<PAIRS.length;i++){
+    var n = pairFilled(i), cls = n===3 ? "done" : (n>0 ? "part" : "");
+    h += '<button class="chip '+cls+'" type="button" data-jump="'+i+'">'+PAIRS[i].id+
+         '<small>'+n+'/3'+(i===cur?' ←':'')+'</small></button>';
+  }
+  h += '</div><p class="note2">进度自动存在本机；关掉页面再打开会接着上次的位置。</p>'+
+       '<div class="btns"><button class="p" id="btnExp2" type="button">导出标注结果</button>'+
+       '<button id="btnReset" type="button">清空重来</button></div>';
+  body.innerHTML = h;
+  layer.hidden = false;
+  var chips = body.querySelectorAll("[data-jump]");
+  for(var j=0;j<chips.length;j++){
+    chips[j].onclick = function(){
+      var i = +this.getAttribute("data-jump");
+      S.pos = i*4 + Math.min(pairFilled(i), 3);
+      S.finished = false; save(); layer.hidden = true; paint();
+    };
+  }
+  document.getElementById("btnExp2").onclick = openExport;
+  document.getElementById("btnReset").onclick = function(){
+    if(confirm("清空全部答案？不可恢复。")){
+      S = {v:1, ans:{}, pos:0, rev:[], started:false, finished:false};
+      save(); layer.hidden = true; showIntro();
+    }
+  };
+}
+
+/* ---------- intro ---------- */
+function showIntro(){
+  var app = document.getElementById("app");
+  document.querySelector("header").style.display = "none";
+  document.getElementById("scr").style.display = "none";
+  document.getElementById("sheet").style.display = "none";
+  var d = document.createElement("div");
+  d.id = "intro";
+  var n = completedCount();
+  var warn = "";
+  if(Store.kind() !== "local"){
+    warn = '<div class="warn2">这个打开方式不让网页写本地存储，进度可能存不住。'+
+           '建议在 Safari 里打开，或者一次做完（也可以在「列表」里随时导出）。</div>';
+  }
+  d.innerHTML =
+    '<div class="body">'+
+      '<h1>20 对结构<br>每对 3 个问题</h1>'+
+      '<ul>'+
+        '<li>A 在上、B 在下，只看这两张图。</li>'+
+        '<li>一次一个问题，点答案自动下一问。</li>'+
+        '<li>点错了按「← 上一问」改。</li>'+
+        '<li>可以中途退出，进度自动存。</li>'+
+      '</ul>'+
+      '<p>哪边是哪种状态、物理判决、模型分数都不在这里，也别去猜——只判断「哪边更像 prompt 说的那个东西」。</p>'+
+      warn+
+    '</div>'+
+    '<button class="big" id="btnStart" type="button">'+(n>0 ? '继续（已完成 '+n+'/20）' : '开始')+'</button>'+
+    '<div class="sub">约 10–15 分钟 · 完全离线 · 40 张图都内嵌在这个文件里</div>';
+  app.insertBefore(d, app.firstChild);
+  document.getElementById("btnStart").onclick = function(){
+    d.remove();
+    document.querySelector("header").style.display = "";
+    document.getElementById("scr").style.display = "";
+    document.getElementById("sheet").style.display = "";
+    S.started = true; save();
+    if(S.finished) paintFinish(); else paint();
+  };
+}
+
+/* ---------- wiring ---------- */
+document.getElementById("btnBack").onclick = function(){
+  if(S.finished){ S.finished = false; save(); paint(); return; }
+  if(S.pos > 0){ S.pos--; save(); paint(); }
+};
+document.getElementById("btnList").onclick = openList;
+document.getElementById("btnClosePanel").onclick = function(){ document.getElementById("panelLayer").hidden = true; };
+document.getElementById("btnSkipNote").onclick = function(){
+  var c = cellAt(S.pos); ansOf(PAIRS[c.p].id).note = ""; save(); advance();
+};
+document.getElementById("btnSaveNote").onclick = function(){
+  var c = cellAt(S.pos); ansOf(PAIRS[c.p].id).note = document.getElementById("note").value.trim();
+  save(); advance();
+};
+document.getElementById("note").addEventListener("input", function(){
+  var c = cellAt(S.pos); ansOf(PAIRS[c.p].id).note = this.value; save();
+});
+document.getElementById("note").addEventListener("focus", function(){
+  document.body.classList.add("kbd");
+});
+document.getElementById("note").addEventListener("blur", function(){
+  document.body.classList.remove("kbd");
+});
+
+function openZoom(src){
+  document.getElementById("zoomImg").src = src;
+  document.getElementById("zoomImg").classList.remove("z1");
+  document.getElementById("zoomBox").scrollTop = 0;
+  document.getElementById("zoomLayer").hidden = false;
+}
+document.getElementById("zoomA").onclick = function(){ openZoom(PAIRS[cellAt(S.pos).p].a); };
+document.getElementById("zoomB").onclick = function(){ openZoom(PAIRS[cellAt(S.pos).p].b); };
+document.getElementById("btnCloseZoom").onclick = function(){ document.getElementById("zoomLayer").hidden = true; };
+document.getElementById("btnFit").onclick = function(){ document.getElementById("zoomImg").classList.toggle("z1"); };
+
+/* ---------- boot ---------- */
+var had = load();
+if(had && S.started){ if(S.finished) paintFinish(); else paint(); }
+else { showIntro(); }
+save();
+</script>
+</body>
+</html>

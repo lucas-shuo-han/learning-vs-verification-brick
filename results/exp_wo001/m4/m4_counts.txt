@@ -1,0 +1,7 @@
+sample value: {'ok': False, 'failure': 'floating', 'n_bricks': 17, 'first_bad_index': 9, 'msg': "Brick 10 '1x4 (14,14,2)' is floating: nothing above or below it.", 'runtime': 0.0}
+('ep1', 'B0') {'n': 90, 'valid': 7, 'fb_budget_zero': 90, 'valid_fb_budget_zero': 7, 'sup_rej': 0, 'rej': 0}
+('ep1', 'B50_nosup') {'n': 90, 'valid': 6, 'fb_budget_exhausted': 14, 'valid_fb_budget_exhausted': 0, 'sup_rej': 0, 'rej': 1846, 'fb_none': 65, 'valid_fb_none': 6, 'fb_step_cap': 11, 'valid_fb_step_cap': 0}
+('ep1', 'B50_sup') {'n': 90, 'valid': 33, 'fb_step_cap': 33, 'valid_fb_step_cap': 0, 'sup_rej': 1977, 'rej': 2735, 'fb_none': 37, 'valid_fb_none': 33, 'fb_budget_exhausted': 20, 'valid_fb_budget_exhausted': 0}
+('ep5', 'B0') {'n': 90, 'valid': 3, 'fb_budget_zero': 90, 'valid_fb_budget_zero': 3, 'sup_rej': 0, 'rej': 0}
+('ep5', 'B50_nosup') {'n': 90, 'valid': 10, 'fb_none': 65, 'valid_fb_none': 10, 'sup_rej': 0, 'rej': 1959, 'fb_budget_exhausted': 12, 'valid_fb_budget_exhausted': 0, 'fb_step_cap': 13, 'valid_fb_step_cap': 0}
+('ep5', 'B50_sup') {'n': 90, 'valid': 17, 'fb_step_cap': 44, 'valid_fb_step_cap': 1, 'sup_rej': 2485, 'rej': 3215, 'fb_none': 18, 'valid_fb_none': 15, 'fb_budget_exhausted': 28, 'valid_fb_budget_exhausted': 1}

@@ -1,0 +1,19 @@
+{
+ "n_rows": 12035,
+ "kinds": {
+  "neg": 3206,
+  "pos": 2280,
+  "futile": 5812,
+  "dead": 737
+ },
+ "A_direct_supervision_pairs": 9018,
+ "A_positive_targets": 2280,
+ "A_episodes_with_positive": 2280,
+ "B_episodes_with_ge2_rejects": 1041,
+ "B_extra_ranking_pairs": 6582,
+ "C_dead_negative_only": 737,
+ "C_episodes_without_positive": 175,
+ "futile_zero_information": 5812,
+ "futile_share_of_negatives": 59.58,
+ "distinct_prefixes": 2364
+}

@@ -1,0 +1,17 @@
+{
+ "id": "lucasshuohan/brickexp-wo001-main",
+ "title": "brickexp-wo001-main",
+ "code_file": "main.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "lucasshuohan/brickexp-rule-ablation",
+  "lucasshuohan/brickexp-wo001"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

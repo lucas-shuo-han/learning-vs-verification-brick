@@ -1,0 +1,51 @@
+{
+ "runaway_main": {
+  "n_structures": 175,
+  "n_structures_with_z20": 25,
+  "pct_structures_with_z20": 14.29,
+  "n_z20_bricks": 7568,
+  "n_suffix_bricks": 32403,
+  "z20_share_pct": 23.36,
+  "max_z20_in_one_structure": 1001
+ },
+ "runaway_B0": {
+  "n_structures": 180,
+  "n_structures_with_z20": 10,
+  "pct_structures_with_z20": 5.56,
+  "n_z20_bricks": 1983,
+  "n_suffix_bricks": 31743,
+  "z20_share_pct": 6.25,
+  "max_z20_in_one_structure": 597
+ },
+ "grounded_at_insert": {
+  "scope": "the 175 structures with a non-empty prefix",
+  "prefix_bricks": 16555,
+  "prefix_grounded_pct": 78.03,
+  "suffix_bricks": 32411,
+  "suffix_grounded_pct": 72.19
+ },
+ "first_suffix_vs_last_rejects": {
+  "n": 175,
+  "counts": {
+   "identical_string": 149,
+   "different_region": 23,
+   "same_xyz_diff_size": 3
+  },
+  "pct": {
+   "identical_string": 85.14,
+   "different_region": 13.14,
+   "same_xyz_diff_size": 1.71
+  },
+  "by_reason": {
+   "budget_exhausted": {
+    "identical_string": 53,
+    "different_region": 18,
+    "same_xyz_diff_size": 3
+   },
+   "step_cap": {
+    "identical_string": 96,
+    "different_region": 5
+   }
+  }
+ }
+}

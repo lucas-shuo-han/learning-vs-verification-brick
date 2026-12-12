@@ -1,0 +1,2489 @@
+[
+ {
+  "key": "ep1_B50_nosup_s0|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 443,
+  "n_term": 4,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 4
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep1_B50_nosup_s0|43b1d82a-0c0a-4739-b5a4-31568dff8f82",
+  "idx": 3,
+  "label": "Tall bottle with geometric layers and an",
+  "stop": "step_cap",
+  "n_prefix": 198,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 31,
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s0|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "idx": 6,
+  "label": "Compact sofa with articulated backrest a",
+  "stop": "step_cap",
+  "n_prefix": 36,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 188
+ },
+ {
+  "key": "ep1_B50_nosup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "idx": 11,
+  "label": "Tall, intricate pot with a complex, laye",
+  "stop": "budget_exhausted",
+  "n_prefix": 372,
+  "n_term": 32,
+  "n_distinct": 5,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s0|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 199,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep1_B50_nosup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep1_B50_nosup_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "step_cap",
+  "n_prefix": 31,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep1_B50_nosup_s0|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+  "idx": 26,
+  "label": "Toy car with rectangular body and rounde",
+  "stop": "step_cap",
+  "n_prefix": 389,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s1|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 142,
+  "n_term": 2,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 2
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep1_B50_nosup_s1|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "idx": 2,
+  "label": "Car with sleek contours and blocky propo",
+  "stop": "budget_exhausted",
+  "n_prefix": 431,
+  "n_term": 9,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 9
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s1|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+  "idx": 10,
+  "label": "Circular bowl with a tiered, block-like ",
+  "stop": "budget_exhausted",
+  "n_prefix": 480,
+  "n_term": 26,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 26
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s1|27710842-bd30-42db-a640-2e5466f9aa22",
+  "idx": 13,
+  "label": "A rectangular piano with a flat top and ",
+  "stop": "budget_exhausted",
+  "n_prefix": 436,
+  "n_term": 8,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 8
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s1|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 147,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep1_B50_nosup_s1|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "budget_exhausted",
+  "n_prefix": 167,
+  "n_term": 8,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 8
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep1_B50_nosup_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "budget_exhausted",
+  "n_prefix": 383,
+  "n_term": 28,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "collision": 28
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep1_B50_nosup_s1|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "step_cap",
+  "n_prefix": 457,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s1|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+  "idx": 26,
+  "label": "Toy car with rectangular body and rounde",
+  "stop": "step_cap",
+  "n_prefix": 350,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s1|5522effc-a64c-415b-983f-e526b58af3d1",
+  "idx": 28,
+  "label": "Compact chair with vertical backrest and",
+  "stop": "budget_exhausted",
+  "n_prefix": 181,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 1
+  },
+  "ref_n": 126
+ },
+ {
+  "key": "ep1_B50_nosup_s2|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "budget_exhausted",
+  "n_prefix": 126,
+  "n_term": 8,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 8
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s2|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "idx": 6,
+  "label": "Compact sofa with articulated backrest a",
+  "stop": "budget_exhausted",
+  "n_prefix": 379,
+  "n_term": 17,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 17
+  },
+  "ref_n": 188
+ },
+ {
+  "key": "ep1_B50_nosup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075",
+  "idx": 8,
+  "label": "Bus with a rectangular, elongated body a",
+  "stop": "step_cap",
+  "n_prefix": 398,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": 79
+ },
+ {
+  "key": "ep1_B50_nosup_s2|27710842-bd30-42db-a640-2e5466f9aa22",
+  "idx": 13,
+  "label": "A rectangular piano with a flat top and ",
+  "stop": "budget_exhausted",
+  "n_prefix": 334,
+  "n_term": 20,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 20
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s2|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "step_cap",
+  "n_prefix": 340,
+  "n_term": 32,
+  "n_distinct": 6,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_nosup_s2|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "step_cap",
+  "n_prefix": 37,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep1_B50_nosup_s2|5522effc-a64c-415b-983f-e526b58af3d1",
+  "idx": 28,
+  "label": "Compact chair with vertical backrest and",
+  "stop": "step_cap",
+  "n_prefix": 234,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": 126
+ },
+ {
+  "key": "ep1_B50_sup_s0|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "step_cap",
+  "n_prefix": 22,
+  "n_term": 32,
+  "n_distinct": 14,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 27,
+   "collision": 5
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep1_B50_sup_s0|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "idx": 2,
+  "label": "Car with sleek contours and blocky propo",
+  "stop": "budget_exhausted",
+  "n_prefix": 86,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "idx": 6,
+  "label": "Compact sofa with articulated backrest a",
+  "stop": "step_cap",
+  "n_prefix": 37,
+  "n_term": 32,
+  "n_distinct": 15,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 29,
+   "collision": 3
+  },
+  "ref_n": 188
+ },
+ {
+  "key": "ep1_B50_sup_s0|20f81ef8-1c42-4deb-bbcf-f08f06a6ff50",
+  "idx": 7,
+  "label": "A guitar with elongated neck and compact",
+  "stop": "step_cap",
+  "n_prefix": 20,
+  "n_term": 32,
+  "n_distinct": 8,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 31,
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+  "idx": 10,
+  "label": "Circular bowl with a tiered, block-like ",
+  "stop": "step_cap",
+  "n_prefix": 23,
+  "n_term": 32,
+  "n_distinct": 16,
+  "n_shift_ok": 16,
+  "term_reasons": {
+   "unsupported": 31,
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "idx": 11,
+  "label": "Tall, intricate pot with a complex, laye",
+  "stop": "budget_exhausted",
+  "n_prefix": 76,
+  "n_term": 20,
+  "n_distinct": 4,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 18,
+   "collision": 2
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|27710842-bd30-42db-a640-2e5466f9aa22",
+  "idx": 13,
+  "label": "A rectangular piano with a flat top and ",
+  "stop": "step_cap",
+  "n_prefix": 23,
+  "n_term": 32,
+  "n_distinct": 18,
+  "n_shift_ok": 6,
+  "term_reasons": {
+   "unsupported": 26,
+   "collision": 6
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 68,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 1
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep1_B50_sup_s0|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "step_cap",
+  "n_prefix": 23,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep1_B50_sup_s0|222abab6-8fbc-47d4-89df-e258ce8fd23a",
+  "idx": 18,
+  "label": "Compact camera with a rounded body.",
+  "stop": "step_cap",
+  "n_prefix": 9,
+  "n_term": 32,
+  "n_distinct": 11,
+  "n_shift_ok": 11,
+  "term_reasons": {
+   "unsupported": 22,
+   "collision": 10
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "step_cap",
+  "n_prefix": 31,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep1_B50_sup_s0|95e2ced3-f996-4611-9acc-d91300a7b77a",
+  "idx": 20,
+  "label": "Compact birdhouse with angular roof and ",
+  "stop": "step_cap",
+  "n_prefix": 81,
+  "n_term": 32,
+  "n_distinct": 11,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "budget_exhausted",
+  "n_prefix": 137,
+  "n_term": 19,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 19
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep1_B50_sup_s0|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "step_cap",
+  "n_prefix": 30,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s0|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "step_cap",
+  "n_prefix": 28,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep1_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "idx": 27,
+  "label": "Square table with a recessed compartment",
+  "stop": "step_cap",
+  "n_prefix": 59,
+  "n_term": 32,
+  "n_distinct": 7,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 15,
+   "unsupported": 17
+  },
+  "ref_n": 162
+ },
+ {
+  "key": "ep1_B50_sup_s0|5522effc-a64c-415b-983f-e526b58af3d1",
+  "idx": 28,
+  "label": "Compact chair with vertical backrest and",
+  "stop": "budget_exhausted",
+  "n_prefix": 43,
+  "n_term": 9,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 9
+  },
+  "ref_n": 126
+ },
+ {
+  "key": "ep1_B50_sup_s1|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "step_cap",
+  "n_prefix": 74,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 31,
+   "collision": 1
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep1_B50_sup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+  "idx": 1,
+  "label": "Rectangular vessel with a raised central",
+  "stop": "step_cap",
+  "n_prefix": 10,
+  "n_term": 32,
+  "n_distinct": 6,
+  "n_shift_ok": 6,
+  "term_reasons": {
+   "unsupported": 31,
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "idx": 2,
+  "label": "Car with sleek contours and blocky propo",
+  "stop": "budget_exhausted",
+  "n_prefix": 154,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "budget_exhausted",
+  "n_prefix": 68,
+  "n_term": 9,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 9
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|486d944e-9744-4fe1-82f5-9884272ef03a",
+  "idx": 5,
+  "label": "Unique chair with angular backrest and i",
+  "stop": "budget_exhausted",
+  "n_prefix": 47,
+  "n_term": 23,
+  "n_distinct": 9,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 17,
+   "collision": 6
+  },
+  "ref_n": 120
+ },
+ {
+  "key": "ep1_B50_sup_s1|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "idx": 6,
+  "label": "Compact sofa with articulated backrest a",
+  "stop": "step_cap",
+  "n_prefix": 36,
+  "n_term": 32,
+  "n_distinct": 9,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 188
+ },
+ {
+  "key": "ep1_B50_sup_s1|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+  "idx": 10,
+  "label": "Circular bowl with a tiered, block-like ",
+  "stop": "budget_exhausted",
+  "n_prefix": 306,
+  "n_term": 28,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 28
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "idx": 11,
+  "label": "Tall, intricate pot with a complex, laye",
+  "stop": "budget_exhausted",
+  "n_prefix": 57,
+  "n_term": 18,
+  "n_distinct": 10,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 18
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|aed114c4-48a1-41fb-82dd-a840226f55d2",
+  "idx": 12,
+  "label": "Train composed of rectangular units.",
+  "stop": "budget_exhausted",
+  "n_prefix": 53,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "step_cap",
+  "n_prefix": 36,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "collision": 31,
+   "unsupported": 1
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep1_B50_sup_s1|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "budget_exhausted",
+  "n_prefix": 246,
+  "n_term": 18,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 18
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+  "idx": 16,
+  "label": "Mug with vertical ridges and a protrudin",
+  "stop": "budget_exhausted",
+  "n_prefix": 11,
+  "n_term": 25,
+  "n_distinct": 4,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 23,
+   "collision": 2
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "budget_exhausted",
+  "n_prefix": 20,
+  "n_term": 29,
+  "n_distinct": 18,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 28,
+   "collision": 1
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep1_B50_sup_s1|95e2ced3-f996-4611-9acc-d91300a7b77a",
+  "idx": 20,
+  "label": "Compact birdhouse with angular roof and ",
+  "stop": "step_cap",
+  "n_prefix": 36,
+  "n_term": 32,
+  "n_distinct": 16,
+  "n_shift_ok": 16,
+  "term_reasons": {
+   "unsupported": 25,
+   "collision": 7
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "step_cap",
+  "n_prefix": 56,
+  "n_term": 32,
+  "n_distinct": 11,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 31,
+   "collision": 1
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep1_B50_sup_s1|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "step_cap",
+  "n_prefix": 41,
+  "n_term": 32,
+  "n_distinct": 4,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 29,
+   "collision": 3
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "step_cap",
+  "n_prefix": 37,
+  "n_term": 32,
+  "n_distinct": 17,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 28,
+   "collision": 4
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep1_B50_sup_s1|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+  "idx": 26,
+  "label": "Toy car with rectangular body and rounde",
+  "stop": "budget_exhausted",
+  "n_prefix": 170,
+  "n_term": 2,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 2
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s1|fa9b528d-a81e-4104-90ad-cea2893ce1dd",
+  "idx": 29,
+  "label": "Car with distinct geometric shapes and f",
+  "stop": "step_cap",
+  "n_prefix": 74,
+  "n_term": 32,
+  "n_distinct": 18,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 28,
+   "collision": 4
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s2|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "step_cap",
+  "n_prefix": 18,
+  "n_term": 32,
+  "n_distinct": 9,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "collision": 20,
+   "unsupported": 12
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep1_B50_sup_s2|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "step_cap",
+  "n_prefix": 51,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s2|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "idx": 6,
+  "label": "Compact sofa with articulated backrest a",
+  "stop": "budget_exhausted",
+  "n_prefix": 60,
+  "n_term": 2,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 2
+  },
+  "ref_n": 188
+ },
+ {
+  "key": "ep1_B50_sup_s2|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "idx": 11,
+  "label": "Tall, intricate pot with a complex, laye",
+  "stop": "step_cap",
+  "n_prefix": 51,
+  "n_term": 32,
+  "n_distinct": 9,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "collision": 25,
+   "unsupported": 7
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s2|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "step_cap",
+  "n_prefix": 244,
+  "n_term": 32,
+  "n_distinct": 10,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "collision": 6,
+   "unsupported": 26
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep1_B50_sup_s2|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "step_cap",
+  "n_prefix": 340,
+  "n_term": 32,
+  "n_distinct": 6,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s2|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "step_cap",
+  "n_prefix": 7,
+  "n_term": 32,
+  "n_distinct": 4,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep1_B50_sup_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "budget_exhausted",
+  "n_prefix": 33,
+  "n_term": 3,
+  "n_distinct": 3,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 3
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep1_B50_sup_s2|95e2ced3-f996-4611-9acc-d91300a7b77a",
+  "idx": 20,
+  "label": "Compact birdhouse with angular roof and ",
+  "stop": "step_cap",
+  "n_prefix": 58,
+  "n_term": 32,
+  "n_distinct": 12,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 29,
+   "collision": 3
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s2|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "step_cap",
+  "n_prefix": 73,
+  "n_term": 32,
+  "n_distinct": 15,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 30,
+   "collision": 2
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep1_B50_sup_s2|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "budget_exhausted",
+  "n_prefix": 153,
+  "n_term": 9,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 9
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep1_B50_sup_s2|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "step_cap",
+  "n_prefix": 40,
+  "n_term": 32,
+  "n_distinct": 7,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 28,
+   "collision": 4
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep1_B50_sup_s2|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+  "idx": 24,
+  "label": "Chair with angular backrest and segmente",
+  "stop": "step_cap",
+  "n_prefix": 83,
+  "n_term": 32,
+  "n_distinct": 7,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 209
+ },
+ {
+  "key": "ep1_B50_sup_s2|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+  "idx": 25,
+  "label": "Boxy car with a distinct stepped rooflin",
+  "stop": "budget_exhausted",
+  "n_prefix": 43,
+  "n_term": 2,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 2
+  },
+  "ref_n": 69
+ },
+ {
+  "key": "ep1_B50_sup_s2|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "idx": 27,
+  "label": "Square table with a recessed compartment",
+  "stop": "step_cap",
+  "n_prefix": 24,
+  "n_term": 32,
+  "n_distinct": 16,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 27,
+   "collision": 5
+  },
+  "ref_n": 162
+ },
+ {
+  "key": "ep1_B50_sup_s2|5522effc-a64c-415b-983f-e526b58af3d1",
+  "idx": 28,
+  "label": "Compact chair with vertical backrest and",
+  "stop": "budget_exhausted",
+  "n_prefix": 22,
+  "n_term": 5,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 5
+  },
+  "ref_n": 126
+ },
+ {
+  "key": "ep5_B50_nosup_s0|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "idx": 2,
+  "label": "Car with sleek contours and blocky propo",
+  "stop": "budget_exhausted",
+  "n_prefix": 97,
+  "n_term": 17,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 17
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "idx": 11,
+  "label": "Tall, intricate pot with a complex, laye",
+  "stop": "budget_exhausted",
+  "n_prefix": 239,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s0|27710842-bd30-42db-a640-2e5466f9aa22",
+  "idx": 13,
+  "label": "A rectangular piano with a flat top and ",
+  "stop": "step_cap",
+  "n_prefix": 95,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "step_cap",
+  "n_prefix": 13,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep5_B50_nosup_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "step_cap",
+  "n_prefix": 8,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep5_B50_nosup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+  "idx": 1,
+  "label": "Rectangular vessel with a raised central",
+  "stop": "step_cap",
+  "n_prefix": 22,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s1|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "step_cap",
+  "n_prefix": 86,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s1|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "budget_exhausted",
+  "n_prefix": 102,
+  "n_term": 2,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 2
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s1|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "step_cap",
+  "n_prefix": 155,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep5_B50_nosup_s1|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "budget_exhausted",
+  "n_prefix": 79,
+  "n_term": 17,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 17
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep5_B50_nosup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "step_cap",
+  "n_prefix": 40,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep5_B50_nosup_s1|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+  "idx": 25,
+  "label": "Boxy car with a distinct stepped rooflin",
+  "stop": "budget_exhausted",
+  "n_prefix": 62,
+  "n_term": 28,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 28
+  },
+  "ref_n": 69
+ },
+ {
+  "key": "ep5_B50_nosup_s1|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "idx": 27,
+  "label": "Square table with a recessed compartment",
+  "stop": "budget_exhausted",
+  "n_prefix": 198,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": 162
+ },
+ {
+  "key": "ep5_B50_nosup_s2|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "budget_exhausted",
+  "n_prefix": 143,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s2|486d944e-9744-4fe1-82f5-9884272ef03a",
+  "idx": 5,
+  "label": "Unique chair with angular backrest and i",
+  "stop": "budget_exhausted",
+  "n_prefix": 467,
+  "n_term": 2,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 2
+  },
+  "ref_n": 120
+ },
+ {
+  "key": "ep5_B50_nosup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075",
+  "idx": 8,
+  "label": "Bus with a rectangular, elongated body a",
+  "stop": "step_cap",
+  "n_prefix": 20,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 79
+ },
+ {
+  "key": "ep5_B50_nosup_s2|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 72,
+  "n_term": 27,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 27
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep5_B50_nosup_s2|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+  "idx": 16,
+  "label": "Mug with vertical ridges and a protrudin",
+  "stop": "step_cap",
+  "n_prefix": 34,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s2|95e2ced3-f996-4611-9acc-d91300a7b77a",
+  "idx": 20,
+  "label": "Compact birdhouse with angular roof and ",
+  "stop": "budget_exhausted",
+  "n_prefix": 446,
+  "n_term": 15,
+  "n_distinct": 4,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "collision": 15
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s2|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "step_cap",
+  "n_prefix": 24,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep5_B50_nosup_s2|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "budget_exhausted",
+  "n_prefix": 86,
+  "n_term": 3,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 3
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_nosup_s2|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "step_cap",
+  "n_prefix": 75,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep5_B50_nosup_s2|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+  "idx": 24,
+  "label": "Chair with angular backrest and segmente",
+  "stop": "step_cap",
+  "n_prefix": 26,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 209
+ },
+ {
+  "key": "ep5_B50_nosup_s2|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "idx": 27,
+  "label": "Square table with a recessed compartment",
+  "stop": "budget_exhausted",
+  "n_prefix": 135,
+  "n_term": 30,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "collision": 30
+  },
+  "ref_n": 162
+ },
+ {
+  "key": "ep5_B50_nosup_s2|fa9b528d-a81e-4104-90ad-cea2893ce1dd",
+  "idx": 29,
+  "label": "Car with distinct geometric shapes and f",
+  "stop": "step_cap",
+  "n_prefix": 21,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "step_cap",
+  "n_prefix": 31,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep5_B50_sup_s0|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "idx": 2,
+  "label": "Car with sleek contours and blocky propo",
+  "stop": "step_cap",
+  "n_prefix": 23,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|43b1d82a-0c0a-4739-b5a4-31568dff8f82",
+  "idx": 3,
+  "label": "Tall bottle with geometric layers and an",
+  "stop": "budget_exhausted",
+  "n_prefix": 52,
+  "n_term": 28,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 28
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "step_cap",
+  "n_prefix": 19,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|486d944e-9744-4fe1-82f5-9884272ef03a",
+  "idx": 5,
+  "label": "Unique chair with angular backrest and i",
+  "stop": "step_cap",
+  "n_prefix": 61,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 120
+ },
+ {
+  "key": "ep5_B50_sup_s0|238f3f92-1634-4a71-b93a-8d0c84f43075",
+  "idx": 8,
+  "label": "Bus with a rectangular, elongated body a",
+  "stop": "budget_exhausted",
+  "n_prefix": 41,
+  "n_term": 29,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 29
+  },
+  "ref_n": 79
+ },
+ {
+  "key": "ep5_B50_sup_s0|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+  "idx": 9,
+  "label": "Unique jar with a tiered, geometric prof",
+  "stop": "step_cap",
+  "n_prefix": 14,
+  "n_term": 32,
+  "n_distinct": 15,
+  "n_shift_ok": 15,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 269
+ },
+ {
+  "key": "ep5_B50_sup_s0|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+  "idx": 10,
+  "label": "Circular bowl with a tiered, block-like ",
+  "stop": "budget_exhausted",
+  "n_prefix": 77,
+  "n_term": 2,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 2
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "idx": 11,
+  "label": "Tall, intricate pot with a complex, laye",
+  "stop": "budget_exhausted",
+  "n_prefix": 202,
+  "n_term": 4,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 4
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|27710842-bd30-42db-a640-2e5466f9aa22",
+  "idx": 13,
+  "label": "A rectangular piano with a flat top and ",
+  "stop": "step_cap",
+  "n_prefix": 44,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 91,
+  "n_term": 3,
+  "n_distinct": 3,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 3
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep5_B50_sup_s0|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "step_cap",
+  "n_prefix": 37,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+  "idx": 16,
+  "label": "Mug with vertical ridges and a protrudin",
+  "stop": "budget_exhausted",
+  "n_prefix": 128,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "step_cap",
+  "n_prefix": 13,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep5_B50_sup_s0|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "step_cap",
+  "n_prefix": 8,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep5_B50_sup_s0|95e2ced3-f996-4611-9acc-d91300a7b77a",
+  "idx": 20,
+  "label": "Compact birdhouse with angular roof and ",
+  "stop": "budget_exhausted",
+  "n_prefix": 130,
+  "n_term": 4,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 4
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep5_B50_sup_s0|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "budget_exhausted",
+  "n_prefix": 12,
+  "n_term": 30,
+  "n_distinct": 10,
+  "n_shift_ok": 10,
+  "term_reasons": {
+   "unsupported": 30
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "budget_exhausted",
+  "n_prefix": 48,
+  "n_term": 30,
+  "n_distinct": 4,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 29,
+   "collision": 1
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep5_B50_sup_s0|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+  "idx": 24,
+  "label": "Chair with angular backrest and segmente",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 209
+ },
+ {
+  "key": "ep5_B50_sup_s0|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+  "idx": 25,
+  "label": "Boxy car with a distinct stepped rooflin",
+  "stop": "step_cap",
+  "n_prefix": 16,
+  "n_term": 32,
+  "n_distinct": 11,
+  "n_shift_ok": 11,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 69
+ },
+ {
+  "key": "ep5_B50_sup_s0|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+  "idx": 26,
+  "label": "Toy car with rectangular body and rounde",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 6,
+  "n_shift_ok": 6,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s0|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "idx": 27,
+  "label": "Square table with a recessed compartment",
+  "stop": "step_cap",
+  "n_prefix": 31,
+  "n_term": 32,
+  "n_distinct": 7,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 162
+ },
+ {
+  "key": "ep5_B50_sup_s0|5522effc-a64c-415b-983f-e526b58af3d1",
+  "idx": 28,
+  "label": "Compact chair with vertical backrest and",
+  "stop": "step_cap",
+  "n_prefix": 25,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 126
+ },
+ {
+  "key": "ep5_B50_sup_s0|fa9b528d-a81e-4104-90ad-cea2893ce1dd",
+  "idx": 29,
+  "label": "Car with distinct geometric shapes and f",
+  "stop": "budget_exhausted",
+  "n_prefix": 14,
+  "n_term": 24,
+  "n_distinct": 9,
+  "n_shift_ok": 9,
+  "term_reasons": {
+   "unsupported": 24
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "step_cap",
+  "n_prefix": 89,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep5_B50_sup_s1|277f829c-cf44-4cc0-b801-b3b75b5e0e7b",
+  "idx": 1,
+  "label": "Rectangular vessel with a raised central",
+  "stop": "step_cap",
+  "n_prefix": 22,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "idx": 2,
+  "label": "Car with sleek contours and blocky propo",
+  "stop": "budget_exhausted",
+  "n_prefix": 23,
+  "n_term": 28,
+  "n_distinct": 4,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 28
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "step_cap",
+  "n_prefix": 29,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|486d944e-9744-4fe1-82f5-9884272ef03a",
+  "idx": 5,
+  "label": "Unique chair with angular backrest and i",
+  "stop": "budget_exhausted",
+  "n_prefix": 39,
+  "n_term": 27,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 27
+  },
+  "ref_n": 120
+ },
+ {
+  "key": "ep5_B50_sup_s1|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "idx": 6,
+  "label": "Compact sofa with articulated backrest a",
+  "stop": "step_cap",
+  "n_prefix": 99,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 188
+ },
+ {
+  "key": "ep5_B50_sup_s1|238f3f92-1634-4a71-b93a-8d0c84f43075",
+  "idx": 8,
+  "label": "Bus with a rectangular, elongated body a",
+  "stop": "step_cap",
+  "n_prefix": 10,
+  "n_term": 32,
+  "n_distinct": 4,
+  "n_shift_ok": 4,
+  "term_reasons": {
+   "unsupported": 28,
+   "collision": 4
+  },
+  "ref_n": 79
+ },
+ {
+  "key": "ep5_B50_sup_s1|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+  "idx": 9,
+  "label": "Unique jar with a tiered, geometric prof",
+  "stop": "step_cap",
+  "n_prefix": 39,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 269
+ },
+ {
+  "key": "ep5_B50_sup_s1|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+  "idx": 10,
+  "label": "Circular bowl with a tiered, block-like ",
+  "stop": "step_cap",
+  "n_prefix": 114,
+  "n_term": 32,
+  "n_distinct": 6,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|68df3cdc-213a-4caf-ac07-583b7a6a981d",
+  "idx": 11,
+  "label": "Tall, intricate pot with a complex, laye",
+  "stop": "step_cap",
+  "n_prefix": 16,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|27710842-bd30-42db-a640-2e5466f9aa22",
+  "idx": 13,
+  "label": "A rectangular piano with a flat top and ",
+  "stop": "step_cap",
+  "n_prefix": 24,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "budget_exhausted",
+  "n_prefix": 130,
+  "n_term": 6,
+  "n_distinct": 4,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "out_of_bounds": 6
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep5_B50_sup_s1|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "step_cap",
+  "n_prefix": 29,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "collision": 30,
+   "unsupported": 2
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|222abab6-8fbc-47d4-89df-e258ce8fd23a",
+  "idx": 18,
+  "label": "Compact camera with a rounded body.",
+  "stop": "step_cap",
+  "n_prefix": 21,
+  "n_term": 32,
+  "n_distinct": 12,
+  "n_shift_ok": 12,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "step_cap",
+  "n_prefix": 9,
+  "n_term": 32,
+  "n_distinct": 7,
+  "n_shift_ok": 7,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep5_B50_sup_s1|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "budget_exhausted",
+  "n_prefix": 120,
+  "n_term": 3,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "collision": 2,
+   "unsupported": 1
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "budget_exhausted",
+  "n_prefix": 74,
+  "n_term": 15,
+  "n_distinct": 6,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 15
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep5_B50_sup_s1|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+  "idx": 24,
+  "label": "Chair with angular backrest and segmente",
+  "stop": "step_cap",
+  "n_prefix": 29,
+  "n_term": 32,
+  "n_distinct": 4,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 209
+ },
+ {
+  "key": "ep5_B50_sup_s1|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+  "idx": 25,
+  "label": "Boxy car with a distinct stepped rooflin",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 69
+ },
+ {
+  "key": "ep5_B50_sup_s1|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+  "idx": 26,
+  "label": "Toy car with rectangular body and rounde",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 5,
+  "n_shift_ok": 5,
+  "term_reasons": {
+   "unsupported": 21,
+   "collision": 11
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s1|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "idx": 27,
+  "label": "Square table with a recessed compartment",
+  "stop": "step_cap",
+  "n_prefix": 31,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 162
+ },
+ {
+  "key": "ep5_B50_sup_s1|fa9b528d-a81e-4104-90ad-cea2893ce1dd",
+  "idx": 29,
+  "label": "Car with distinct geometric shapes and f",
+  "stop": "budget_exhausted",
+  "n_prefix": 15,
+  "n_term": 29,
+  "n_distinct": 9,
+  "n_shift_ok": 9,
+  "term_reasons": {
+   "unsupported": 12,
+   "collision": 17
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|b8223909-9fed-407d-820a-1df90c8d2126",
+  "idx": 0,
+  "label": "Minimal table with slab top and open sid",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 179
+ },
+ {
+  "key": "ep5_B50_sup_s2|7007ed42-d338-429b-87c9-bc9fa2344605",
+  "idx": 2,
+  "label": "Car with sleek contours and blocky propo",
+  "stop": "step_cap",
+  "n_prefix": 20,
+  "n_term": 32,
+  "n_distinct": 12,
+  "n_shift_ok": 12,
+  "term_reasons": {
+   "unsupported": 15,
+   "collision": 17
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|43b1d82a-0c0a-4739-b5a4-31568dff8f82",
+  "idx": 3,
+  "label": "Tall bottle with geometric layers and an",
+  "stop": "budget_exhausted",
+  "n_prefix": 177,
+  "n_term": 16,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 16
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|1452afda-9f84-465f-809a-f0ec1854389c",
+  "idx": 4,
+  "label": "Simple bench with armrests and sturdy le",
+  "stop": "step_cap",
+  "n_prefix": 21,
+  "n_term": 32,
+  "n_distinct": 4,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|486d944e-9744-4fe1-82f5-9884272ef03a",
+  "idx": 5,
+  "label": "Unique chair with angular backrest and i",
+  "stop": "step_cap",
+  "n_prefix": 39,
+  "n_term": 32,
+  "n_distinct": 7,
+  "n_shift_ok": 7,
+  "term_reasons": {
+   "unsupported": 30,
+   "collision": 2
+  },
+  "ref_n": 120
+ },
+ {
+  "key": "ep5_B50_sup_s2|1f43dca5-ef49-4039-9f32-6beef2f2a4ac",
+  "idx": 6,
+  "label": "Compact sofa with articulated backrest a",
+  "stop": "budget_exhausted",
+  "n_prefix": 56,
+  "n_term": 2,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 2
+  },
+  "ref_n": 188
+ },
+ {
+  "key": "ep5_B50_sup_s2|238f3f92-1634-4a71-b93a-8d0c84f43075",
+  "idx": 8,
+  "label": "Bus with a rectangular, elongated body a",
+  "stop": "budget_exhausted",
+  "n_prefix": 99,
+  "n_term": 1,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 1
+  },
+  "ref_n": 79
+ },
+ {
+  "key": "ep5_B50_sup_s2|44124566-4ee9-4b87-99d4-2231f2d7fdd7",
+  "idx": 9,
+  "label": "Unique jar with a tiered, geometric prof",
+  "stop": "budget_exhausted",
+  "n_prefix": 69,
+  "n_term": 2,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 2
+  },
+  "ref_n": 269
+ },
+ {
+  "key": "ep5_B50_sup_s2|e6f85d0f-0d13-48d6-9fc7-767fa612f902",
+  "idx": 10,
+  "label": "Circular bowl with a tiered, block-like ",
+  "stop": "budget_exhausted",
+  "n_prefix": 39,
+  "n_term": 6,
+  "n_distinct": 4,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 6
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|27710842-bd30-42db-a640-2e5466f9aa22",
+  "idx": 13,
+  "label": "A rectangular piano with a flat top and ",
+  "stop": "budget_exhausted",
+  "n_prefix": 69,
+  "n_term": 11,
+  "n_distinct": 6,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 11
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|aa987662-91a8-4608-8c36-45efc47f8167",
+  "idx": 14,
+  "label": "Open-top basket with square, angular sid",
+  "stop": "step_cap",
+  "n_prefix": 21,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 406
+ },
+ {
+  "key": "ep5_B50_sup_s2|dc53319f-8040-4d14-be59-13376722d7c0",
+  "idx": 15,
+  "label": "Compact bed with simple, protruding head",
+  "stop": "step_cap",
+  "n_prefix": 21,
+  "n_term": 32,
+  "n_distinct": 3,
+  "n_shift_ok": 3,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|db947f4b-87ae-4ad3-819f-ebe94a14b78a",
+  "idx": 16,
+  "label": "Mug with vertical ridges and a protrudin",
+  "stop": "budget_exhausted",
+  "n_prefix": 49,
+  "n_term": 5,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "unsupported": 5
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|8c74910b-f16f-49c8-b28d-785b50c82de4",
+  "idx": 17,
+  "label": "Small, blocky bookshelf with two shelves",
+  "stop": "budget_exhausted",
+  "n_prefix": 182,
+  "n_term": 10,
+  "n_distinct": 4,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 6,
+   "collision": 4
+  },
+  "ref_n": 141
+ },
+ {
+  "key": "ep5_B50_sup_s2|222abab6-8fbc-47d4-89df-e258ce8fd23a",
+  "idx": 18,
+  "label": "Compact camera with a rounded body.",
+  "stop": "budget_exhausted",
+  "n_prefix": 43,
+  "n_term": 8,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 8
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|b7597989-a802-44dd-8c3f-a064e3d1c13a",
+  "idx": 19,
+  "label": "Tall, angular tower with stepped top.",
+  "stop": "step_cap",
+  "n_prefix": 10,
+  "n_term": 32,
+  "n_distinct": 1,
+  "n_shift_ok": 1,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": 66
+ },
+ {
+  "key": "ep5_B50_sup_s2|95e2ced3-f996-4611-9acc-d91300a7b77a",
+  "idx": 20,
+  "label": "Compact birdhouse with angular roof and ",
+  "stop": "budget_exhausted",
+  "n_prefix": 80,
+  "n_term": 2,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 2
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|eb1114f6-18c4-4f1a-bc54-ed5059a229af",
+  "idx": 21,
+  "label": "A compact car with a boxy outline and fl",
+  "stop": "step_cap",
+  "n_prefix": 9,
+  "n_term": 32,
+  "n_distinct": 17,
+  "n_shift_ok": 17,
+  "term_reasons": {
+   "unsupported": 29,
+   "collision": 3
+  },
+  "ref_n": 88
+ },
+ {
+  "key": "ep5_B50_sup_s2|049bb4cc-3e37-42bc-a888-c2e62e7cafc4",
+  "idx": 22,
+  "label": "Compact car with angular features and la",
+  "stop": "budget_exhausted",
+  "n_prefix": 27,
+  "n_term": 20,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "unsupported": 20
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|c207f87d-f81b-432e-9bbc-1eeda7addfae",
+  "idx": 23,
+  "label": "Simple rectangular table with four legs.",
+  "stop": "step_cap",
+  "n_prefix": 31,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 118
+ },
+ {
+  "key": "ep5_B50_sup_s2|ae6b4b93-d94d-413e-adf8-58a39d2d35ff",
+  "idx": 24,
+  "label": "Chair with angular backrest and segmente",
+  "stop": "budget_exhausted",
+  "n_prefix": 148,
+  "n_term": 15,
+  "n_distinct": 9,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 15
+  },
+  "ref_n": 209
+ },
+ {
+  "key": "ep5_B50_sup_s2|c81a229b-552a-45b9-a2cf-9997ab2a9be7",
+  "idx": 25,
+  "label": "Boxy car with a distinct stepped rooflin",
+  "stop": "step_cap",
+  "n_prefix": 12,
+  "n_term": 32,
+  "n_distinct": 7,
+  "n_shift_ok": 7,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 69
+ },
+ {
+  "key": "ep5_B50_sup_s2|ab136a13-2b6a-4c88-94f2-fbfe4395d185",
+  "idx": 26,
+  "label": "Toy car with rectangular body and rounde",
+  "stop": "step_cap",
+  "n_prefix": 20,
+  "n_term": 32,
+  "n_distinct": 6,
+  "n_shift_ok": 6,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": null
+ },
+ {
+  "key": "ep5_B50_sup_s2|b56185e7-868e-4e8b-9097-f27433a989d2",
+  "idx": 27,
+  "label": "Square table with a recessed compartment",
+  "stop": "step_cap",
+  "n_prefix": 54,
+  "n_term": 32,
+  "n_distinct": 10,
+  "n_shift_ok": 0,
+  "term_reasons": {
+   "unsupported": 32
+  },
+  "ref_n": 162
+ },
+ {
+  "key": "ep5_B50_sup_s2|fa9b528d-a81e-4104-90ad-cea2893ce1dd",
+  "idx": 29,
+  "label": "Car with distinct geometric shapes and f",
+  "stop": "step_cap",
+  "n_prefix": 21,
+  "n_term": 32,
+  "n_distinct": 2,
+  "n_shift_ok": 2,
+  "term_reasons": {
+   "collision": 32
+  },
+  "ref_n": null
+ }
+]

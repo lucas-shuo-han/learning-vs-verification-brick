@@ -1,0 +1,22 @@
+
+## B50_sup
+ep1: n=90 checked_steps=8495 (94.4/rollout) first-proposal support-rej per step=0.045 support-episodes/rollout=4.24 recovery-after-initial-sup-rej=342/382=0.895 median tries=2 mean uniq=3.22 exhausted=53 exhausted_at_support_step=45
+ep5: n=90 checked_steps=4983 (55.4/rollout) first-proposal support-rej per step=0.077 support-episodes/rollout=4.28 recovery-after-initial-sup-rej=328/385=0.852 median tries=3 mean uniq=2.95 exhausted=72 exhausted_at_support_step=59
+  ep5-ep1 first_sup_per_step: +0.032 [+0.013,+0.049] (prompt-cluster bootstrap, 30 prompts)
+  ep5-ep1 recovery: -0.043 [-0.103,+0.009] (prompt-cluster bootstrap, 30 prompts)
+  ep5-ep1 exhaust_rate: +0.211 [+0.067,+0.367] (prompt-cluster bootstrap, 30 prompts)
+
+## B50_nosup
+ep1: n=90 checked_steps=19304 (214.5/rollout) first-proposal support-rej per step=0.000 support-episodes/rollout=0.00 recovery-after-initial-sup-rej=0/0=0.000 median tries=0 mean uniq=0.00 exhausted=25 exhausted_at_support_step=0
+ep5: n=90 checked_steps=12543 (139.4/rollout) first-proposal support-rej per step=0.000 support-episodes/rollout=0.00 recovery-after-initial-sup-rej=0/0=0.000 median tries=0 mean uniq=0.00 exhausted=25 exhausted_at_support_step=0
+  ep5-ep1 first_sup_per_step: +0.000 [+0.000,+0.000] (prompt-cluster bootstrap, 30 prompts)
+  ep5-ep1 recovery: +0.000 [+0.000,+0.000] (prompt-cluster bootstrap, 30 prompts)
+  ep5-ep1 exhaust_rate: +0.000 [-0.144,+0.144] (prompt-cluster bootstrap, 30 prompts)
+
+## Fixed-prefix: # compatible of 32
+A 237: 0-0:0.017  1-3:0.037  4-15:0.243  16-32:0.703  n=300
+A 1185: 0-0:0.027  1-3:0.033  4-15:0.110  16-32:0.830  n=300
+A paired: went to 0 from >0: 7  0->>0: 4  var(q) ep1=0.0918 ep5=0.0866
+B 237: 0-0:0.157  1-3:0.120  4-15:0.267  16-32:0.457  n=300
+B 1185: 0-0:0.223  1-3:0.083  4-15:0.243  16-32:0.450  n=300
+B paired: went to 0 from >0: 25  0->>0: 5  var(q) ep1=0.1222 ep5=0.1440
