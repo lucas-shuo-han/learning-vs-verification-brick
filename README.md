@@ -5,6 +5,7 @@
 Bowen Deng, Lucas Han, Chenyang Zhang, Zhenyan Zhu — UC Berkeley CS182/282A final project, December 2026.
 
 - Paper: [`paper/paper.pdf`](paper/paper.pdf) (LaTeX source in [`paper/final/`](paper/final/))
+- Response to peer reviews: [`REVIEW_RESPONSE.md`](REVIEW_RESPONSE.md)
 - Every number in the paper is listed in [`paper/final/evidence/CLAIM_LEDGER.tsv`](paper/final/evidence/CLAIM_LEDGER.tsv) together with the file it comes from.
 
 ## What the paper finds
