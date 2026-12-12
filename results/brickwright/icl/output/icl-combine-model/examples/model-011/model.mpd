@@ -1,0 +1,684 @@
+0 FILE main.ldr
+0 main
+0 Name: main
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_2.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_3.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_4.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_5.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_6.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_7.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_8.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_9.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_10.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_11.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_12.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_13.ldr
+1 70 10 -80 100 0 0 1 0 1 0 -1 0 0 11211.dat
+1 70 310 -80 100 0 0 -1 0 1 0 1 0 0 11211.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_14.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_15.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_16.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_17.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_18.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_19.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_20.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_21.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_22.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_23.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_24.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_25.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_26.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_27.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_28.ldr
+1 70 10 -80 220 0 0 1 0 1 0 -1 0 0 11211.dat
+1 70 310 -80 220 0 0 -1 0 1 0 1 0 0 11211.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_29.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_30.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_31.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_32.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_33.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_34.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_35.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_36.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_37.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_38.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_39.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_40.ldr
+1 10 80 -96 40 1 0 0 0 1 0 0 0 1 15068.dat
+1 10 240 -96 40 1 0 0 0 1 0 0 0 1 15068.dat
+1 10 40 -96 80 0 0 1 0 1 0 -1 0 0 15068.dat
+1 10 300 -96 80 0 0 -1 0 1 0 1 0 0 15068.dat
+1 10 20 -96 160 0 0 1 0 1 0 -1 0 0 15068.dat
+1 10 300 -96 180 0 0 -1 0 1 0 1 0 0 15068.dat
+1 10 80 -96 280 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 10 240 -96 300 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_41.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_42.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_43.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_44.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_45.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_46.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_47.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_48.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_49.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_50.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_51.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_52.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_53.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_54.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_55.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_56.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_57.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_58.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_59.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_60.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_61.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_62.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_63.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_64.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_65.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_66.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_67.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_68.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_69.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_70.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_71.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_72.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_73.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_74.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_75.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_76.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_77.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_78.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_79.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_80.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_81.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_82.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_83.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_84.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_85.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_86.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_87.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_88.ldr
+1 19 60 -128 60 1 0 0 0 1 0 0 0 1 15068.dat
+1 19 60 -128 260 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 19 100 -128 60 1 0 0 0 1 0 0 0 1 15068.dat
+1 19 100 -128 260 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 19 140 -128 60 1 0 0 0 1 0 0 0 1 15068.dat
+1 19 140 -128 260 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 19 180 -128 60 1 0 0 0 1 0 0 0 1 15068.dat
+1 19 180 -128 260 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 19 220 -128 60 1 0 0 0 1 0 0 0 1 15068.dat
+1 19 220 -128 260 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 19 260 -128 60 1 0 0 0 1 0 0 0 1 15068.dat
+1 19 260 -128 260 -1 0 0 0 1 0 0 0 -1 15068.dat
+1 19 40 -128 100 0 0 1 0 1 0 -1 0 0 15068.dat
+1 19 280 -128 100 0 0 -1 0 1 0 1 0 0 15068.dat
+1 19 40 -128 140 0 0 1 0 1 0 -1 0 0 15068.dat
+1 19 280 -128 140 0 0 -1 0 1 0 1 0 0 15068.dat
+1 19 40 -128 180 0 0 1 0 1 0 -1 0 0 15068.dat
+1 19 280 -128 180 0 0 -1 0 1 0 1 0 0 15068.dat
+1 19 40 -128 220 0 0 1 0 1 0 -1 0 0 15068.dat
+1 19 280 -128 220 0 0 -1 0 1 0 1 0 0 15068.dat
+1 15 90 -136 90 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 150 -136 110 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 210 -136 90 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 250 -136 110 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 110 -136 30 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 190 -136 30 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 90 -136 290 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 170 -136 290 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 230 -136 290 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 10 -136 130 1 0 0 0 1 0 0 0 1 98138.dat
+1 15 310 -136 210 1 0 0 0 1 0 0 0 1 98138.dat
+1 16 0 -10 30 0 1 0 -1 0 0 0 0 1 pickle_left_2.ldr
+1 16 0 -10 150 0 1 0 -1 0 0 0 0 1 pickle_left_5.ldr
+1 16 320 -130 30 0 -1 0 1 0 0 0 0 1 pickle_right_2.ldr
+1 16 320 -130 150 0 -1 0 1 0 0 0 0 1 pickle_right_5.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_89.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_90.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_91.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_92.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_93.ldr
+1 14 90 -176 170 1 0 0 0 1 0 0 0 1 3005.dat
+1 14 120 -176 170 1 0 0 0 1 0 0 0 1 11211.dat
+1 14 150 -176 170 1 0 0 0 1 0 0 0 1 3005.dat
+1 14 100 -200 170 1 0 0 0 1 0 0 0 1 11211.dat
+1 15 90 -190 152 1 0 0 0 0 -1 0 1 0 98138p07.dat
+1 14 140 -200 170 1 0 0 0 1 0 0 0 1 11211.dat
+1 15 130 -190 152 1 0 0 0 0 -1 0 1 0 98138p07.dat
+1 15 110 -166 152 1 0 0 0 0 -1 0 1 0 3070b.dat
+1 15 130 -166 152 1 0 0 0 0 -1 0 1 0 3070b.dat
+1 14 90 -208 170 1 0 0 0 1 0 0 0 1 3070b.dat
+1 191 90 -208 190 1 0 0 0 1 0 0 0 1 98138.dat
+1 14 110 -208 170 1 0 0 0 1 0 0 0 1 3070b.dat
+1 14 110 -208 190 1 0 0 0 1 0 0 0 1 3070b.dat
+1 14 130 -208 170 1 0 0 0 1 0 0 0 1 3070b.dat
+1 14 130 -208 190 1 0 0 0 1 0 0 0 1 3070b.dat
+1 14 150 -208 170 1 0 0 0 1 0 0 0 1 3070b.dat
+1 191 150 -208 190 1 0 0 0 1 0 0 0 1 98138.dat
+1 14 70 -152 190 1 0 0 0 1 0 0 0 1 3005.dat
+1 14 170 -152 190 1 0 0 0 1 0 0 0 1 3005.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_94.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_95.ldr
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 submodel_96.ldr
+1 29 190 -168 190 1 0 0 0 1 0 0 0 1 3005.dat
+1 29 250 -168 190 1 0 0 0 1 0 0 0 1 3005.dat
+1 29 220 -168 190 1 0 0 0 1 0 0 0 1 11211.dat
+1 5 220 -158 172 1 0 0 0 0 -1 0 1 0 3069b.dat
+1 29 220 -192 190 1 0 0 0 1 0 0 0 1 11211.dat
+1 29 220 -192 210 1 0 0 0 1 0 0 0 1 3004.dat
+1 29 220 -240 200 1 0 0 0 1 0 0 0 1 3942c.dat
+1 15 210 -182 172 1 0 0 0 0 -1 0 1 0 98138p07.dat
+1 15 230 -182 172 1 0 0 0 0 -1 0 1 0 98138p07.dat
+1 29 180 -176 210 1 0 0 0 1 0 0 0 1 3023.dat
+1 29 190 -200 210 0 0 1 0 1 0 -1 0 0 3040b.dat
+1 29 260 -176 210 1 0 0 0 1 0 0 0 1 3023.dat
+1 29 270 -200 210 0 0 -1 0 1 0 1 0 0 3040b.dat
+1 0 120 -104 130 1 0 0 0 1 0 0 0 1 3829c01.dat
+0 FILE submodel.ldr
+0 submodel
+0 Name: submodel
+1 28 20 -32 160 0 0 -1 0 1 0 1 0 0 3034.dat
+0 FILE submodel_2.ldr
+0 submodel_2
+0 Name: submodel_2
+1 19 160 -56 20 1 0 0 0 1 0 0 0 1 3007.dat
+0 FILE submodel_3.ldr
+0 submodel_3
+0 Name: submodel_3
+1 70 160 -80 20 1 0 0 0 1 0 0 0 1 3007.dat
+0 FILE submodel_4.ldr
+0 submodel_4
+0 Name: submodel_4
+1 14 20 -88 160 0 0 -1 0 1 0 1 0 0 3034.dat
+0 FILE submodel_5.ldr
+0 submodel_5
+0 Name: submodel_5
+1 2 160 -96 20 1 0 0 0 1 0 0 0 1 3034.dat
+0 FILE submodel_6.ldr
+0 submodel_6
+0 Name: submodel_6
+1 28 60 -32 160 0 0 -1 0 1 0 1 0 0 2445.dat
+0 FILE submodel_7.ldr
+0 submodel_7
+0 Name: submodel_7
+1 19 160 -40 60 1 0 0 0 1 0 0 0 1 2445.dat
+1 19 70 -48 60 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -48 60 1 0 0 0 1 0 0 0 1 3795.dat
+1 19 250 -48 60 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -56 60 1 0 0 0 1 0 0 0 1 2445.dat
+0 FILE submodel_8.ldr
+0 submodel_8
+0 Name: submodel_8
+1 70 160 -64 60 1 0 0 0 1 0 0 0 1 2445.dat
+1 70 70 -72 60 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -72 60 1 0 0 0 1 0 0 0 1 3795.dat
+1 70 250 -72 60 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -80 60 1 0 0 0 1 0 0 0 1 2445.dat
+0 FILE submodel_9.ldr
+0 submodel_9
+0 Name: submodel_9
+1 14 60 -88 160 0 0 -1 0 1 0 1 0 0 2445.dat
+0 FILE submodel_10.ldr
+0 submodel_10
+0 Name: submodel_10
+1 2 160 -96 60 1 0 0 0 1 0 0 0 1 2445.dat
+0 FILE submodel_11.ldr
+0 submodel_11
+0 Name: submodel_11
+1 28 100 -32 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_12.ldr
+0 submodel_12
+0 Name: submodel_12
+1 19 160 -40 100 1 0 0 0 1 0 0 0 1 4282.dat
+1 19 30 -48 100 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -48 100 1 0 0 0 1 0 0 0 1 3832.dat
+1 19 290 -48 100 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -56 100 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_13.ldr
+0 submodel_13
+0 Name: submodel_13
+1 70 160 -64 100 1 0 0 0 1 0 0 0 1 91988.dat
+1 70 50 -72 100 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -72 100 1 0 0 0 1 0 0 0 1 3034.dat
+1 70 270 -72 100 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -80 100 1 0 0 0 1 0 0 0 1 91988.dat
+0 FILE submodel_14.ldr
+0 submodel_14
+0 Name: submodel_14
+1 14 100 -88 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_15.ldr
+0 submodel_15
+0 Name: submodel_15
+1 2 160 -96 100 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_16.ldr
+0 submodel_16
+0 Name: submodel_16
+1 28 140 -32 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_17.ldr
+0 submodel_17
+0 Name: submodel_17
+1 19 160 -40 140 1 0 0 0 1 0 0 0 1 4282.dat
+1 19 30 -48 140 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -48 140 1 0 0 0 1 0 0 0 1 3832.dat
+1 19 290 -48 140 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -56 140 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_18.ldr
+0 submodel_18
+0 Name: submodel_18
+1 70 160 -64 140 1 0 0 0 1 0 0 0 1 4282.dat
+1 70 30 -72 140 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -72 140 1 0 0 0 1 0 0 0 1 3832.dat
+1 70 290 -72 140 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -80 140 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_19.ldr
+0 submodel_19
+0 Name: submodel_19
+1 14 140 -88 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_20.ldr
+0 submodel_20
+0 Name: submodel_20
+1 2 160 -96 140 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_21.ldr
+0 submodel_21
+0 Name: submodel_21
+1 28 180 -32 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_22.ldr
+0 submodel_22
+0 Name: submodel_22
+1 19 160 -40 180 1 0 0 0 1 0 0 0 1 4282.dat
+1 19 30 -48 180 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -48 180 1 0 0 0 1 0 0 0 1 3832.dat
+1 19 290 -48 180 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -56 180 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_23.ldr
+0 submodel_23
+0 Name: submodel_23
+1 70 160 -64 180 1 0 0 0 1 0 0 0 1 4282.dat
+1 70 30 -72 180 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -72 180 1 0 0 0 1 0 0 0 1 3832.dat
+1 70 290 -72 180 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -80 180 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_24.ldr
+0 submodel_24
+0 Name: submodel_24
+1 14 180 -88 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_25.ldr
+0 submodel_25
+0 Name: submodel_25
+1 2 160 -96 180 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_26.ldr
+0 submodel_26
+0 Name: submodel_26
+1 28 220 -32 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_27.ldr
+0 submodel_27
+0 Name: submodel_27
+1 19 160 -40 220 1 0 0 0 1 0 0 0 1 4282.dat
+1 19 30 -48 220 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -48 220 1 0 0 0 1 0 0 0 1 3832.dat
+1 19 290 -48 220 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -56 220 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_28.ldr
+0 submodel_28
+0 Name: submodel_28
+1 70 160 -64 220 1 0 0 0 1 0 0 0 1 91988.dat
+1 70 50 -72 220 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -72 220 1 0 0 0 1 0 0 0 1 3034.dat
+1 70 270 -72 220 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -80 220 1 0 0 0 1 0 0 0 1 91988.dat
+0 FILE submodel_29.ldr
+0 submodel_29
+0 Name: submodel_29
+1 14 220 -88 160 0 0 -1 0 1 0 1 0 0 4282.dat
+0 FILE submodel_30.ldr
+0 submodel_30
+0 Name: submodel_30
+1 2 160 -96 220 1 0 0 0 1 0 0 0 1 4282.dat
+0 FILE submodel_31.ldr
+0 submodel_31
+0 Name: submodel_31
+1 28 260 -32 160 0 0 -1 0 1 0 1 0 0 2445.dat
+0 FILE submodel_32.ldr
+0 submodel_32
+0 Name: submodel_32
+1 19 160 -40 260 1 0 0 0 1 0 0 0 1 2445.dat
+1 19 70 -48 260 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -48 260 1 0 0 0 1 0 0 0 1 3795.dat
+1 19 250 -48 260 1 0 0 0 1 0 0 0 1 3021.dat
+1 19 160 -56 260 1 0 0 0 1 0 0 0 1 2445.dat
+0 FILE submodel_33.ldr
+0 submodel_33
+0 Name: submodel_33
+1 70 160 -64 260 1 0 0 0 1 0 0 0 1 2445.dat
+1 70 70 -72 260 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -72 260 1 0 0 0 1 0 0 0 1 3795.dat
+1 70 250 -72 260 1 0 0 0 1 0 0 0 1 3021.dat
+1 70 160 -80 260 1 0 0 0 1 0 0 0 1 2445.dat
+0 FILE submodel_34.ldr
+0 submodel_34
+0 Name: submodel_34
+1 14 260 -88 160 0 0 -1 0 1 0 1 0 0 2445.dat
+0 FILE submodel_35.ldr
+0 submodel_35
+0 Name: submodel_35
+1 2 160 -96 260 1 0 0 0 1 0 0 0 1 2445.dat
+0 FILE submodel_36.ldr
+0 submodel_36
+0 Name: submodel_36
+1 28 300 -32 160 0 0 -1 0 1 0 1 0 0 3034.dat
+0 FILE submodel_37.ldr
+0 submodel_37
+0 Name: submodel_37
+1 19 160 -56 300 1 0 0 0 1 0 0 0 1 3007.dat
+0 FILE submodel_38.ldr
+0 submodel_38
+0 Name: submodel_38
+1 70 160 -80 300 1 0 0 0 1 0 0 0 1 3007.dat
+0 FILE submodel_39.ldr
+0 submodel_39
+0 Name: submodel_39
+1 14 300 -88 160 0 0 -1 0 1 0 1 0 0 3034.dat
+0 FILE submodel_40.ldr
+0 submodel_40
+0 Name: submodel_40
+1 2 160 -96 300 1 0 0 0 1 0 0 0 1 3034.dat
+0 FILE submodel_41.ldr
+0 submodel_41
+0 Name: submodel_41
+1 19 160 -120 10 1 0 0 0 1 0 0 0 1 3008.dat
+0 FILE submodel_42.ldr
+0 submodel_42
+0 Name: submodel_42
+1 19 160 -128 10 1 0 0 0 1 0 0 0 1 3460.dat
+0 FILE submodel_43.ldr
+0 submodel_43
+0 Name: submodel_43
+1 19 160 -120 30 1 0 0 0 1 0 0 0 1 3009.dat
+0 FILE submodel_44.ldr
+0 submodel_44
+0 Name: submodel_44
+1 19 160 -128 30 1 0 0 0 1 0 0 0 1 3460.dat
+0 FILE submodel_45.ldr
+0 submodel_45
+0 Name: submodel_45
+1 19 50 -120 50 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_46.ldr
+0 submodel_46
+0 Name: submodel_46
+1 19 160 -120 50 1 0 0 0 1 0 0 0 1 3009.dat
+0 FILE submodel_47.ldr
+0 submodel_47
+0 Name: submodel_47
+1 19 270 -120 50 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_48.ldr
+0 submodel_48
+0 Name: submodel_48
+1 19 160 -128 50 1 0 0 0 1 0 0 0 1 60479.dat
+0 FILE submodel_49.ldr
+0 submodel_49
+0 Name: submodel_49
+1 19 140 -104 70 1 0 0 0 1 0 0 0 1 3460.dat
+1 19 250 -104 70 1 0 0 0 1 0 0 0 1 3623.dat
+1 19 70 -112 70 1 0 0 0 1 0 0 0 1 3024.dat
+1 19 180 -112 70 1 0 0 0 1 0 0 0 1 4477.dat
+1 19 140 -120 70 1 0 0 0 1 0 0 0 1 3460.dat
+1 19 250 -120 70 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_50.ldr
+0 submodel_50
+0 Name: submodel_50
+1 19 160 -128 70 1 0 0 0 1 0 0 0 1 60479.dat
+0 FILE submodel_51.ldr
+0 submodel_51
+0 Name: submodel_51
+1 19 10 -120 90 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_52.ldr
+0 submodel_52
+0 Name: submodel_52
+1 19 140 -104 90 1 0 0 0 1 0 0 0 1 3460.dat
+1 19 250 -104 90 1 0 0 0 1 0 0 0 1 3623.dat
+1 19 70 -112 90 1 0 0 0 1 0 0 0 1 3024.dat
+1 19 180 -112 90 1 0 0 0 1 0 0 0 1 4477.dat
+1 19 140 -120 90 1 0 0 0 1 0 0 0 1 3460.dat
+1 19 250 -120 90 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_53.ldr
+0 submodel_53
+0 Name: submodel_53
+1 19 120 -128 90 1 0 0 0 1 0 0 0 1 60479.dat
+1 19 280 -128 90 1 0 0 0 1 0 0 0 1 3710.dat
+0 FILE submodel_54.ldr
+0 submodel_54
+0 Name: submodel_54
+1 19 160 -120 110 1 0 0 0 1 0 0 0 1 2465.dat
+0 FILE submodel_55.ldr
+0 submodel_55
+0 Name: submodel_55
+1 19 120 -128 110 1 0 0 0 1 0 0 0 1 60479.dat
+1 19 280 -128 110 1 0 0 0 1 0 0 0 1 3710.dat
+0 FILE submodel_56.ldr
+0 submodel_56
+0 Name: submodel_56
+1 19 30 -120 130 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_57.ldr
+0 submodel_57
+0 Name: submodel_57
+1 19 30 -128 130 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_58.ldr
+0 submodel_58
+0 Name: submodel_58
+1 19 290 -120 130 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_59.ldr
+0 submodel_59
+0 Name: submodel_59
+1 19 290 -128 130 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_60.ldr
+0 submodel_60
+0 Name: submodel_60
+1 19 50 -120 150 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_61.ldr
+0 submodel_61
+0 Name: submodel_61
+1 19 30 -128 150 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_62.ldr
+0 submodel_62
+0 Name: submodel_62
+1 19 290 -120 150 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_63.ldr
+0 submodel_63
+0 Name: submodel_63
+1 19 290 -128 150 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_64.ldr
+0 submodel_64
+0 Name: submodel_64
+1 19 50 -120 170 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_65.ldr
+0 submodel_65
+0 Name: submodel_65
+1 19 30 -128 170 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_66.ldr
+0 submodel_66
+0 Name: submodel_66
+1 19 270 -120 170 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_67.ldr
+0 submodel_67
+0 Name: submodel_67
+1 19 290 -128 170 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_68.ldr
+0 submodel_68
+0 Name: submodel_68
+1 19 30 -120 190 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_69.ldr
+0 submodel_69
+0 Name: submodel_69
+1 19 30 -128 190 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_70.ldr
+0 submodel_70
+0 Name: submodel_70
+1 19 270 -120 190 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_71.ldr
+0 submodel_71
+0 Name: submodel_71
+1 19 290 -128 190 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_72.ldr
+0 submodel_72
+0 Name: submodel_72
+1 19 30 -120 210 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_73.ldr
+0 submodel_73
+0 Name: submodel_73
+1 19 30 -128 210 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_74.ldr
+0 submodel_74
+0 Name: submodel_74
+1 19 290 -120 210 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_75.ldr
+0 submodel_75
+0 Name: submodel_75
+1 19 290 -128 210 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_76.ldr
+0 submodel_76
+0 Name: submodel_76
+1 19 30 -120 230 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_77.ldr
+0 submodel_77
+0 Name: submodel_77
+1 19 30 -128 230 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_78.ldr
+0 submodel_78
+0 Name: submodel_78
+1 19 290 -120 230 1 0 0 0 1 0 0 0 1 3622.dat
+0 FILE submodel_79.ldr
+0 submodel_79
+0 Name: submodel_79
+1 19 290 -128 230 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_80.ldr
+0 submodel_80
+0 Name: submodel_80
+1 19 160 -120 250 1 0 0 0 1 0 0 0 1 6112.dat
+0 FILE submodel_81.ldr
+0 submodel_81
+0 Name: submodel_81
+1 19 160 -128 250 1 0 0 0 1 0 0 0 1 60479.dat
+0 FILE submodel_82.ldr
+0 submodel_82
+0 Name: submodel_82
+1 19 50 -120 270 1 0 0 0 1 0 0 0 1 3005.dat
+0 FILE submodel_83.ldr
+0 submodel_83
+0 Name: submodel_83
+1 19 160 -104 270 1 0 0 0 1 0 0 0 1 3666.dat
+1 19 250 -104 270 1 0 0 0 1 0 0 0 1 3623.dat
+1 19 110 -112 270 1 0 0 0 1 0 0 0 1 3024.dat
+1 19 200 -112 270 1 0 0 0 1 0 0 0 1 3460.dat
+1 19 160 -120 270 1 0 0 0 1 0 0 0 1 3666.dat
+1 19 250 -120 270 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_84.ldr
+0 submodel_84
+0 Name: submodel_84
+1 19 160 -128 270 1 0 0 0 1 0 0 0 1 60479.dat
+0 FILE submodel_85.ldr
+0 submodel_85
+0 Name: submodel_85
+1 19 160 -120 290 1 0 0 0 1 0 0 0 1 3009.dat
+0 FILE submodel_86.ldr
+0 submodel_86
+0 Name: submodel_86
+1 19 160 -128 290 1 0 0 0 1 0 0 0 1 3460.dat
+0 FILE submodel_87.ldr
+0 submodel_87
+0 Name: submodel_87
+1 19 120 -104 310 1 0 0 0 1 0 0 0 1 3710.dat
+1 19 190 -104 310 1 0 0 0 1 0 0 0 1 3623.dat
+1 19 90 -112 310 1 0 0 0 1 0 0 0 1 3024.dat
+1 19 160 -112 310 1 0 0 0 1 0 0 0 1 3666.dat
+1 19 120 -120 310 1 0 0 0 1 0 0 0 1 3710.dat
+1 19 190 -120 310 1 0 0 0 1 0 0 0 1 3623.dat
+0 FILE submodel_88.ldr
+0 submodel_88
+0 Name: submodel_88
+1 19 160 -128 310 1 0 0 0 1 0 0 0 1 3460.dat
+0 FILE pickle_left_2.ldr
+0 pickle_left_2
+0 Name: pickle_left_2
+1 288 60 -8 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -16 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -24 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 288 60 -32 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 27 60 -40 60 1 0 0 0 1 0 0 0 1 60474.dat
+1 19 50 -48 30 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 90 -48 50 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 70 -48 90 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 30 -48 70 1 0 0 0 1 0 0 0 1 98138.dat
+0 FILE pickle_left_5.ldr
+0 pickle_left_5
+0 Name: pickle_left_5
+1 288 60 -8 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -16 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -24 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 288 60 -32 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 27 60 -40 60 1 0 0 0 1 0 0 0 1 60474.dat
+1 19 50 -48 30 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 90 -48 50 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 70 -48 90 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 30 -48 70 1 0 0 0 1 0 0 0 1 98138.dat
+0 FILE pickle_right_2.ldr
+0 pickle_right_2
+0 Name: pickle_right_2
+1 288 60 -8 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -16 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -24 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 288 60 -32 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 27 60 -40 60 1 0 0 0 1 0 0 0 1 60474.dat
+1 19 50 -48 30 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 90 -48 50 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 70 -48 90 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 30 -48 70 1 0 0 0 1 0 0 0 1 98138.dat
+0 FILE pickle_right_5.ldr
+0 pickle_right_5
+0 Name: pickle_right_5
+1 288 60 -8 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -16 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 2 60 -24 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 288 60 -32 60 1 0 0 0 1 0 0 0 1 11213.dat
+1 27 60 -40 60 1 0 0 0 1 0 0 0 1 60474.dat
+1 19 50 -48 30 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 90 -48 50 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 70 -48 90 1 0 0 0 1 0 0 0 1 98138.dat
+1 19 30 -48 70 1 0 0 0 1 0 0 0 1 98138.dat
+0 FILE submodel_89.ldr
+0 submodel_89
+0 Name: submodel_89
+1 70 120 -120 180 1 0 0 0 1 0 0 0 1 3001.dat
+0 FILE submodel_90.ldr
+0 submodel_90
+0 Name: submodel_90
+1 15 120 -128 180 1 0 0 0 1 0 0 0 1 3020.dat
+0 FILE submodel_91.ldr
+0 submodel_91
+0 Name: submodel_91
+1 14 120 -152 180 1 0 0 0 1 0 0 0 1 3001.dat
+0 FILE submodel_92.ldr
+0 submodel_92
+0 Name: submodel_92
+1 14 120 -160 190 1 0 0 0 1 0 0 0 1 3666.dat
+0 FILE submodel_93.ldr
+0 submodel_93
+0 Name: submodel_93
+1 14 120 -184 190 1 0 0 0 1 0 0 0 1 3010.dat
+1 14 90 -192 190 1 0 0 0 1 0 0 0 1 3024.dat
+1 14 130 -192 190 1 0 0 0 1 0 0 0 1 3623.dat
+1 14 120 -200 190 1 0 0 0 1 0 0 0 1 3710.dat
+0 FILE submodel_94.ldr
+0 submodel_94
+0 Name: submodel_94
+1 27 220 -120 200 1 0 0 0 1 0 0 0 1 3003.dat
+0 FILE submodel_95.ldr
+0 submodel_95
+0 Name: submodel_95
+1 29 220 -144 200 1 0 0 0 1 0 0 0 1 3001.dat
+0 FILE submodel_96.ldr
+0 submodel_96
+0 Name: submodel_96
+1 29 220 -168 210 1 0 0 0 1 0 0 0 1 3010.dat

@@ -1,0 +1,60 @@
+{
+  "task": "model-071",
+  "ok": true,
+  "parts": 179,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-071\\20261121-162019-a-pelican-riding-a-f790efdb",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "0defef8a8c1f6a28fd60a55a0479b32d06544c0549226fbe3ae8d2fce94f5939",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two bicycle wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "pelican bill is long",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide stability base",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 32.0,
+        "depth": 16.0,
+        "height": 21.833333333333332
+      },
+      "brick_count": 179,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "task": "model-067",
+  "ok": true,
+  "parts": 310,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-067\\20261121-162004-a-twisting-gray-tornado-b0086149",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "b07d2e776baf7dfe2fcb6842b7901fb8a029e209d37c05417dfa2e62c49b602f",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "three sharks",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "tall widening funnel",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "broad storm cap",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "sharks at three distinct heights",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "three different shark tilts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide load-bearing water base",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 26.945164639229795,
+        "depth": 25.27869263903144,
+        "height": 24.5
+      },
+      "brick_count": 310,
+      "stdout": ""
+    }
+  }
+}

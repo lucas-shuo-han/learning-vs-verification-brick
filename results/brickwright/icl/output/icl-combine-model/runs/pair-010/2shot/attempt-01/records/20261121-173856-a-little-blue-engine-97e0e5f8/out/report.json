@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "source_sha256": "461bcd3f1e9d891fff676153d6eb2a7cacb9397b6e7ac840087eab6408c1a4fe",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "engine has blue body, red frame and black chimney",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two gray minecarts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four-legged square green creature",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cargo: cube, toy blocks and teddy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "engine and carts in one straight line on the track",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixed decorative wheels underneath every vehicle",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "blocky grass patch beside the track",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 24.0,
+    "height": 6.666666666666666
+  },
+  "brick_count": 179,
+  "stdout": ""
+}

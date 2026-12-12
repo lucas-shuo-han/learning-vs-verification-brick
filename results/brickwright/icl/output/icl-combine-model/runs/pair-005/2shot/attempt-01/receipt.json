@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-005",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-005\\2shot\\attempt-01\\records\\20261121-172048-a-whimsical-open-cockpit-9d880038",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 37,
+    "responses": 37,
+    "assets": 57,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 37,
+  "validations": 10,
+  "usage": {
+    "prompt_tokens": 5028428,
+    "completion_tokens": 141404,
+    "total_tokens": 5169832,
+    "cost_usd": 0.207705,
+    "known_cost_usd": 0.207705,
+    "prompt_tokens_details": {
+      "cached_tokens": 5001728
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 121719,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 884.21,
+    "llm": 797.851,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 10.278,
+      "write_build": 0.087,
+      "validate": 18.064,
+      "multi_edit_build": 0.135,
+      "edit_build": 0.075,
+      "render": 47.031,
+      "finalize": 6.908
+    },
+    "other": 3.778
+  },
+  "semantic_review": "not_reviewed"
+}

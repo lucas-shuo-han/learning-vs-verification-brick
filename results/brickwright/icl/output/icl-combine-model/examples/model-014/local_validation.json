@@ -1,0 +1,65 @@
+{
+  "task": "model-014",
+  "ok": true,
+  "parts": 164,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-014\\20261121-161812-a-small-red-sailboat-dea865ca",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "fe2efd5a553656c77dd0334f99316fea4e89d7e773c48beaa2144b6eae02cf70",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two yellow horns",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "White sail above the boy",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Conductor carries a baton",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Broad stable hull",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 12.0,
+        "depth": 20.0,
+        "height": 18.166666666666668
+      },
+      "brick_count": 164,
+      "stdout": ""
+    }
+  }
+}

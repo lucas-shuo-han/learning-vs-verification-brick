@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there an office?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a spy?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a cable?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a hatch?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a ceiling?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a floor?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a computer terminal?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a man?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a doorway?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a woman?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Is there a desk?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "entity",
+      "question": "Are there filing cabinets?",
+      "dependencies": []
+    },
+    {
+      "key": "q13",
+      "type": "entity",
+      "question": "Is there a front side?",
+      "dependencies": []
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the spy clad in black?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the cable thin?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the hatch open?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the ceiling absurdly low?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "relation",
+      "question": "Is the ceiling in the office?",
+      "dependencies": [
+        "q5",
+        "q1"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the floor white?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the floor tiled?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "relation",
+      "question": "Is the spy hanging on the cable?",
+      "dependencies": [
+        "q2",
+        "q3"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the spy facedown?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "relation",
+      "question": "Is the spy hanging through the hatch?",
+      "dependencies": [
+        "q2",
+        "q4"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "relation",
+      "question": "Does the hatch open into the office?",
+      "dependencies": [
+        "q4",
+        "q1"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "relation",
+      "question": "Is the spy in the office?",
+      "dependencies": [
+        "q2",
+        "q1"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Does the spy's body stretch horizontally?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Is the spy's body just above the floor?",
+      "dependencies": [
+        "q2",
+        "q6"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Is the spy's body directed toward the computer terminal?",
+      "dependencies": [
+        "q2",
+        "q7"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the man bending double?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Is the man in the doorway?",
+      "dependencies": [
+        "q8",
+        "q9"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "attribute",
+      "question": "Is the woman hunched?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the woman behind the desk?",
+      "dependencies": [
+        "q10",
+        "q11"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Are the filing cabinets almost touching the ceiling?",
+      "dependencies": [
+        "q12",
+        "q5"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "attribute",
+      "question": "Is the front side open?",
+      "dependencies": [
+        "q13"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Does the open front side reveal the office?",
+      "dependencies": [
+        "q13",
+        "q1",
+        "q34"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "attribute",
+      "question": "Are there multiple filing cabinets?",
+      "dependencies": [
+        "q12"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "attribute",
+      "question": "Is there exactly one spy?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "attribute",
+      "question": "Is there exactly one man?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "attribute",
+      "question": "Is there exactly one woman?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q40",
+      "type": "attribute",
+      "question": "Is there exactly one computer terminal?",
+      "dependencies": [
+        "q7"
+      ]
+    }
+  ]
+}

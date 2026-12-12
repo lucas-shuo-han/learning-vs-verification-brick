@@ -1,0 +1,108 @@
+{
+  "id": "20261121-172048-a-small-yellow-turtle-c9c57f7c",
+  "created": "2026-11-21T17:20:48-08:00",
+  "status": "valid",
+  "validated_source_sha256": "59e5609e5c568d638106147e23de48fcf99dd93928f16fbd2c0043b1224ddc92",
+  "exported_source_sha256": "59e5609e5c568d638106147e23de48fcf99dd93928f16fbd2c0043b1224ddc92",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A small yellow turtle wizard wearing blue robes, a pointed blue hat, and thick round glasses sits astride a wooden broom beside a large crystal ball on an ornate stand. One hand grips the broom and the other points a golden wand with a red gem toward the ball. The broom's broad straw tail extends behind him, with discreet support beneath it.\nRefer to and use BOTH preceding examples: example A (model-035) and example B (model-039). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 72,
+  "validations": 12,
+  "validation_failures": {
+    "build_errors": {},
+    "failing_checks": {
+      "no_collisions": 4,
+      "connected": 3,
+      "no_floating": 2
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 2,
+    "explore": 20,
+    "write_build": 6,
+    "render": 19,
+    "edit_build": 6,
+    "validate": 12,
+    "multi_edit_build": 6,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1339.881,
+    "llm": 1185.826,
+    "tools": {
+      "read_build": 0.008,
+      "explore": 21.79,
+      "write_build": 0.17,
+      "render": 103.102,
+      "edit_build": 0.135,
+      "validate": 18.577,
+      "multi_edit_build": 0.17,
+      "finalize": 6.241
+    },
+    "other": 3.862
+  },
+  "usage": {
+    "prompt_tokens": 10797108,
+    "completion_tokens": 187095,
+    "total_tokens": 10984203,
+    "cost_usd": 0.302144,
+    "known_cost_usd": 0.302144,
+    "prompt_tokens_details": {
+      "cached_tokens": 10753408
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 161623,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

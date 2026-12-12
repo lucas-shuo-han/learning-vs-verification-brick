@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "source_sha256": "66b8332ef1fcd13d6767faac5d48accdfaa6e031a815dff3649c7ec87eb0a9a1",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "single black wheel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wheel touches the base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "clear brace ties base to frame",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bright green frog on the base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pedals straddle the wheel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feet rest on the pedals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wings extended for balance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "long orange beak",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 12.0,
+    "depth": 11.0,
+    "height": 10.814166666666667
+  },
+  "brick_count": 47,
+  "stdout": ""
+}

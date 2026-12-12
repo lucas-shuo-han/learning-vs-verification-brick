@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "source_sha256": "a1ff64301a7d6638315eaa58f1f7d499c98bd7dbd97304858864a42ea31b7ced",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one computer terminal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spy and workers present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spy stretched horizontally",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spy just above the floor",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cable rises into ceiling hatch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cabinet nearly touches ceiling",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "terminal beyond spy's head",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tiled floor",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "open front reveals the room",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 16.17488165312425,
+    "height": 5.333333333333333
+  },
+  "brick_count": 145,
+  "stdout": ""
+}

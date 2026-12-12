@@ -1,0 +1,60 @@
+{
+  "task": "model-070",
+  "ok": true,
+  "parts": 349,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-070\\20261121-162014-a-blue-dolphin-leaps-fd48791a",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "62833d492acb760c5b192f8343525762328ad2b0ca5e3dc3751f359dff37b22d",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Six rainbow colours",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Dolphin features",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Broad stable sea base",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 32.0,
+        "depth": 16.0,
+        "height": 17.166666666666668
+      },
+      "brick_count": 349,
+      "stdout": ""
+    }
+  }
+}

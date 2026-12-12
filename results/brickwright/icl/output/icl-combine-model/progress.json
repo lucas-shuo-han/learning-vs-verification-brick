@@ -1,0 +1,2055 @@
+{
+  "completed": 40,
+  "total": 40,
+  "accepted": 37,
+  "known_cost_usd": 12.112788,
+  "conditions": {
+    "0shot": {
+      "denominator": 20,
+      "completed": 20,
+      "accepted": 17
+    },
+    "2shot": {
+      "denominator": 20,
+      "completed": 20,
+      "accepted": 20
+    }
+  },
+  "results": [
+    {
+      "pair_id": "pair-001",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-001\\0shot\\attempt-01\\records\\20261121-162342-a-squat-knight-in-5346957b",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 101,
+        "responses": 101,
+        "assets": 141,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 101,
+      "validations": 24,
+      "usage": {
+        "prompt_tokens": 20292993,
+        "completion_tokens": 275505,
+        "total_tokens": 20568498,
+        "cost_usd": 0.472046,
+        "known_cost_usd": 0.472046,
+        "prompt_tokens_details": {
+          "cached_tokens": 20226048
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 231388,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1628.904,
+        "llm": 1514.307,
+        "tools": {
+          "read_build": 0.005,
+          "explore": 40.175,
+          "write_build": 0.143,
+          "edit_build": 0.147,
+          "validate": 29.339,
+          "multi_edit_build": 0.198,
+          "render": 37.78,
+          "finalize": 3.716
+        },
+        "other": 3.094
+      },
+      "semantic_review": "not_reviewed",
+      "max_turns": 200
+    },
+    {
+      "pair_id": "pair-001",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-001\\2shot\\attempt-01\\records\\20261121-165052-a-squat-knight-in-d4e7c8c9",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 163,
+        "responses": 163,
+        "assets": 1056,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 163,
+      "validations": 26,
+      "usage": {
+        "prompt_tokens": 31572176,
+        "completion_tokens": 215061,
+        "total_tokens": 31787237,
+        "cost_usd": 0.475377,
+        "known_cost_usd": 0.475377,
+        "prompt_tokens_details": {
+          "cached_tokens": 31477376
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 166510,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1798.534,
+        "llm": 1567.779,
+        "tools": {
+          "read_build": 0.008,
+          "explore": 88.653,
+          "write_build": 0.013,
+          "validate": 43.276,
+          "multi_edit_build": 0.282,
+          "render": 85.643,
+          "edit_build": 0.18,
+          "finalize": 8.87
+        },
+        "other": 3.83
+      },
+      "semantic_review": "not_reviewed",
+      "max_turns": 200
+    },
+    {
+      "pair_id": "pair-002",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-002\\0shot\\attempt-01\\records\\20261121-195316-a-round-blue-penguin-edb5c08e",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 71,
+        "responses": 71,
+        "assets": 441,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 71,
+      "validations": 10,
+      "usage": {
+        "prompt_tokens": 13213877,
+        "completion_tokens": 228437,
+        "total_tokens": 13442314,
+        "cost_usd": 0.373406,
+        "known_cost_usd": 0.373406,
+        "prompt_tokens_details": {
+          "cached_tokens": 13145856
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 199420,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 3388.496,
+        "llm": 1430.384,
+        "tools": {
+          "read_build": 0.017,
+          "explore": 50.133,
+          "write_build": 0.178,
+          "render": 1750.199,
+          "validate": 13.943,
+          "multi_edit_build": 0.161,
+          "finalize": 138.116
+        },
+        "other": 5.365
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-002",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-002\\2shot\\attempt-01\\records\\20261121-172048-a-round-blue-penguin-8488e5a9",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 46,
+        "responses": 46,
+        "assets": 148,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 46,
+      "validations": 9,
+      "usage": {
+        "prompt_tokens": 6309024,
+        "completion_tokens": 152251,
+        "total_tokens": 6461275,
+        "cost_usd": 0.231139,
+        "known_cost_usd": 0.231139,
+        "prompt_tokens_details": {
+          "cached_tokens": 6273024
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 137186,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1016.318,
+        "llm": 901.943,
+        "tools": {
+          "explore": 15.218,
+          "write_build": 0.024,
+          "validate": 13.783,
+          "multi_edit_build": 0.177,
+          "render": 73.93,
+          "edit_build": 0.056,
+          "read_build": 0.006,
+          "finalize": 7.39
+        },
+        "other": 3.791
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-003",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-003\\0shot\\attempt-01\\records\\20261121-195316-a-white-duck-knight-41ea1efe",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 80,
+        "responses": 80,
+        "assets": 474,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 80,
+      "validations": 21,
+      "usage": {
+        "prompt_tokens": 17434347,
+        "completion_tokens": 221139,
+        "total_tokens": 17655486,
+        "cost_usd": 0.387014,
+        "known_cost_usd": 0.387014,
+        "prompt_tokens_details": {
+          "cached_tokens": 17376384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 197387,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 4229.609,
+        "llm": 1497.044,
+        "tools": {
+          "read_build": 0.035,
+          "explore": 17.912,
+          "write_build": 0.057,
+          "validate": 31.153,
+          "multi_edit_build": 0.256,
+          "render": 2646.445,
+          "edit_build": 0.313,
+          "finalize": 30.955
+        },
+        "other": 5.439
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-003",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-003\\2shot\\attempt-01\\records\\20261121-172048-a-white-duck-knight-dc162df0",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 65,
+        "responses": 65,
+        "assets": 91,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 65,
+      "validations": 20,
+      "usage": {
+        "prompt_tokens": 10647060,
+        "completion_tokens": 164009,
+        "total_tokens": 10811069,
+        "cost_usd": 0.272214,
+        "known_cost_usd": 0.272214,
+        "prompt_tokens_details": {
+          "cached_tokens": 10607872
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 152318,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1085.633,
+        "llm": 995.35,
+        "tools": {
+          "read_build": 0.003,
+          "explore": 11.983,
+          "write_build": 0.014,
+          "validate": 25.109,
+          "edit_build": 0.427,
+          "multi_edit_build": 0.163,
+          "render": 42.411,
+          "finalize": 6.286
+        },
+        "other": 3.887
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-004",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-004\\0shot\\attempt-01\\records\\20261121-195316-a-small-yellow-turtle-83ae7ebd",
+      "finalized": false,
+      "accepted": false,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 100,
+        "responses": 100,
+        "assets": 267,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "max_turns",
+      "turns": 100,
+      "validations": 25,
+      "usage": {
+        "prompt_tokens": 23462019,
+        "completion_tokens": 258991,
+        "total_tokens": 23721010,
+        "cost_usd": 0.480727,
+        "known_cost_usd": 0.480727,
+        "prompt_tokens_details": {
+          "cached_tokens": 23362816
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 230731,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 4034.353,
+        "llm": 1609.803,
+        "tools": {
+          "read_build": 0.021,
+          "explore": 37.96,
+          "write_build": 0.07,
+          "validate": 41.506,
+          "edit_build": 0.421,
+          "multi_edit_build": 0.525,
+          "render": 2338.457
+        },
+        "other": 5.59
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-004",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-004\\2shot\\attempt-01\\records\\20261121-172048-a-small-yellow-turtle-c9c57f7c",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 72,
+        "responses": 72,
+        "assets": 382,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 72,
+      "validations": 12,
+      "usage": {
+        "prompt_tokens": 10797108,
+        "completion_tokens": 187095,
+        "total_tokens": 10984203,
+        "cost_usd": 0.302144,
+        "known_cost_usd": 0.302144,
+        "prompt_tokens_details": {
+          "cached_tokens": 10753408
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 161623,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1339.881,
+        "llm": 1185.826,
+        "tools": {
+          "read_build": 0.008,
+          "explore": 21.79,
+          "write_build": 0.17,
+          "render": 103.102,
+          "edit_build": 0.135,
+          "validate": 18.577,
+          "multi_edit_build": 0.17,
+          "finalize": 6.241
+        },
+        "other": 3.862
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-005",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-005\\0shot\\attempt-01\\records\\20261121-195316-a-whimsical-open-cockpit-f149a18b",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 72,
+        "responses": 72,
+        "assets": 459,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 72,
+      "validations": 10,
+      "usage": {
+        "prompt_tokens": 9316456,
+        "completion_tokens": 149948,
+        "total_tokens": 9466404,
+        "cost_usd": 0.249866,
+        "known_cost_usd": 0.249866,
+        "prompt_tokens_details": {
+          "cached_tokens": 9268736
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 132735,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 4332.762,
+        "llm": 1050.964,
+        "tools": {
+          "read_build": 0.013,
+          "explore": 31.21,
+          "write_build": 0.096,
+          "render": 3187.265,
+          "validate": 16.089,
+          "multi_edit_build": 0.06,
+          "edit_build": 0.204,
+          "finalize": 41.485
+        },
+        "other": 5.376
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-005",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-005\\2shot\\attempt-01\\records\\20261121-172048-a-whimsical-open-cockpit-9d880038",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 37,
+        "responses": 37,
+        "assets": 57,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 37,
+      "validations": 10,
+      "usage": {
+        "prompt_tokens": 5028428,
+        "completion_tokens": 141404,
+        "total_tokens": 5169832,
+        "cost_usd": 0.207705,
+        "known_cost_usd": 0.207705,
+        "prompt_tokens_details": {
+          "cached_tokens": 5001728
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 121719,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 884.21,
+        "llm": 797.851,
+        "tools": {
+          "read_build": 0.003,
+          "explore": 10.278,
+          "write_build": 0.087,
+          "validate": 18.064,
+          "multi_edit_build": 0.135,
+          "edit_build": 0.075,
+          "render": 47.031,
+          "finalize": 6.908
+        },
+        "other": 3.778
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-006",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-006\\0shot\\attempt-01\\records\\20261121-195316-a-bright-yellow-delivery-71aaef31",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 57,
+        "responses": 57,
+        "assets": 147,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 57,
+      "validations": 13,
+      "usage": {
+        "prompt_tokens": 8970003,
+        "completion_tokens": 158581,
+        "total_tokens": 9128584,
+        "cost_usd": 0.257106,
+        "known_cost_usd": 0.257106,
+        "prompt_tokens_details": {
+          "cached_tokens": 8925824
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 141663,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1820.556,
+        "llm": 997.124,
+        "tools": {
+          "read_build": 0.015,
+          "explore": 22.395,
+          "write_build": 0.037,
+          "edit_build": 0.119,
+          "validate": 18.034,
+          "multi_edit_build": 0.166,
+          "render": 740.767,
+          "finalize": 36.657
+        },
+        "other": 5.242
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-006",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-006\\2shot\\attempt-01\\records\\20261121-172048-a-bright-yellow-delivery-641c98c9",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 50,
+        "responses": 50,
+        "assets": 130,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 50,
+      "validations": 9,
+      "usage": {
+        "prompt_tokens": 7173425,
+        "completion_tokens": 141554,
+        "total_tokens": 7314979,
+        "cost_usd": 0.223871,
+        "known_cost_usd": 0.223871,
+        "prompt_tokens_details": {
+          "cached_tokens": 7136128
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 123295,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1033.973,
+        "llm": 919.742,
+        "tools": {
+          "explore": 26.113,
+          "write_build": 0.018,
+          "edit_build": 0.117,
+          "validate": 11.902,
+          "multi_edit_build": 0.112,
+          "render": 66.744,
+          "read_build": 0.022,
+          "finalize": 5.398
+        },
+        "other": 3.805
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-007",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-007\\0shot\\attempt-01\\records\\20261121-202339-a-slender-red-dragon-5987c8cc",
+      "finalized": false,
+      "accepted": false,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 100,
+        "responses": 100,
+        "assets": 226,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "max_turns",
+      "turns": 100,
+      "validations": 11,
+      "usage": {
+        "prompt_tokens": 19833538,
+        "completion_tokens": 252625,
+        "total_tokens": 20086163,
+        "cost_usd": 0.446443,
+        "known_cost_usd": 0.446443,
+        "prompt_tokens_details": {
+          "cached_tokens": 19750912
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 213233,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 4136.265,
+        "llm": 1826.747,
+        "tools": {
+          "read_build": 0.003,
+          "explore": 76.931,
+          "write_build": 0.118,
+          "validate": 15.134,
+          "multi_edit_build": 0.255,
+          "render": 2212.925
+        },
+        "other": 4.152
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-007",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-007\\2shot\\attempt-02\\records\\20261122-172052-a-slender-red-dragon-a579c52c",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 97,
+        "responses": 97,
+        "assets": 32,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 97,
+      "validations": 8,
+      "usage": {
+        "prompt_tokens": 14215893,
+        "completion_tokens": 168879,
+        "total_tokens": 14384772,
+        "cost_usd": 0.306189,
+        "known_cost_usd": 0.306189,
+        "prompt_tokens_details": {
+          "cached_tokens": 14153856
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 118098,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1056.454,
+        "llm": 922.439,
+        "tools": {
+          "read_build": 0.003,
+          "explore": 79.687,
+          "write_build": 0.015,
+          "validate": 10.827,
+          "edit_build": 0.122,
+          "render": 35.296,
+          "finalize": 4.068
+        },
+        "other": 3.997
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-008",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-008\\0shot\\attempt-01\\records\\20261121-204947-a-squat-green-frog-d44ac3fa",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 89,
+        "responses": 89,
+        "assets": 717,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 89,
+      "validations": 25,
+      "usage": {
+        "prompt_tokens": 18508099,
+        "completion_tokens": 225581,
+        "total_tokens": 18733680,
+        "cost_usd": 0.395351,
+        "known_cost_usd": 0.395351,
+        "prompt_tokens_details": {
+          "cached_tokens": 18461824
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 203245,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 5038.02,
+        "llm": 1956.269,
+        "tools": {
+          "read_build": 0.01,
+          "explore": 18.416,
+          "write_build": 0.168,
+          "validate": 35.531,
+          "multi_edit_build": 0.342,
+          "edit_build": 0.223,
+          "render": 2934.463,
+          "finalize": 89.079
+        },
+        "other": 3.519
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-008",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-008\\2shot\\attempt-01\\records\\20261121-173746-a-squat-green-frog-124f56f6",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 79,
+        "responses": 79,
+        "assets": 529,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 79,
+      "validations": 21,
+      "usage": {
+        "prompt_tokens": 11909626,
+        "completion_tokens": 154975,
+        "total_tokens": 12064601,
+        "cost_usd": 0.269318,
+        "known_cost_usd": 0.269318,
+        "prompt_tokens_details": {
+          "cached_tokens": 11869184
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 130557,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1485.996,
+        "llm": 1111.58,
+        "tools": {
+          "read_build": 0.013,
+          "explore": 14.137,
+          "write_build": 0.073,
+          "validate": 29.361,
+          "edit_build": 0.11,
+          "multi_edit_build": 0.292,
+          "render": 315.488,
+          "finalize": 10.956
+        },
+        "other": 3.986
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-009",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-009\\0shot\\attempt-01\\records\\20261121-210033-a-red-steam-locomotive-3aab4830",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 68,
+        "responses": 68,
+        "assets": 479,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 68,
+      "validations": 16,
+      "usage": {
+        "prompt_tokens": 9718380,
+        "completion_tokens": 155375,
+        "total_tokens": 9873755,
+        "cost_usd": 0.254539,
+        "known_cost_usd": 0.254539,
+        "prompt_tokens_details": {
+          "cached_tokens": 9685120
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 129853,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 3664.823,
+        "llm": 1250.729,
+        "tools": {
+          "read_build": 0.024,
+          "explore": 17.045,
+          "write_build": 0.081,
+          "validate": 26.087,
+          "multi_edit_build": 0.767,
+          "edit_build": 0.169,
+          "render": 2338.352,
+          "finalize": 28.062
+        },
+        "other": 3.507
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-009",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-009\\2shot\\attempt-01\\records\\20261121-173804-a-red-steam-locomotive-1a751cb0",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 58,
+        "responses": 58,
+        "assets": 326,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 58,
+      "validations": 12,
+      "usage": {
+        "prompt_tokens": 7406251,
+        "completion_tokens": 123834,
+        "total_tokens": 7530085,
+        "cost_usd": 0.202685,
+        "known_cost_usd": 0.202685,
+        "prompt_tokens_details": {
+          "cached_tokens": 7373440
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 109952,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1020.906,
+        "llm": 865.503,
+        "tools": {
+          "read_build": 0.008,
+          "explore": 10.207,
+          "write_build": 0.027,
+          "validate": 16.743,
+          "edit_build": 0.157,
+          "multi_edit_build": 0.22,
+          "render": 117.772,
+          "finalize": 5.049
+        },
+        "other": 5.22
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-010",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-010\\0shot\\attempt-01\\records\\20261121-210348-a-little-blue-engine-4046253f",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 96,
+        "responses": 96,
+        "assets": 378,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 96,
+      "validations": 15,
+      "usage": {
+        "prompt_tokens": 15276780,
+        "completion_tokens": 180241,
+        "total_tokens": 15457021,
+        "cost_usd": 0.325029,
+        "known_cost_usd": 0.325029,
+        "prompt_tokens_details": {
+          "cached_tokens": 15218688
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 152113,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 3932.574,
+        "llm": 1536.881,
+        "tools": {
+          "explore": 59.89,
+          "write_build": 0.066,
+          "validate": 25.603,
+          "edit_build": 0.122,
+          "multi_edit_build": 0.158,
+          "render": 2184.168,
+          "read_build": 0.003,
+          "finalize": 121.814
+        },
+        "other": 3.869
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-010",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-010\\2shot\\attempt-01\\records\\20261121-173856-a-little-blue-engine-97e0e5f8",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 24,
+        "responses": 24,
+        "assets": 46,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 24,
+      "validations": 5,
+      "usage": {
+        "prompt_tokens": 2508405,
+        "completion_tokens": 100116,
+        "total_tokens": 2608521,
+        "cost_usd": 0.141546,
+        "known_cost_usd": 0.141546,
+        "prompt_tokens_details": {
+          "cached_tokens": 2486784
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 91235,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 744.821,
+        "llm": 663.918,
+        "tools": {
+          "read_build": 0.011,
+          "explore": 6.424,
+          "write_build": 0.016,
+          "validate": 6.513,
+          "multi_edit_build": 0.054,
+          "render": 59.703,
+          "edit_build": 0.021,
+          "finalize": 4.899
+        },
+        "other": 3.262
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-011",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-011\\0shot\\attempt-01\\records\\20261121-210531-a-tiny-red-locomotive-c72d1633",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 80,
+        "responses": 80,
+        "assets": 320,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 80,
+      "validations": 8,
+      "usage": {
+        "prompt_tokens": 11607196,
+        "completion_tokens": 167549,
+        "total_tokens": 11774745,
+        "cost_usd": 0.285048,
+        "known_cost_usd": 0.285048,
+        "prompt_tokens_details": {
+          "cached_tokens": 11558400
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 146817,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 3704.835,
+        "llm": 1380.181,
+        "tools": {
+          "read_build": 0.008,
+          "explore": 47.684,
+          "write_build": 0.128,
+          "render": 2132.512,
+          "validate": 12.33,
+          "edit_build": 0.178,
+          "multi_edit_build": 0.093,
+          "finalize": 127.764
+        },
+        "other": 3.957
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-011",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-011\\2shot\\attempt-02\\records\\20261122-172052-a-tiny-red-locomotive-edc58727",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 69,
+        "responses": 69,
+        "assets": 223,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 69,
+      "validations": 12,
+      "usage": {
+        "prompt_tokens": 14885286,
+        "completion_tokens": 233686,
+        "total_tokens": 15118972,
+        "cost_usd": 0.382729,
+        "known_cost_usd": 0.382729,
+        "prompt_tokens_details": {
+          "cached_tokens": 14841088
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 210942,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1364.528,
+        "llm": 1263.931,
+        "tools": {
+          "read_build": 0.01,
+          "explore": 29.266,
+          "write_build": 0.036,
+          "validate": 15.693,
+          "edit_build": 0.097,
+          "multi_edit_build": 0.107,
+          "render": 47.539,
+          "finalize": 3.898
+        },
+        "other": 3.951
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-012",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-012\\0shot\\attempt-01\\records\\20261121-213237-a-chunky-toy-locomotive-a87e87c2",
+      "finalized": false,
+      "accepted": false,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 100,
+        "responses": 100,
+        "assets": 177,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "max_turns",
+      "turns": 100,
+      "validations": 16,
+      "usage": {
+        "prompt_tokens": 12782584,
+        "completion_tokens": 147634,
+        "total_tokens": 12930218,
+        "cost_usd": 0.273272,
+        "known_cost_usd": 0.273272,
+        "prompt_tokens_details": {
+          "cached_tokens": 12716544
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 125328,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 2742.77,
+        "llm": 1218.378,
+        "tools": {
+          "read_build": 0.015,
+          "explore": 58.577,
+          "explain": 0.002,
+          "write_build": 0.052,
+          "validate": 25.596,
+          "edit_build": 0.168,
+          "multi_edit_build": 0.167,
+          "render": 1435.921
+        },
+        "other": 3.894
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-012",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-012\\2shot\\attempt-01\\records\\20261121-175122-a-chunky-toy-locomotive-d1e1ac75",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 43,
+        "responses": 43,
+        "assets": 89,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 43,
+      "validations": 7,
+      "usage": {
+        "prompt_tokens": 5471676,
+        "completion_tokens": 128195,
+        "total_tokens": 5599871,
+        "cost_usd": 0.196165,
+        "known_cost_usd": 0.196165,
+        "prompt_tokens_details": {
+          "cached_tokens": 5439360
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 110787,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 2023.526,
+        "llm": 896.713,
+        "tools": {
+          "read_build": 0.006,
+          "explore": 22.243,
+          "write_build": 0.056,
+          "validate": 10.606,
+          "multi_edit_build": 0.016,
+          "render": 924.266,
+          "edit_build": 0.082,
+          "finalize": 166.032
+        },
+        "other": 3.506
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-013",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-013\\0shot\\attempt-01\\records\\20261121-220140-a-tiny-underground-home-1b9437dc",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 64,
+        "responses": 64,
+        "assets": 341,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 64,
+      "validations": 14,
+      "usage": {
+        "prompt_tokens": 11063742,
+        "completion_tokens": 173062,
+        "total_tokens": 11236804,
+        "cost_usd": 0.287811,
+        "known_cost_usd": 0.287811,
+        "prompt_tokens_details": {
+          "cached_tokens": 11016960
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 152824,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 4464.306,
+        "llm": 1382.404,
+        "tools": {
+          "read_build": 0.014,
+          "explore": 19.317,
+          "write_build": 0.049,
+          "validate": 24.509,
+          "edit_build": 0.112,
+          "multi_edit_build": 0.216,
+          "render": 3023.698,
+          "finalize": 10.023
+        },
+        "other": 3.964
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-013",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-013\\2shot\\attempt-02\\records\\20261122-172052-a-tiny-underground-home-3554b75d",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 36,
+        "responses": 36,
+        "assets": 128,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 36,
+      "validations": 6,
+      "usage": {
+        "prompt_tokens": 5278425,
+        "completion_tokens": 155248,
+        "total_tokens": 5433673,
+        "cost_usd": 0.224392,
+        "known_cost_usd": 0.224392,
+        "prompt_tokens_details": {
+          "cached_tokens": 5256576
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 142668,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 912.271,
+        "llm": 829.83,
+        "tools": {
+          "read_build": 0.005,
+          "explore": 10.407,
+          "write_build": 0.031,
+          "validate": 9.939,
+          "multi_edit_build": 0.07,
+          "render": 52.089,
+          "edit_build": 0.017,
+          "finalize": 6.005
+        },
+        "other": 3.878
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-014",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-014\\0shot\\attempt-01\\records\\20261121-220718-a-tiny-doughnut-shop-d744b2c2",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 66,
+        "responses": 66,
+        "assets": 271,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 66,
+      "validations": 8,
+      "usage": {
+        "prompt_tokens": 11934581,
+        "completion_tokens": 208983,
+        "total_tokens": 12143564,
+        "cost_usd": 0.335593,
+        "known_cost_usd": 0.335593,
+        "prompt_tokens_details": {
+          "cached_tokens": 11889664
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 181874,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 3095.563,
+        "llm": 1498.35,
+        "tools": {
+          "read_build": 0.01,
+          "explore": 50.767,
+          "write_build": 0.085,
+          "validate": 12.875,
+          "render": 1518.766,
+          "multi_edit_build": 0.024,
+          "edit_build": 0.134,
+          "finalize": 8.372
+        },
+        "other": 6.18
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-014",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-014\\2shot\\attempt-02\\records\\20261122-172052-a-tiny-doughnut-shop-edeb8b50",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 63,
+        "responses": 63,
+        "assets": 414,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 63,
+      "validations": 14,
+      "usage": {
+        "prompt_tokens": 9691952,
+        "completion_tokens": 159692,
+        "total_tokens": 9851644,
+        "cost_usd": 0.257473,
+        "known_cost_usd": 0.257473,
+        "prompt_tokens_details": {
+          "cached_tokens": 9665792
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 139933,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1011.935,
+        "llm": 872.344,
+        "tools": {
+          "read_build": 0.012,
+          "explore": 9.932,
+          "write_build": 0.016,
+          "validate": 21.09,
+          "multi_edit_build": 0.172,
+          "edit_build": 0.072,
+          "render": 93.746,
+          "finalize": 10.625
+        },
+        "other": 3.926
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-015",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-015\\0shot\\attempt-01\\records\\20261121-220923-a-weathered-cream-colore-b1c86fbc",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 60,
+        "responses": 60,
+        "assets": 241,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 60,
+      "validations": 16,
+      "usage": {
+        "prompt_tokens": 9912347,
+        "completion_tokens": 191925,
+        "total_tokens": 10104272,
+        "cost_usd": 0.307818,
+        "known_cost_usd": 0.307818,
+        "prompt_tokens_details": {
+          "cached_tokens": 9851008
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 170961,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 2810.006,
+        "llm": 1312.131,
+        "tools": {
+          "read_build": 0.013,
+          "explore": 21.366,
+          "write_build": 0.079,
+          "validate": 27.936,
+          "edit_build": 0.209,
+          "multi_edit_build": 0.125,
+          "render": 1380.029,
+          "finalize": 64.3
+        },
+        "other": 3.818
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-015",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-015\\2shot\\attempt-02\\records\\20261122-172052-a-weathered-cream-colore-e2492635",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 76,
+        "responses": 76,
+        "assets": 132,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 76,
+      "validations": 22,
+      "usage": {
+        "prompt_tokens": 14589991,
+        "completion_tokens": 196478,
+        "total_tokens": 14786469,
+        "cost_usd": 0.337776,
+        "known_cost_usd": 0.337776,
+        "prompt_tokens_details": {
+          "cached_tokens": 14540800
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 162651,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1162.61,
+        "llm": 1042.572,
+        "tools": {
+          "explore": 23.523,
+          "write_build": 0.041,
+          "validate": 36.94,
+          "multi_edit_build": 0.252,
+          "render": 50.545,
+          "edit_build": 0.045,
+          "read_build": 0.003,
+          "finalize": 4.725
+        },
+        "other": 3.964
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-016",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-016\\0shot\\attempt-01\\records\\20261121-221348-a-black-clad-spy-cac4b92a",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 81,
+        "responses": 81,
+        "assets": 287,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 81,
+      "validations": 21,
+      "usage": {
+        "prompt_tokens": 13857330,
+        "completion_tokens": 181166,
+        "total_tokens": 14038496,
+        "cost_usd": 0.322987,
+        "known_cost_usd": 0.322987,
+        "prompt_tokens_details": {
+          "cached_tokens": 13780992
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 154138,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 2507.165,
+        "llm": 1279.384,
+        "tools": {
+          "explore": 18.6,
+          "write_build": 0.04,
+          "validate": 37.762,
+          "edit_build": 0.337,
+          "multi_edit_build": 0.187,
+          "read_build": 0.014,
+          "render": 1129.017,
+          "finalize": 36.667
+        },
+        "other": 5.157
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-016",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-016\\2shot\\attempt-01\\records\\20261121-180234-a-black-clad-spy-086def9a",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 76,
+        "responses": 76,
+        "assets": 70,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 76,
+      "validations": 7,
+      "usage": {
+        "prompt_tokens": 8378378,
+        "completion_tokens": 137210,
+        "total_tokens": 8515588,
+        "cost_usd": 0.22471,
+        "known_cost_usd": 0.22471,
+        "prompt_tokens_details": {
+          "cached_tokens": 8345088
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 117114,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1631.012,
+        "llm": 1032.41,
+        "tools": {
+          "read_build": 0.002,
+          "explore": 63.875,
+          "write_build": 0.032,
+          "validate": 10.196,
+          "edit_build": 0.079,
+          "multi_edit_build": 0.071,
+          "render": 504.33,
+          "finalize": 16.419
+        },
+        "other": 3.598
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-017",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-017\\0shot\\attempt-01\\records\\20261121-221821-a-small-yellow-cube-83dbbe94",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 91,
+        "responses": 91,
+        "assets": 617,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 91,
+      "validations": 20,
+      "usage": {
+        "prompt_tokens": 15538037,
+        "completion_tokens": 185610,
+        "total_tokens": 15723647,
+        "cost_usd": 0.330746,
+        "known_cost_usd": 0.330746,
+        "prompt_tokens_details": {
+          "cached_tokens": 15487744
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 167201,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 3185.0,
+        "llm": 1278.142,
+        "tools": {
+          "explore": 40.979,
+          "write_build": 0.031,
+          "validate": 27.005,
+          "multi_edit_build": 0.241,
+          "edit_build": 0.241,
+          "render": 1824.786,
+          "read_build": 0.007,
+          "finalize": 9.985
+        },
+        "other": 3.583
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-017",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-017\\2shot\\attempt-01\\records\\20261121-182507-a-small-yellow-cube-e519f37a",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 41,
+        "responses": 41,
+        "assets": 82,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 41,
+      "validations": 10,
+      "usage": {
+        "prompt_tokens": 5952382,
+        "completion_tokens": 146960,
+        "total_tokens": 6099342,
+        "cost_usd": 0.222753,
+        "known_cost_usd": 0.222753,
+        "prompt_tokens_details": {
+          "cached_tokens": 5916032
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 132283,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1804.638,
+        "llm": 1045.258,
+        "tools": {
+          "read_build": 0.003,
+          "explore": 11.873,
+          "write_build": 0.052,
+          "validate": 15.331,
+          "multi_edit_build": 0.138,
+          "render": 721.578,
+          "edit_build": 0.019,
+          "finalize": 7.005
+        },
+        "other": 3.381
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-018",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-018\\0shot\\attempt-01\\records\\20261121-225538-a-bright-blue-balloon-f2261102",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 69,
+        "responses": 69,
+        "assets": 714,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 69,
+      "validations": 21,
+      "usage": {
+        "prompt_tokens": 8831904,
+        "completion_tokens": 117685,
+        "total_tokens": 8949589,
+        "cost_usd": 0.216275,
+        "known_cost_usd": 0.216275,
+        "prompt_tokens_details": {
+          "cached_tokens": 8756864
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 102632,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1784.621,
+        "llm": 875.261,
+        "tools": {
+          "explore": 6.773,
+          "write_build": 0.054,
+          "validate": 29.312,
+          "render": 860.27,
+          "multi_edit_build": 0.092,
+          "edit_build": 0.33,
+          "read_build": 0.005,
+          "finalize": 7.758
+        },
+        "other": 4.766
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-018",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-018\\2shot\\attempt-01\\records\\20261121-182947-a-bright-blue-balloon-f219c7b8",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 32,
+        "responses": 32,
+        "assets": 115,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 32,
+      "validations": 8,
+      "usage": {
+        "prompt_tokens": 3249058,
+        "completion_tokens": 95889,
+        "total_tokens": 3344947,
+        "cost_usd": 0.140103,
+        "known_cost_usd": 0.140103,
+        "prompt_tokens_details": {
+          "cached_tokens": 3230208
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 88170,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1414.286,
+        "llm": 719.834,
+        "tools": {
+          "explore": 5.7,
+          "write_build": 0.018,
+          "validate": 11.061,
+          "edit_build": 0.034,
+          "multi_edit_build": 0.102,
+          "render": 670.186,
+          "read_build": 0.002,
+          "finalize": 4.078
+        },
+        "other": 3.271
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-019",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-019\\0shot\\attempt-01\\records\\20261121-225615-a-pelican-rides-a-7555a1a7",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 96,
+        "responses": 96,
+        "assets": 265,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 96,
+      "validations": 20,
+      "usage": {
+        "prompt_tokens": 20521217,
+        "completion_tokens": 241418,
+        "total_tokens": 20762635,
+        "cost_usd": 0.433339,
+        "known_cost_usd": 0.433339,
+        "prompt_tokens_details": {
+          "cached_tokens": 20451456
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 212584,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1668.832,
+        "llm": 1510.362,
+        "tools": {
+          "read_build": 0.018,
+          "explore": 46.577,
+          "write_build": 0.116,
+          "validate": 25.799,
+          "edit_build": 4.291,
+          "render": 72.116,
+          "multi_edit_build": 0.165,
+          "finalize": 5.343
+        },
+        "other": 4.045
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-019",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-019\\2shot\\attempt-01\\records\\20261121-185323-a-pelican-rides-a-da77ad06",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 36,
+        "responses": 36,
+        "assets": 81,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 36,
+      "validations": 6,
+      "usage": {
+        "prompt_tokens": 4518669,
+        "completion_tokens": 122892,
+        "total_tokens": 4641561,
+        "cost_usd": 0.186591,
+        "known_cost_usd": 0.186591,
+        "prompt_tokens_details": {
+          "cached_tokens": 4477824
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 112935,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 2550.976,
+        "llm": 843.221,
+        "tools": {
+          "read_build": 0.014,
+          "explore": 18.991,
+          "write_build": 0.029,
+          "validate": 8.707,
+          "multi_edit_build": 0.039,
+          "render": 1630.836,
+          "edit_build": 0.069,
+          "finalize": 43.318
+        },
+        "other": 5.752
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-020",
+      "condition": "0shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-020\\0shot\\attempt-01\\records\\20261121-225855-a-blue-dolphin-with-af7097af",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 74,
+        "responses": 74,
+        "assets": 437,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 74,
+      "validations": 20,
+      "usage": {
+        "prompt_tokens": 11584079,
+        "completion_tokens": 187480,
+        "total_tokens": 11771559,
+        "cost_usd": 0.304551,
+        "known_cost_usd": 0.304551,
+        "prompt_tokens_details": {
+          "cached_tokens": 11549824
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 157724,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 1547.466,
+        "llm": 1136.493,
+        "tools": {
+          "read_build": 0.003,
+          "explore": 21.17,
+          "write_build": 0.105,
+          "validate": 28.379,
+          "render": 351.011,
+          "edit_build": 0.154,
+          "multi_edit_build": 0.15,
+          "finalize": 6.146
+        },
+        "other": 3.855
+      },
+      "semantic_review": "not_reviewed"
+    },
+    {
+      "pair_id": "pair-020",
+      "condition": "2shot",
+      "max_turns": 100,
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-020\\2shot\\attempt-01\\records\\20261121-185514-a-blue-dolphin-with-f1e9be03",
+      "finalized": true,
+      "accepted": true,
+      "archive": {
+        "tool_pairs_complete": true,
+        "asset_hashes_match": true,
+        "requests": 78,
+        "responses": 78,
+        "assets": 561,
+        "complete": true
+      },
+      "error": null,
+      "stop_reason": "finalized",
+      "turns": 78,
+      "validations": 25,
+      "usage": {
+        "prompt_tokens": 11924424,
+        "completion_tokens": 154534,
+        "total_tokens": 12078958,
+        "cost_usd": 0.268674,
+        "known_cost_usd": 0.268674,
+        "prompt_tokens_details": {
+          "cached_tokens": 11884672
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 128380,
+          "accepted_prediction_tokens": null,
+          "rejected_prediction_tokens": null
+        }
+      },
+      "timing": {
+        "total": 3479.943,
+        "llm": 1140.82,
+        "tools": {
+          "explore": 6.145,
+          "write_build": 0.055,
+          "multi_edit_build": 0.265,
+          "validate": 42.731,
+          "edit_build": 0.154,
+          "render": 2233.635,
+          "read_build": 0.012,
+          "finalize": 52.334
+        },
+        "other": 3.792
+      },
+      "semantic_review": "not_reviewed"
+    }
+  ]
+}

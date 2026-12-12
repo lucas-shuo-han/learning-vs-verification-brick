@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-013",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-013\\2shot\\attempt-02\\records\\20261122-172052-a-tiny-underground-home-3554b75d",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 36,
+    "responses": 36,
+    "assets": 128,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 36,
+  "validations": 6,
+  "usage": {
+    "prompt_tokens": 5278425,
+    "completion_tokens": 155248,
+    "total_tokens": 5433673,
+    "cost_usd": 0.224392,
+    "known_cost_usd": 0.224392,
+    "prompt_tokens_details": {
+      "cached_tokens": 5256576
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 142668,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 912.271,
+    "llm": 829.83,
+    "tools": {
+      "read_build": 0.005,
+      "explore": 10.407,
+      "write_build": 0.031,
+      "validate": 9.939,
+      "multi_edit_build": 0.07,
+      "render": 52.089,
+      "edit_build": 0.017,
+      "finalize": 6.005
+    },
+    "other": 3.878
+  },
+  "semantic_review": "not_reviewed"
+}

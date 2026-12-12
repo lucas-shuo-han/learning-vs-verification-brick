@@ -1,0 +1,108 @@
+{
+  "id": "20261121-175122-a-chunky-toy-locomotive-d1e1ac75",
+  "created": "2026-11-21T17:51:22-08:00",
+  "status": "valid",
+  "validated_source_sha256": "9659b275ec5fd8a2468ee52de95439b307b222c66c8cd1708971fc572397473d",
+  "exported_source_sha256": "9659b275ec5fd8a2468ee52de95439b307b222c66c8cd1708971fc572397473d",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A chunky toy locomotive and low wagon are built from bold red, yellow, blue, and green geometric blocks on a shared base with decorative black wheels. The wagon carries a small tree with a rounded green canopy bearing three yellow money bags instead of fruit. Each tied-neck bag hangs from a different branch, and a little shovel rests beside the tree trunk.\nRefer to and use BOTH preceding examples: example A (model-023) and example B (model-066). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 43,
+  "validations": 7,
+  "validation_failures": {
+    "build_errors": {},
+    "failing_checks": {
+      "no_collisions": 3,
+      "connected": 1,
+      "shared low base under both vehicles": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 1,
+    "explore": 19,
+    "write_build": 2,
+    "validate": 7,
+    "multi_edit_build": 1,
+    "render": 7,
+    "edit_build": 4,
+    "finalize": 2
+  },
+  "timing": {
+    "total": 2023.526,
+    "llm": 896.713,
+    "tools": {
+      "read_build": 0.006,
+      "explore": 22.243,
+      "write_build": 0.056,
+      "validate": 10.606,
+      "multi_edit_build": 0.016,
+      "render": 924.266,
+      "edit_build": 0.082,
+      "finalize": 166.032
+    },
+    "other": 3.506
+  },
+  "usage": {
+    "prompt_tokens": 5471676,
+    "completion_tokens": 128195,
+    "total_tokens": 5599871,
+    "cost_usd": 0.196165,
+    "known_cost_usd": 0.196165,
+    "prompt_tokens_details": {
+      "cached_tokens": 5439360
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 110787,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

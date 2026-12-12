@@ -1,0 +1,65 @@
+{
+  "task": "model-007",
+  "ok": true,
+  "parts": 365,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-007\\20261121-161745-a-round-blue-penguin-73324561",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "95244f28a75ff44cbbf0c835acdfa3f2f13b3dcd4c672e1293f803ee9220d6b4",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Hammer taller than penguin",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "One foot elevated on throne",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Throne supports the raised foot",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Royal penguin palette",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 32.0,
+        "depth": 16.0,
+        "height": 22.666666666666664
+      },
+      "brick_count": 365,
+      "stdout": ""
+    }
+  }
+}

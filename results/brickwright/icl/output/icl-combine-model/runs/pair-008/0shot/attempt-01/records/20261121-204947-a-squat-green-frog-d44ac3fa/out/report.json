@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "source_sha256": "8d27b87c7b54eb45a083a935106509b0940feabff71aa74be56a5a13e323ab27",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "six webbed feet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two bulbous mech eyes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grey rock in a claw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "big red crab claw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pilot in the cockpit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "squat and wide",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 13.0,
+    "height": 9.999999999999998
+  },
+  "brick_count": 103,
+  "stdout": ""
+}

@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "source_sha256": "7b261f49ccdc630497449a1745f03fac8d22f178949846cc51b48ecaa7bbd7b0",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "eight spider legs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pale face on the front",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two-pronged claw reaches over the front",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "locomotive stands above the track",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "smoke rises from the chimney",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 20.0,
+    "height": 20.166666666666668
+  },
+  "brick_count": 199,
+  "stdout": ""
+}

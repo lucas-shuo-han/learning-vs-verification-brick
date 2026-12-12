@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "source_sha256": "59e5609e5c568d638106147e23de48fcf99dd93928f16fbd2c0043b1224ddc92",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "part budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "round spectacles",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "crystal orb halves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "red gem on wand",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "turtle shell",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broom gripped",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broad straw tail",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gem raised beside the orb",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.5,
+    "depth": 19.0,
+    "height": 13.5
+  },
+  "brick_count": 126,
+  "stdout": ""
+}

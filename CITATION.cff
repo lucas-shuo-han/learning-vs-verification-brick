@@ -3,11 +3,11 @@ title: "When Learning and Verification Disagree: An Empirical Study of Training-
 message: "If you use this code, data manifests, or paper, please cite it as below."
 type: software
 authors:
-  - family-names: Deng
-    given-names: Bowen
-    affiliation: University of California, Berkeley
   - family-names: Han
     given-names: Lucas
+    affiliation: University of California, Berkeley
+  - family-names: Deng
+    given-names: Bowen
     affiliation: University of California, Berkeley
   - family-names: Zhang
     given-names: Chenyang

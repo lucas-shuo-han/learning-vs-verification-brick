@@ -1,0 +1,65 @@
+{
+  "task": "model-006",
+  "ok": true,
+  "parts": 251,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-006\\20261121-161741-a-white-duck-with-4ad154f3",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "56a12a28f087bc2c0aae6194ed745101eb4d1b79820cb3053d3b3ae9bc9e3e40",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two eyes and severe black brows",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Lance is three duck heights",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Forward white cut end",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Leaf shield and stable lance rest",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 24.0,
+        "depth": 48.4,
+        "height": 13.5
+      },
+      "brick_count": 251,
+      "stdout": ""
+    }
+  }
+}

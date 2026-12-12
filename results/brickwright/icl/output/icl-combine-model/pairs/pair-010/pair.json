@@ -1,0 +1,8 @@
+{
+  "pair_id": "pair-010",
+  "source_ids": [
+    "model-022",
+    "model-027"
+  ],
+  "target_prompt": "A little blue engine with a cheerful face, black chimney, and red lower frame pulls two gray minecarts on a shared straight railway base. A square green creature with four short legs rides in the first cart. The second carries a red-and-white cube, colorful toy blocks, and a tiny teddy bear. A blocky grass patch borders the track."
+}

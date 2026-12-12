@@ -1,0 +1,292 @@
+{
+  "layout": "Raw ZIP members are project-root-relative. The images ZIP is a standalone pair/condition display bundle, skipped by restore_archives.py.",
+  "archives": [
+    {
+      "file": "generation_pair-001.zip",
+      "kind": "generation",
+      "members": 1857,
+      "original_bytes": 418164677,
+      "bytes": 229805741,
+      "sha256": "5ef317ba7bdac39a74d8b562066aa4903568a70969b1615455745308ba8d1b1a"
+    },
+    {
+      "file": "generation_pair-002.zip",
+      "kind": "generation",
+      "members": 867,
+      "original_bytes": 115997522,
+      "bytes": 53213401,
+      "sha256": "d80149ffae66897a75c70a4232f5246510402f7fb01701f6a1407bc21d52d876"
+    },
+    {
+      "file": "generation_pair-003.zip",
+      "kind": "generation",
+      "members": 1097,
+      "original_bytes": 183643105,
+      "bytes": 92479110,
+      "sha256": "e7bdcd8db0190b8a69730b8fae0206718c6ef44c2c7a133c91f1880d03e0bdfd"
+    },
+    {
+      "file": "generation_pair-004.zip",
+      "kind": "generation",
+      "members": 1242,
+      "original_bytes": 199234426,
+      "bytes": 94359477,
+      "sha256": "42df9f255a5dea8beab339527cba7d2188040f04eb74ae5dc212793aa8be58b1"
+    },
+    {
+      "file": "generation_pair-005.zip",
+      "kind": "generation",
+      "members": 808,
+      "original_bytes": 116075363,
+      "bytes": 60338521,
+      "sha256": "5d835fa041dbc146ebce44390da28729d119f44ae8ff039ca4b6c094368e7507"
+    },
+    {
+      "file": "generation_pair-006.zip",
+      "kind": "generation",
+      "members": 817,
+      "original_bytes": 104874634,
+      "bytes": 51009719,
+      "sha256": "e9ce0571b8019847754ea332f41d0b8e18cee0bf5bfe46c4b36ec13e66206826"
+    },
+    {
+      "file": "generation_pair-007.zip",
+      "kind": "generation",
+      "members": 1697,
+      "original_bytes": 181035623,
+      "bytes": 69145827,
+      "sha256": "ae0bb66fe2b6f275fbc804370bf3defa4247958a47282583f9ddaead227c4f00"
+    },
+    {
+      "file": "generation_pair-008.zip",
+      "kind": "generation",
+      "members": 1284,
+      "original_bytes": 273011065,
+      "bytes": 155734224,
+      "sha256": "dfeb2844c284ffc5cb03ebb358baab99968c273d4c581ea494c1e53678af7e8c"
+    },
+    {
+      "file": "generation_pair-009.zip",
+      "kind": "generation",
+      "members": 948,
+      "original_bytes": 165922196,
+      "bytes": 93697701,
+      "sha256": "5e104f1fede10088552302ffd70604bf504a256aac6cc12f2f84daf822529f85"
+    },
+    {
+      "file": "generation_pair-010.zip",
+      "kind": "generation",
+      "members": 867,
+      "original_bytes": 128826871,
+      "bytes": 64610313,
+      "sha256": "fb3345a88cf48b4178117118145478b4a80c1f8f61b0c20ee24b7796b4807144"
+    },
+    {
+      "file": "generation_pair-011.zip",
+      "kind": "generation",
+      "members": 1249,
+      "original_bytes": 180691647,
+      "bytes": 84175937,
+      "sha256": "82a10d921eca90dcfa7d8ecbb2c8b9065769cfc4b5678b0d073b3d6913fc4721"
+    },
+    {
+      "file": "generation_pair-012.zip",
+      "kind": "generation",
+      "members": 1013,
+      "original_bytes": 129044614,
+      "bytes": 60928816,
+      "sha256": "b0b12350de914676e408b09e22ed49ee59454d071cd4fbe53593b57ee98a1487"
+    },
+    {
+      "file": "generation_pair-013.zip",
+      "kind": "generation",
+      "members": 806,
+      "original_bytes": 135936570,
+      "bytes": 70553158,
+      "sha256": "fd54f0308a033c32442ef4eb62e4778bc9dac74adb24ae5af8ffb38dba068e3d"
+    },
+    {
+      "file": "generation_pair-014.zip",
+      "kind": "generation",
+      "members": 1048,
+      "original_bytes": 138694328,
+      "bytes": 64053358,
+      "sha256": "f091791edef4d64049aaa89f0bf8ad58ee42b29d760ceb56de888de7d2382d8c"
+    },
+    {
+      "file": "generation_pair-015.zip",
+      "kind": "generation",
+      "members": 1233,
+      "original_bytes": 177222427,
+      "bytes": 83909291,
+      "sha256": "7187ade81742c8627448902cf8e3c1c6ef089d00fed93380a42da69c88301e29"
+    },
+    {
+      "file": "generation_pair-016.zip",
+      "kind": "generation",
+      "members": 1119,
+      "original_bytes": 127065197,
+      "bytes": 52692630,
+      "sha256": "598f5566e006c20c7a0f527176061d346d996b36f5e08acf74a63406a146a01b"
+    },
+    {
+      "file": "generation_pair-017.zip",
+      "kind": "generation",
+      "members": 992,
+      "original_bytes": 153614634,
+      "bytes": 78439116,
+      "sha256": "a229c98a8e93ccd0c9f3075b0c774cf388c988d637e985f8ddabb9e2d31a406b"
+    },
+    {
+      "file": "generation_pair-018.zip",
+      "kind": "generation",
+      "members": 797,
+      "original_bytes": 202511027,
+      "bytes": 129760930,
+      "sha256": "142b077884b9525da1409c9b73775b9c782e9b542831769652ef0e04b0b5f02d"
+    },
+    {
+      "file": "generation_pair-019.zip",
+      "kind": "generation",
+      "members": 968,
+      "original_bytes": 141818112,
+      "bytes": 64269940,
+      "sha256": "72efe32029da02e368b10913433c785a6cbea5ca848117f5b07c4955bd0b7c25"
+    },
+    {
+      "file": "generation_pair-020.zip",
+      "kind": "generation",
+      "members": 1178,
+      "original_bytes": 274187614,
+      "bytes": 163900017,
+      "sha256": "1243455ef65f81470ebdf53155f10be82366a9e5494897562aad528c2645c779"
+    },
+    {
+      "file": "evaluation_calls_part-01.zip",
+      "kind": "evaluation",
+      "members": 210,
+      "original_bytes": 43101788,
+      "bytes": 31120766,
+      "sha256": "ab0e03e92907facae6a6c263ca106e7b2efdaace5cf18e66512dbfaf4096a35f"
+    },
+    {
+      "file": "evaluation_renders_part-01.zip",
+      "kind": "evaluation",
+      "members": 171,
+      "original_bytes": 45103991,
+      "bytes": 30584747,
+      "sha256": "3c4f480f2bc075679cc1bd7c5b12a2ab6545806ad7f3ed07e6e60112b794478a"
+    },
+    {
+      "file": "evaluation_calls_part-02.zip",
+      "kind": "evaluation",
+      "members": 226,
+      "original_bytes": 50957385,
+      "bytes": 36854201,
+      "sha256": "298e26a0ccc64c434c06cd01b1dd786aa65ef5f3034b1ea45c9a95032952ba9c"
+    },
+    {
+      "file": "evaluation_renders_part-02.zip",
+      "kind": "evaluation",
+      "members": 171,
+      "original_bytes": 42116161,
+      "bytes": 29377087,
+      "sha256": "6714f3e45c5433cdbd1af4b5df6ae946f1ee947cd37a2a583bc316ba1e1fef78"
+    },
+    {
+      "file": "evaluation_calls_part-03.zip",
+      "kind": "evaluation",
+      "members": 221,
+      "original_bytes": 45481620,
+      "bytes": 32870144,
+      "sha256": "8375383706a120619188f476d26562bda5e697c02c7ee4b0506540c042b15336"
+    },
+    {
+      "file": "evaluation_renders_part-03.zip",
+      "kind": "evaluation",
+      "members": 171,
+      "original_bytes": 50748120,
+      "bytes": 31777883,
+      "sha256": "c3138eeaffa5aa1fede1fa9c63971727d968e9986fbe056d350643aeb45dbad5"
+    },
+    {
+      "file": "evaluation_calls_part-04.zip",
+      "kind": "evaluation",
+      "members": 281,
+      "original_bytes": 58892360,
+      "bytes": 42225842,
+      "sha256": "2208a54426c9a9bd791272d61f2c3cdaaf25fe3dbfc4ed9426794d16437adeb9"
+    },
+    {
+      "file": "evaluation_renders_part-04.zip",
+      "kind": "evaluation",
+      "members": 190,
+      "original_bytes": 50849131,
+      "bytes": 32061707,
+      "sha256": "5b9bbac7460d94e3fde2ceea98b4d31b05eabb80cd7ddb5a304f8748d7a7f13b"
+    },
+    {
+      "file": "source_validation_part-01.zip",
+      "kind": "validation",
+      "members": 104,
+      "original_bytes": 36966271,
+      "bytes": 9473290,
+      "sha256": "c2f38433fddbc656638e71aae4b4623ee050d1a24ce2b803ef269b5caf885d9f"
+    },
+    {
+      "file": "source_validation_part-02.zip",
+      "kind": "validation",
+      "members": 104,
+      "original_bytes": 39011068,
+      "bytes": 10075155,
+      "sha256": "9eb8434aaae15e7a08c7c3e659556ae091534e998a51f32ce538979d6225f9a6"
+    },
+    {
+      "file": "source_validation_part-03.zip",
+      "kind": "validation",
+      "members": 104,
+      "original_bytes": 43151060,
+      "bytes": 10691400,
+      "sha256": "0cc4f21c49fd5e7baac7c384c3d4d1356410067eda9c26cb7869b7dbee0c6249"
+    },
+    {
+      "file": "source_validation_part-04.zip",
+      "kind": "validation",
+      "members": 104,
+      "original_bytes": 46329264,
+      "bytes": 11463106,
+      "sha256": "e6bb542b84b42bab0e7fb596c4fd15adf76cd7a3d96830750dcfb1377864bdc8"
+    },
+    {
+      "file": "source_validation_part-05.zip",
+      "kind": "validation",
+      "members": 104,
+      "original_bytes": 52289969,
+      "bytes": 12829719,
+      "sha256": "7b4efebfda4a62d07e1fc3b412aca9f8a1ee2cfff5a1cbb305163dda8ea67a27"
+    },
+    {
+      "file": "evaluation_and_run_metadata.zip",
+      "kind": "evaluation",
+      "members": 165,
+      "original_bytes": 663619,
+      "bytes": 145651,
+      "sha256": "0b500a2156a86dc37f1f1e647b48f195f5403134dc58a6853e739a1d90822ab2"
+    },
+    {
+      "file": "bricklayer_runtime_assets.zip",
+      "kind": "sdk",
+      "members": 96,
+      "original_bytes": 121315540,
+      "bytes": 83136761,
+      "sha256": "c17e2456fc871e0774a09c0a80aa9b72c5c451d7a385c4d6a07cb6755a02f6fe"
+    },
+    {
+      "file": "high_resolution_images.zip",
+      "kind": "images",
+      "members": 261,
+      "bytes": 41337869,
+      "sha256": "209c92a86dc275843ef43239ea5a0a1d93873abbdbea29d54b108908da482100"
+    }
+  ]
+}

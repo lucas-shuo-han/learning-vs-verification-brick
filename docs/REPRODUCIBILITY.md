@@ -13,6 +13,14 @@ Expected last line: `SUMMARY Counter({'PASS': 36, 'INFO': 14})`. The script comp
 
 `python paper/v5/make_figs_v5.py` redraws the data panels behind Figures 1-5 and 7, and `python results/exp_wo001/analyze.py` produces the analysis behind Figure 6. The published figures use the same data with a different visual style; the restyling code is not included.
 
+### Appendix E (BrickWright)
+
+```bash
+python results/brickwright/reproduce.py
+```
+
+This separate offline check reads the selected run receipts, saved images, split records, settings and loss logs. It produces Figures 8–9 and Tables 5–8 under `output/brickwright/`. See the [per-item map and scope](../results/brickwright/README.md). No Level C setup is needed.
+
 ## Level B: rebuild the PDF
 
 ```bash

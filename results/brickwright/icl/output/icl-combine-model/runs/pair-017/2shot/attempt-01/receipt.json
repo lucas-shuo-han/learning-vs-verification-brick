@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-017",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-017\\2shot\\attempt-01\\records\\20261121-182507-a-small-yellow-cube-e519f37a",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 41,
+    "responses": 41,
+    "assets": 82,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 41,
+  "validations": 10,
+  "usage": {
+    "prompt_tokens": 5952382,
+    "completion_tokens": 146960,
+    "total_tokens": 6099342,
+    "cost_usd": 0.222753,
+    "known_cost_usd": 0.222753,
+    "prompt_tokens_details": {
+      "cached_tokens": 5916032
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 132283,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1804.638,
+    "llm": 1045.258,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 11.873,
+      "write_build": 0.052,
+      "validate": 15.331,
+      "multi_edit_build": 0.138,
+      "render": 721.578,
+      "edit_build": 0.019,
+      "finalize": 7.005
+    },
+    "other": 3.381
+  },
+  "semantic_review": "not_reviewed"
+}

@@ -1,0 +1,85 @@
+{
+  "task": "model-057",
+  "ok": true,
+  "parts": 129,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-057\\20261121-161948-a-black-clad-spy-06709acb",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "3fbe3d0574e19549361c0251373e3d54ca42492c7078471a80747836ac397ae7",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "at most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "one computer terminal",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "thin vertical suspension cable",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "spy close above floor",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide horizontal arms",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "cable passes through open hatch",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "separate horizontal legs",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "terminal beyond hands",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "white tiled floor",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 16.0,
+        "depth": 16.0,
+        "height": 11.5
+      },
+      "brick_count": 129,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "task": "model-052",
+  "ok": true,
+  "parts": 305,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-052\\20261121-161927-a-slender-pink-skyscrape-5cbe7561",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "02a1421d9b99323848b602e5ac0aa4f67db86b38cfe4cfdd42f31e4b8de3f9b0",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Slender tall shaft",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Enormous laboratory overhang",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Deep open wrench-jaw notch",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Wide anchored pedestal",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Tall blue-green window strips",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 22.0,
+        "depth": 17.0,
+        "height": 33.0
+      },
+      "brick_count": 305,
+      "stdout": ""
+    }
+  }
+}

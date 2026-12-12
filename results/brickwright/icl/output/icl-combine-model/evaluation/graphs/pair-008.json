@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a frog mech?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a set of crab legs?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Are there feet?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there eyes?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a mouth cockpit?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a frog pilot?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Are there front arms?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a crab claw?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there another claw?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a rock?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Are there limbs?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "entity",
+      "question": "Is there a stance?",
+      "dependencies": []
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the frog mech green?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the frog mech squat?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Are there six crab legs?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Are the crab legs short?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Are the crab legs mechanical?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Are the feet broad?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Are the feet webbed?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Are there two eyes?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Are the eyes bulbous?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the mouth cockpit wide?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the frog pilot small?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Are there two front arms?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the crab claw enormous?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Is the crab claw red?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Is the rock gray?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Is the stance asymmetric?",
+      "dependencies": [
+        "q12"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "attribute",
+      "question": "Is the stance supported?",
+      "dependencies": [
+        "q12"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Is the other claw smaller than the crab claw?",
+      "dependencies": [
+        "q9",
+        "q8"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Does the frog mech stand on the crab legs?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Do the crab legs have feet?",
+      "dependencies": [
+        "q2",
+        "q3"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Do the eyes rise above the mouth cockpit?",
+      "dependencies": [
+        "q4",
+        "q5"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Is the mouth cockpit on the frog mech?",
+      "dependencies": [
+        "q5",
+        "q1"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Does the frog pilot sit in the mouth cockpit?",
+      "dependencies": [
+        "q6",
+        "q5"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Does one front arm end in the crab claw?",
+      "dependencies": [
+        "q8",
+        "q7"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the other claw attached to the other front arm?",
+      "dependencies": [
+        "q9",
+        "q7",
+        "q8",
+        "q36"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Is the other claw holding the rock?",
+      "dependencies": [
+        "q9",
+        "q10"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Do the limbs form the stance?",
+      "dependencies": [
+        "q11",
+        "q12"
+      ]
+    }
+  ]
+}

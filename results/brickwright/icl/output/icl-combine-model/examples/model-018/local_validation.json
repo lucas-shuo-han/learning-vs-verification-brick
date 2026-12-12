@@ -1,0 +1,60 @@
+{
+  "task": "model-018",
+  "ok": true,
+  "parts": 136,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-018\\20261121-161820-a-red-crab-mech-af5971f0",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "870c54ed864feed5f99f002279bc8a2a4dbf045a366fc5e1b44c8b22706cbc73",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "at most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "six grounded mechanical feet",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "round cockpit and two eyes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "asymmetric claws with captured rock",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 21.0,
+        "depth": 20.0,
+        "height": 6.833333333333333
+      },
+      "brick_count": 136,
+      "stdout": ""
+    }
+  }
+}

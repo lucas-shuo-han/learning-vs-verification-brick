@@ -1,0 +1,80 @@
+{
+  "task": "model-076",
+  "ok": true,
+  "parts": 84,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-076\\20261121-162028-a-bright-green-frog-3f1f39ad",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "310ac2e9f44e0ef3d455e3fb3518f8963de3872fc822225b188d74a821248e4c",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "one black tyre",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two long feet",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "transparent support",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wheel touches base landing",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "opposite pedals",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "raised paired eyes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "long feet on pedals",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 12.0,
+        "depth": 9.0,
+        "height": 14.166666666666668
+      },
+      "brick_count": 84,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "done": true,
+  "source_sha256": "337102c9189b363811126a7876a3ea0a0cd7bb8606755a7e75ed8d9da20e32e1",
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "report": {
+    "ok": true,
+    "source_sha256": "337102c9189b363811126a7876a3ea0a0cd7bb8606755a7e75ed8d9da20e32e1",
+    "build_error": null,
+    "error_type": null,
+    "checks": [
+      {
+        "name": "no_floating",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "no_collisions",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "connected",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "basket floor is 8x6 studs",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "outer footprint is 8x6 studs",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "sides are raised at least 3 bricks",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "top is open (hollow cavity)",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "has a reasonable part count",
+        "passed": true,
+        "detail": null
+      }
+    ],
+    "dimensions": {
+      "width": 8.0,
+      "depth": 6.0,
+      "height": 3.8333333333333335
+    },
+    "brick_count": 17,
+    "stdout": ""
+  },
+  "validations": 2,
+  "validation_failures": {
+    "build_errors": {},
+    "failing_checks": {
+      "has a reasonable part count": 1
+    }
+  },
+  "turns": 12,
+  "tool_calls": {
+    "read_build": 2,
+    "write_build": 1,
+    "validate": 2,
+    "edit_build": 1,
+    "render": 3,
+    "multi_edit_build": 2,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 75.728,
+    "llm": 55.34,
+    "tools": {
+      "read_build": 0.011,
+      "write_build": 0.019,
+      "validate": 2.706,
+      "edit_build": 0.044,
+      "render": 13.719,
+      "multi_edit_build": 0.062,
+      "finalize": 3.265
+    },
+    "other": 0.562
+  },
+  "usage": {
+    "prompt_tokens": 315415,
+    "completion_tokens": 6678,
+    "total_tokens": 322093,
+    "cost_usd": 0.011343,
+    "known_cost_usd": 0.011343,
+    "prompt_tokens_details": {
+      "cached_tokens": 310528
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4417,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "subagent_usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "cost_usd": null,
+    "known_cost_usd": 0.0,
+    "prompt_tokens_details": {
+      "cached_tokens": null
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": null,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "final_text": null,
+  "critique_rounds": 0,
+  "last_critique": null
+}

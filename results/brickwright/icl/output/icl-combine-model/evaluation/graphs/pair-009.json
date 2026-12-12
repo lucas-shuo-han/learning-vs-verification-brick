@@ -1,0 +1,283 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a steam locomotive?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a face?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Are there teeth?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there spider legs?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a railway track?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there an arm?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a claw?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a roof?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a chimney?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there smoke?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "attribute",
+      "question": "Is the steam locomotive red?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the face pale?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the face grinning?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Are the teeth sharp?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Are the spider legs long?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Are the spider legs black?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Are there eight spider legs?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Is the railway track short?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the arm rigid?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the arm jointed?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Is the arm metal?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the claw large?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the claw open?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the claw two-pronged?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the smoke black?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Does the steam locomotive have the face?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Does the face have the teeth?",
+      "dependencies": [
+        "q2",
+        "q3"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Does the steam locomotive stand on the spider legs?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Are the spider legs above the railway track?",
+      "dependencies": [
+        "q4",
+        "q5"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Does the arm rise from the roof?",
+      "dependencies": [
+        "q6",
+        "q8"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Does the arm end in the claw?",
+      "dependencies": [
+        "q6",
+        "q7"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the claw reaching over the front of the steam locomotive?",
+      "dependencies": [
+        "q7",
+        "q1"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Do two of the spider legs reach forward?",
+      "dependencies": [
+        "q4",
+        "q1"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Does the smoke rise from the chimney?",
+      "dependencies": [
+        "q10",
+        "q9"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Is the roof on the steam locomotive?",
+      "dependencies": [
+        "q8",
+        "q1"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Is the steam locomotive above the railway track?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    }
+  ]
+}

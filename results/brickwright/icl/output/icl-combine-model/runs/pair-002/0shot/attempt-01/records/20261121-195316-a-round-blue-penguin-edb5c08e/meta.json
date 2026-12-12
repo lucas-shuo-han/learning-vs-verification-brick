@@ -1,0 +1,109 @@
+{
+  "id": "20261121-195316-a-round-blue-penguin-edb5c08e",
+  "created": "2026-11-21T19:53:16-08:00",
+  "status": "valid",
+  "validated_source_sha256": "502410f5ffb05b558f826aa1e5631064e369da4054306b8e5372eb7d3a780a97",
+  "exported_source_sha256": "502410f5ffb05b558f826aa1e5631064e369da4054306b8e5372eb7d3a780a97",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A round blue penguin king in a red fur-trimmed robe and red cap with a white pom-pom rides a large smiling green blob. His yellow feet dangle above the ground, and he raises a wooden hammer larger than his body. The blob bulges beneath him with two round eyes and a broad red smile.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 71,
+  "validations": 10,
+  "validation_failures": {
+    "build_errors": {},
+    "failing_checks": {
+      "no_floating": 3,
+      "connected": 3,
+      "no_collisions": 1,
+      "blue penguin (>= 6 blue parts)": 1,
+      "mallet taller than penguin": 1,
+      "large green blob (>= 50 green parts)": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 3,
+    "explore": 37,
+    "write_build": 8,
+    "render": 16,
+    "validate": 10,
+    "multi_edit_build": 6,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 3388.496,
+    "llm": 1430.384,
+    "tools": {
+      "read_build": 0.017,
+      "explore": 50.133,
+      "write_build": 0.178,
+      "render": 1750.199,
+      "validate": 13.943,
+      "multi_edit_build": 0.161,
+      "finalize": 138.116
+    },
+    "other": 5.365
+  },
+  "usage": {
+    "prompt_tokens": 13213877,
+    "completion_tokens": 228437,
+    "total_tokens": 13442314,
+    "cost_usd": 0.373406,
+    "known_cost_usd": 0.373406,
+    "prompt_tokens_details": {
+      "cached_tokens": 13145856
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 199420,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

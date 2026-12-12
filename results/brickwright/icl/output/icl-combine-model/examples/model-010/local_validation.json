@@ -1,0 +1,80 @@
+{
+  "task": "model-010",
+  "ok": true,
+  "parts": 141,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-010\\20261121-161754-a-tiny-silver-armored-093ead5d",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "aee97764f13640925236a3dc4b4af05120c9eb03961ee9c553f1516345986fd4",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Broad blob wider than rider",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Boots clear the ground",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Sword and yellow shield",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two round eyes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Broad upturned red smile",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Raised sword",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Wide stable footprint",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 12.0,
+        "depth": 10.8,
+        "height": 10.848588286620146
+      },
+      "brick_count": 141,
+      "stdout": ""
+    }
+  }
+}

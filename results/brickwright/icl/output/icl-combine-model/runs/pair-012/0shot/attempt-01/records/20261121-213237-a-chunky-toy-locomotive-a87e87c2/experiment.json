@@ -1,0 +1,64 @@
+{
+  "pair": {
+    "pair_id": "pair-012",
+    "source_ids": [
+      "model-023",
+      "model-066"
+    ],
+    "target_prompt": "A chunky toy locomotive and low wagon are built from bold red, yellow, blue, and green geometric blocks on a shared base with decorative black wheels. The wagon carries a small tree with a rounded green canopy bearing three yellow money bags instead of fruit. Each tied-neck bag hangs from a different branch, and a little shovel rests beside the tree trunk."
+  },
+  "condition": "0shot",
+  "examples": [
+    {
+      "task": "model-023",
+      "prompt": "A toy locomotive and one little wagon are assembled from bold red, yellow, blue, and green geometric blocks. Rounded stacks form the boiler and chimney, while a square block becomes the cab. Both vehicles sit on a shared low base with decorative black wheels. The chunky shapes make it look like a wooden toddler toy rebuilt in bricks.",
+      "code": "import bricklayer as bl\nfrom brickwright import TestContext\n\nC=bl.Color\n\ndef create_build():\n    b=bl.LegoBuild()\n    def part(pid,col,x,y,z,name=None,rot=bl.Rotation.DEG_0):\n        return b.add(bl.Element(pid,col),(x,y,z),rotation=rot,name=name)\n    # One broad, low green runner makes the toddler toy a stable single assembly.\n    part('3027',C.GREEN,0,0,0,'base_long')\n    part('3036',C.GREEN,16,0,0,'base_short')\n    for x in (0,14):\n        part('3036',C.GREEN,x,0,1/3)\n    b.add(bl.plate(6,6,C.GREEN),(8,0,1/3))\n    b.add(bl.plate(6,2,C.GREEN),(22,0,1/3),rotation=bl.Rotation.DEG_90)\n    # Red vehicle chassis, with a visible gap over the continuous green runner.\n    for x,w in ((0,14),(17,6)):\n        b.add(bl.fill_box((0,0,0),(w,4,1),C.RED),(x,1,2/3),name='engine_chassis' if x==0 else 'wagon_chassis')\n    # Black decorative wheels are stud-mounted, not rolling axles.\n    for i,x in enumerate((2,7,12,18,22)):\n        for side,y,rot,facing in (('near',0,bl.Rotation.DEG_0,bl.Direction.FRONT),('far',5,bl.Rotation.DEG_180,bl.Direction.BACK)):\n            mount=part('11211',C.RED,x-1,y,2/3,rot=rot)\n            stud=mount.find_connector('stud',facing=facing,toward=(x,y,1))\n            spacer=bl.Element('3024',C.RED)\n            s=b.connect(spacer,spacer.find_connector('antistud'),to=stud)\n            wheel=bl.Element('43898',C.BLACK)\n            p=b.connect(wheel,wheel.find_connector('antistud'),to=s.find_connector('stud'),name=f'wheel_{side}_{i}')\n            hub=bl.Element('98138',C.YELLOW)\n            b.connect(hub,hub.find_connector('antistud'),to=p.find_connector('stud'),name=f'hub_{side}_{i}')\n    # Rounded stacked boiler blocks evoke turned wooden cylinders.\n    for x in (2,6):\n        for k in range(3):\n            part('6222',C.RED,x,1,5/3+k,name=f'boiler_{x}_{k}')\n    # A broad collar and a tall two-stud smokestack.\n    part('4032a',C.YELLOW,3,2,14/3,'chimney_collar')\n    for k in range(2):\n        part('3941',C.YELLOW,3,2,5+k,name=f'chimney_{k}')\n    part('4150',C.BLACK,3,2,7,'chimney_cap')\n    part('4032a',C.BLUE,7,2,14/3,'steam_dome')\n    part('4150',C.BLUE,7,2,5)\n    # Square blue cab, with deliberately simple square yellow window blocks.\n    for k in range(4):\n        if k<2:\n            for y in (1,3):\n                part('3001',C.BLUE,10,y,5/3+k)\n        else:\n            part('3001',C.BLUE,10,2,5/3+k)\n            for y in (1,4):\n                b.add(bl.brick(1,1,color=C.BLUE),(10,y,5/3+k))\n                b.add(bl.brick(2,1,color=C.YELLOW),(11,y,5/3+k),name=f'window_{y}_{k}')\n                b.add(bl.brick(1,1,color=C.BLUE),(13,y,5/3+k))\n    # Low, oversized red roof overhang.\n    part('3958',C.RED,9,0,17/3,'cab_roof')\n    # Little wagon: a yellow block body and chunky colored cargo.\n    for k in range(2):\n        for y in (1,3):\n            part('2456',C.YELLOW,17,y,5/3+k)\n    for y in (1,3):\n        part('3795',C.RED,17,y,11/3)\n    part('3003',C.BLUE,18,2,4,'cargo_blue')\n    part('3003',C.GREEN,20,2,4,'cargo_green')\n    return b\n\n\ndef run_tests():\n    b=create_build()\n    tests=TestContext(b)\n    tests.check_no_floating()\n    tests.check_no_collisions()\n    tests.check_connected(expected_components=1)\n    tests.check('At most 400 parts',b.brick_count<=400,str(b.brick_count))\n    tests.check('Ten decorative wheels',sum(n.startswith('wheel_') for n in b.names)==10)\n    tests.check('Two vehicles on shared low base',all(n in b.names for n in ('engine_chassis','wagon_chassis','base_long','base_short')))\n    tests.check('Stacked boiler and chimney',all(n in b.names for n in ('boiler_2_0','boiler_6_2','chimney_0','chimney_1','cab_roof')))\n    tests.check('Four bold toy colors',all(any(e.color==c for e in b.list_elements()) for c in (C.RED,C.YELLOW,C.BLUE,C.GREEN)))\n    return tests.report()\n"
+    },
+    {
+      "task": "model-066",
+      "prompt": "A small tree with a rounded green canopy bears three yellow money bags instead of fruit. Each bag has a narrow tied neck and hangs from a different branch. A little shovel rests beside a freshly dug hole at the base of the trunk.",
+      "code": "import bricklayer as bl\nfrom brickwright import TestContext\nC=bl.Color\n\ndef create_build():\n    b=bl.LegoBuild()\n    def add(pid,c,x,y,z,r=bl.Rotation.DEG_0,name=None):\n        return b.add(bl.Element(pid,c),(x,y,z),rotation=r,name=name)\n    def box(a,d,c):\n        b.add_raw(bl.fill_box(a,d,c))\n    # A rigid soil plinth. The opening is genuinely lower than the surrounding lawn.\n    add('91405',C.DARK_BROWN,0,0,0,name='foundation')\n    box((0,0,1/3),(16,3,4/3),C.REDDISH_BROWN)\n    box((0,3,1/3),(3,7,4/3),C.REDDISH_BROWN)\n    box((7,3,1/3),(16,7,4/3),C.REDDISH_BROWN)\n    box((0,7,1/3),(16,16,4/3),C.REDDISH_BROWN)\n    box((0,0,4/3),(16,3,5/3),C.OLIVE_GREEN)\n    box((0,3,4/3),(3,7,5/3),C.OLIVE_GREEN)\n    box((7,3,4/3),(16,7,5/3),C.OLIVE_GREEN)\n    box((0,7,4/3),(16,16,5/3),C.OLIVE_GREEN)\n    add('3031',C.DARK_BROWN,3,3,1/3,name='hole_floor')\n    # Low, irregular spoil heap next to the excavation.\n    for x,y,pid in [(1,3,'3003'),(1,5,'3022'),(3,7,'3003'),(5,1,'3022')]:\n        add(pid,C.DARK_TAN,x,y,5/3)\n    for x,y,z in [(1,3,8/3),(1,5,2),(3,7,8/3),(5,1,2)]:\n        add('15068',C.REDDISH_BROWN,x,y,z)\n    # Roots and seven-brick trunk.\n    for x,y,r in [(5,8,bl.Rotation.DEG_270),(9,8,bl.Rotation.DEG_90),(7,6,bl.Rotation.DEG_0),(7,10,bl.Rotation.DEG_180)]:\n        b.add(bl.slope(2,2,color=C.REDDISH_BROWN),(x,y,5/3),rotation=r)\n    for k in range(7):\n        add('3941',C.REDDISH_BROWN,7,8,5/3+k,name='trunk_'+str(k))\n    # Three individually identifiable woody limbs, bonded across the trunk.\n    b.add(bl.plate(10,2,color=C.REDDISH_BROWN),(3,8,26/3),name='cross_branch')\n    b.add(bl.plate(8,2,color=C.REDDISH_BROWN),(7,3,9),rotation=bl.Rotation.DEG_90,name='front_branch')\n    b.add(bl.plate(4,2,color=C.REDDISH_BROWN),(3,6,9),rotation=bl.Rotation.DEG_90,name='left_branch')\n    b.add(bl.plate(4,2,color=C.REDDISH_BROWN),(11,7,9),rotation=bl.Rotation.DEG_90,name='right_branch')\n    # Each sack is built around a rounded belly, sloping shoulders and a tied neck.\n    def bag():\n        m=bl.LegoBuild()\n        def raw(pid,c,x,y,z):\n            return m.add_raw(bl.Element(pid,c),bl.Pose(translation=bl.Position(x,y,z)))\n        raw('4032',C.YELLOW,0,0,0)\n        front=raw('11211',C.YELLOW,0,-0.5,1/3)\n        raw('3004',C.YELLOW,0,0.5,1/3)\n        raw('98100',C.YELLOW,0,0,4/3)\n        raw('4073',C.REDDISH_BROWN,0,0,7/3)\n        raw('4073',C.YELLOW,0,0,8/3)\n        raw('3062b',C.REDDISH_BROWN,0,0,3)\n        tag=bl.Element('3069bpw2',C.TAN)\n        m.connect(tag,tag.find_connector('antistud',toward=bl.Position(-0.5,0,0)),to=front.find_connector('stud',facing=bl.Direction.FRONT,toward=bl.Direction.RIGHT),target_rotation=bl.rotation_about(bl.Vec3(1,0,0),90))\n        return m\n    sack=bag()\n    for i,(x,y) in enumerate([(3.5,6.5),(12.5,7.5),(8.5,3.5)]):\n        b.add_raw(sack,bl.Pose(translation=bl.Position(x,y,5)),name='money_bag_'+str(i+1))\n    # Four large quarter domes form one rounded crown, on a cross-bonded deck.\n    for x,y in [(2,7),(11,7),(6,10)]:\n        add('2423',C.DARK_GREEN,x,y,28/3)\n    add('3022',C.DARK_GREEN,7,7,28/3)\n    b.add(bl.plate(8,6,color=C.DARK_GREEN),(4,6,29/3),name='canopy_core')\n    b.add(bl.plate(8,2,color=C.DARK_GREEN),(4,4,29/3))\n    for x,y,r in [(4,4,270),(8,4,0),(8,8,90),(4,8,180)]:\n        add('49612',C.GREEN,x,y,10,bl.Rotation(r//90),name='crown_'+str(r))\n    # The tool is clipped discreetly to the lawn, lying beside the dug hole.\n    clip=add('15712',C.DARK_TAN,9,3,5/3,name='shovel_rest')\n    shovel=bl.Element('3837',C.LIGHT_BLUISH_GRAY)\n    b.connect(shovel,'bar',to=clip.find_connector('clip'),target_rotation=bl.rotation_about(bl.Vec3(1,0,0),90),name='shovel')\n    for x,y in [(12,3),(13,12),(3,12),(10,13),(8,1)]:\n        add('4073',C.GREEN,x,y,5/3)\n    return b\n\ndef run_tests():\n    b=create_build()\n    tests=TestContext(b)\n    tests.check_no_floating()\n    tests.check_no_collisions()\n    tests.check_connected(expected_components=1)\n    tests.check('at most 400 pieces',b.brick_count<=400,str(b.brick_count))\n    tests.check('three suspended money bags',all('money_bag_'+str(i) in b.names for i in range(1,4)))\n    tests.check('excavated hole below lawn',b.named('hole_floor').alignment_box[1].z < 5/3)\n    tests.check('small shovel included','shovel' in b.names)\n    tests.check('broad stable foundation',b.named('foundation').width >= b.width-1)\n    bags=[b.named('money_bag_'+str(i)) for i in range(1,4)]\n    tests.check('bags clear of ground',all(p.bounding_box[0].z > 4 for p in bags))\n    tests.check('three narrow tied necks',sum(n for e,n in b.list_elements().items() if e.ldraw_id=='4073' and e.color==C.REDDISH_BROWN)==3)\n    tests.check('rounded green crown',sum(n for e,n in b.list_elements().items() if e.ldraw_id=='49612' and e.color==C.GREEN)==4)\n    return tests.report()\n"
+    }
+  ],
+  "config": {
+    "records_dir": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-012\\0shot\\attempt-01\\records",
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "max_validations": 50,
+    "max_turns": 100,
+    "max_cost": 2.0,
+    "build_timeout": 120.0,
+    "render_timeout": 300.0,
+    "request_timeout": 240.0,
+    "subagents_enabled": false,
+    "is_subagent": false,
+    "subagent_tiers": {
+      "openai": {
+        "smart": "openai/gpt-6-astra",
+        "balanced": "openai/gpt-6-sol",
+        "fast": "openai/gpt-6-luna"
+      },
+      "anthropic": {
+        "smart": "anthropic/claude-opus-4-8",
+        "balanced": "anthropic/claude-sonnet-5",
+        "fast": "anthropic/claude-haiku-4-5"
+      },
+      "google": {
+        "smart": "gemini/gemini-pro-latest",
+        "balanced": "gemini/gemini-flash-latest",
+        "fast": "gemini/gemini-flash-lite-latest"
+      }
+    },
+    "max_parallel_subagents": 4,
+    "subagent_max_turns": 100,
+    "subagent_max_cost": 1.0,
+    "max_critique_rounds": 0,
+    "critique_mode": "continue",
+    "critique_model": null,
+    "critique_effort": null,
+    "max_viewpoint_iterations": 6,
+    "viewpoint_model": null,
+    "viewpoint_effort": null
+  },
+  "dataset_root": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model"
+}

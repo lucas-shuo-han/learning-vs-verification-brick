@@ -1,0 +1,50 @@
+{
+  "pair_id": "pair-007",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-007\\2shot\\attempt-02\\records\\20261122-172052-a-slender-red-dragon-a579c52c",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 97,
+    "responses": 97,
+    "assets": 32,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 97,
+  "validations": 8,
+  "usage": {
+    "prompt_tokens": 14215893,
+    "completion_tokens": 168879,
+    "total_tokens": 14384772,
+    "cost_usd": 0.306189,
+    "known_cost_usd": 0.306189,
+    "prompt_tokens_details": {
+      "cached_tokens": 14153856
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 118098,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1056.454,
+    "llm": 922.439,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 79.687,
+      "write_build": 0.015,
+      "validate": 10.827,
+      "edit_build": 0.122,
+      "render": 35.296,
+      "finalize": 4.068
+    },
+    "other": 3.997
+  },
+  "semantic_review": "not_reviewed"
+}

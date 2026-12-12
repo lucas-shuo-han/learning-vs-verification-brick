@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "source_sha256": "0371d54e4a925ddcabb2b9a8ca92a9a4920d8603b8b531c82c15a7cbc2550a02",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Part budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Four round loco wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Four square caboose wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Vehicles coupled by a drawbar",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Tall flared chimney",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Square wheels rest flat on the deck",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Round wheels touch the deck",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Vehicles share one rail-free deck",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Pig in purple cap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Green face on the boiler",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Blue chimney and yellow details",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 8.0,
+    "depth": 20.0,
+    "height": 7.166666666666667
+  },
+  "brick_count": 120,
+  "stdout": ""
+}

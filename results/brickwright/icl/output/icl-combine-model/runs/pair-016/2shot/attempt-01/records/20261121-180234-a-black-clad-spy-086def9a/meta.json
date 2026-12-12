@@ -1,0 +1,111 @@
+{
+  "id": "20261121-180234-a-black-clad-spy-086def9a",
+  "created": "2026-11-21T18:02:34-08:00",
+  "status": "valid",
+  "validated_source_sha256": "a1ff64301a7d6638315eaa58f1f7d499c98bd7dbd97304858864a42ea31b7ced",
+  "exported_source_sha256": "a1ff64301a7d6638315eaa58f1f7d499c98bd7dbd97304858864a42ea31b7ced",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A black-clad spy hangs facedown on a thin cable through an open hatch into an office with an absurdly low ceiling. His body stretches horizontally just above the white tiled floor toward a computer terminal. A man bends double in the doorway and a woman hunches behind a desk, with filing cabinets almost touching the ceiling. The front is open to show the scene.\nRefer to and use BOTH preceding examples: example A (model-057) and example B (model-058). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 76,
+  "validations": 7,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 2,
+      "KeyError": 1
+    },
+    "failing_checks": {
+      "no_floating": 1,
+      "no_collisions": 1,
+      "connected": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 1,
+    "explore": 52,
+    "write_build": 1,
+    "validate": 7,
+    "edit_build": 3,
+    "multi_edit_build": 3,
+    "render": 8,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1631.012,
+    "llm": 1032.41,
+    "tools": {
+      "read_build": 0.002,
+      "explore": 63.875,
+      "write_build": 0.032,
+      "validate": 10.196,
+      "edit_build": 0.079,
+      "multi_edit_build": 0.071,
+      "render": 504.33,
+      "finalize": 16.419
+    },
+    "other": 3.598
+  },
+  "usage": {
+    "prompt_tokens": 8378378,
+    "completion_tokens": 137210,
+    "total_tokens": 8515588,
+    "cost_usd": 0.22471,
+    "known_cost_usd": 0.22471,
+    "prompt_tokens_details": {
+      "cached_tokens": 8345088
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 117114,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

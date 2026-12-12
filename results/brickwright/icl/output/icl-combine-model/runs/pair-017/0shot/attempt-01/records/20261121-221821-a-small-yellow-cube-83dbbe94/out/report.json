@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "source_sha256": "8dd7134a190ef628f0f4f111b585ae65dd7548066f8e09901a86d38972146a8f",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "yellow cube body",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "black caterpillar tracks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "transparent lava chamber",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two binocular eye lenses",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "metal hands",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pink blobs at different heights",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wide flared base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "narrow waist",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gray cap above the chamber",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 6.0,
+    "depth": 12.0,
+    "height": 8.5
+  },
+  "brick_count": 70,
+  "stdout": ""
+}

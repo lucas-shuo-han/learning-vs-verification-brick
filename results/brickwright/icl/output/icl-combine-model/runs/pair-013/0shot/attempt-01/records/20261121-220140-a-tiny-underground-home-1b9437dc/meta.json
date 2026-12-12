@@ -1,0 +1,111 @@
+{
+  "id": "20261121-220140-a-tiny-underground-home-1b9437dc",
+  "created": "2026-11-21T22:01:40-08:00",
+  "status": "valid",
+  "validated_source_sha256": "f9f3e8164a63e4c2bae08149e40f65fcd3a472b851b6c1cd56cd135cda01c2fa",
+  "exported_source_sha256": "f9f3e8164a63e4c2bae08149e40f65fcd3a472b851b6c1cd56cd135cda01c2fa",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A tiny underground home is built into a grassy hill with a round green door beneath an arched brick surround and small round windows on either side. Brown dirt blocks form the walls beneath the grass-covered roof and little chimney. The open back reveals a red bed, a crafting table, and a wall-mounted torch under a low ceiling. Flowers border the front path.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 64,
+  "validations": 14,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 2
+    },
+    "failing_checks": {
+      "no_floating": 2,
+      "no_collisions": 5,
+      "connected": 3,
+      "crafting table": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 2,
+    "explore": 15,
+    "write_build": 2,
+    "validate": 14,
+    "edit_build": 5,
+    "multi_edit_build": 10,
+    "render": 17,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 4464.306,
+    "llm": 1382.404,
+    "tools": {
+      "read_build": 0.014,
+      "explore": 19.317,
+      "write_build": 0.049,
+      "validate": 24.509,
+      "edit_build": 0.112,
+      "multi_edit_build": 0.216,
+      "render": 3023.698,
+      "finalize": 10.023
+    },
+    "other": 3.964
+  },
+  "usage": {
+    "prompt_tokens": 11063742,
+    "completion_tokens": 173062,
+    "total_tokens": 11236804,
+    "cost_usd": 0.287811,
+    "known_cost_usd": 0.287811,
+    "prompt_tokens_details": {
+      "cached_tokens": 11016960
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 152824,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

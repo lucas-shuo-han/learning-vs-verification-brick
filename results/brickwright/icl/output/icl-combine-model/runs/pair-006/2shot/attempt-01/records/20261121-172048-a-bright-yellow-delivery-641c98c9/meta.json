@@ -1,0 +1,113 @@
+{
+  "id": "20261121-172048-a-bright-yellow-delivery-641c98c9",
+  "created": "2026-11-21T17:20:48-08:00",
+  "status": "valid",
+  "validated_source_sha256": "ffd504f7b73fdb62384054fb4d1e6df44cfb9da9d330250d6365be1e5b257511",
+  "exported_source_sha256": "ffd504f7b73fdb62384054fb4d1e6df44cfb9da9d330250d6365be1e5b257511",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A bright-yellow delivery spaceship has the rounded hull of a submarine, red-rimmed circular portholes, and a cluster of bent periscopes on top. Three red tail fins surround its rear engine, and a large propeller projects from the back. A long-haired pilot peers from an open upper hatch. A short solid gray cradle supports the belly.\nRefer to and use BOTH preceding examples: example A (model-013) and example B (model-019). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 50,
+  "validations": 9,
+  "validation_failures": {
+    "build_errors": {
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_collisions": 1,
+      "Long haired pilot in open hatch": 1,
+      "Open hatch lid": 1,
+      "Short solid gray cradle": 1,
+      "Large propeller projects from the rear": 1,
+      "Short solid gray cradle supports the belly": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "explore": 24,
+    "write_build": 1,
+    "edit_build": 5,
+    "validate": 9,
+    "multi_edit_build": 4,
+    "render": 8,
+    "read_build": 4,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1033.973,
+    "llm": 919.742,
+    "tools": {
+      "explore": 26.113,
+      "write_build": 0.018,
+      "edit_build": 0.117,
+      "validate": 11.902,
+      "multi_edit_build": 0.112,
+      "render": 66.744,
+      "read_build": 0.022,
+      "finalize": 5.398
+    },
+    "other": 3.805
+  },
+  "usage": {
+    "prompt_tokens": 7173425,
+    "completion_tokens": 141554,
+    "total_tokens": 7314979,
+    "cost_usd": 0.223871,
+    "known_cost_usd": 0.223871,
+    "prompt_tokens_details": {
+      "cached_tokens": 7136128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 123295,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

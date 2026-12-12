@@ -1,0 +1,30 @@
+{
+  "pair_id": "pair-014",
+  "condition": "2shot",
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-014\\2shot\\attempt-01\\records\\20261121-175709-a-tiny-doughnut-shop-300a092a",
+  "max_turns": 100,
+  "accepted": false,
+  "finalized": false,
+  "archive": {
+    "tool_pairs_complete": false,
+    "asset_hashes_match": true,
+    "requests": 13,
+    "responses": 13,
+    "assets": 0,
+    "complete": false
+  },
+  "error": "Infrastructure failure: OpenBLAS memory allocation error; no new API request for >20 minutes. Worker stopped, all artifacts retained.",
+  "stop_reason": "infrastructure_failure",
+  "failure_category": "environment",
+  "turns": 13,
+  "validations": null,
+  "usage": {
+    "prompt_tokens": 1101168,
+    "completion_tokens": 93350,
+    "total_tokens": 1194518
+  },
+  "timing": {
+    "total": 3406.328662633896
+  },
+  "semantic_review": "not_reviewed"
+}

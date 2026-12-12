@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "source_sha256": "7c192aaa8d467dbac114fd203cc25081d841c315eeb991a8a6b092f91797b247",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two metal binocular eyes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hollow clear chamber",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wide flared foot narrowing to a waist",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tall chamber below the gray cap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lava blobs at different heights",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "large mass low, small blob high",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lamp base rests on both metal hands",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "eyes aimed at the glass",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cube-bodied",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 10.799999999999999,
+    "depth": 18.0,
+    "height": 16.666666666666664
+  },
+  "brick_count": 194,
+  "stdout": ""
+}

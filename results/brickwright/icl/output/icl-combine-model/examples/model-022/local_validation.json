@@ -1,0 +1,70 @@
+{
+  "task": "model-022",
+  "ok": true,
+  "parts": 349,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-022\\20261121-161832-a-square-green-creature-114e357a",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "d17d6fd62e1633c574d3cd5ea06598610009eca89ddc8dee0df0bfafe5ef7d0a",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two minecarts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Eight cart wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Four short creature legs",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Red and white cargo",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Square green head",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 16.0,
+        "depth": 24.0,
+        "height": 13.5
+      },
+      "brick_count": 349,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "task": "model-058",
+  "ok": true,
+  "parts": 93,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-058\\20261121-161952-a-narrow-office-has-4bdafb0b",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "bbef96425cccf29ecb3d78ee1f7e0ed617c23e8f5429be9ad62d642594d3cbfa",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two bent workers",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Low office",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Filing cabinets and desk",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Pendant below ceiling",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Cabinets nearly touch ceiling",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "stooping_man bent almost double",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "hunched_woman bent almost double",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 16.0,
+        "depth": 10.0,
+        "height": 4.833333333333333
+      },
+      "brick_count": 93,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "20261121-210531-a-tiny-red-locomotive-c72d1633",
+  "created": "2026-11-21T21:05:31-08:00",
+  "status": "valid",
+  "validated_source_sha256": "44aa35e491298947b7087bb0ec350e3a011fe8c2daa9136e126aac10b9a39034",
+  "exported_source_sha256": "44aa35e491298947b7087bb0ec350e3a011fe8c2daa9136e126aac10b9a39034",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A tiny red locomotive with a blue funnel, yellow boiler details, and a green circular front pulls a small caboose. A pink pig in a purple cap sits in the engine's open cab. The locomotive has four round wheels, while the caboose has four large square wheels resting on flat edges. Both vehicles stand on a shared base without rails.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 80,
+  "validations": 8,
+  "validation_failures": {
+    "build_errors": {
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_collisions": 2
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 2,
+    "explore": 37,
+    "write_build": 7,
+    "render": 14,
+    "validate": 8,
+    "edit_build": 8,
+    "multi_edit_build": 4,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 3704.835,
+    "llm": 1380.181,
+    "tools": {
+      "read_build": 0.008,
+      "explore": 47.684,
+      "write_build": 0.128,
+      "render": 2132.512,
+      "validate": 12.33,
+      "edit_build": 0.178,
+      "multi_edit_build": 0.093,
+      "finalize": 127.764
+    },
+    "other": 3.957
+  },
+  "usage": {
+    "prompt_tokens": 11607196,
+    "completion_tokens": 167549,
+    "total_tokens": 11774745,
+    "cost_usd": 0.285048,
+    "known_cost_usd": 0.285048,
+    "prompt_tokens_details": {
+      "cached_tokens": 11558400
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146817,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

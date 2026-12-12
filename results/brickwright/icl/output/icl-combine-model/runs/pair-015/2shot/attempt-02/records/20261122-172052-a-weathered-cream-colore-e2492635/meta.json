@@ -1,0 +1,111 @@
+{
+  "id": "20261122-172052-a-weathered-cream-colore-e2492635",
+  "created": "2026-11-22T17:20:52-08:00",
+  "status": "valid",
+  "validated_source_sha256": "45e383a2197e5e0e0d41e5a350fa7ebd87cca5bf0f796438c9ddad4c4677b784",
+  "exported_source_sha256": "45e383a2197e5e0e0d41e5a350fa7ebd87cca5bf0f796438c9ddad4c4677b784",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A weathered cream-colored farmhouse with a steep dark roof, small front porch, and uneven wooden siding stands on dry ground beside a tall spindly farm windmill. Nearby, a twisting gray waterspout rises from churning water beneath a broad cap of storm clouds. Three small sharks protrude at different heights and angles from the funnel, showing white bellies, fins, and open jaws.\nRefer to and use BOTH preceding examples: example A (model-053) and example B (model-067). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 76,
+  "validations": 22,
+  "validation_failures": {
+    "build_errors": {
+      "AttributeError": 1
+    },
+    "failing_checks": {
+      "no_floating": 4,
+      "no_collisions": 12,
+      "connected": 9,
+      "broad storm cap above the funnel": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "explore": 22,
+    "write_build": 3,
+    "validate": 22,
+    "multi_edit_build": 18,
+    "render": 9,
+    "edit_build": 3,
+    "read_build": 1,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1162.61,
+    "llm": 1042.572,
+    "tools": {
+      "explore": 23.523,
+      "write_build": 0.041,
+      "validate": 36.94,
+      "multi_edit_build": 0.252,
+      "render": 50.545,
+      "edit_build": 0.045,
+      "read_build": 0.003,
+      "finalize": 4.725
+    },
+    "other": 3.964
+  },
+  "usage": {
+    "prompt_tokens": 14589991,
+    "completion_tokens": 196478,
+    "total_tokens": 14786469,
+    "cost_usd": 0.337776,
+    "known_cost_usd": 0.337776,
+    "prompt_tokens_details": {
+      "cached_tokens": 14540800
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 162651,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

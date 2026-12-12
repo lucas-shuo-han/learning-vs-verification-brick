@@ -1,0 +1,206 @@
+[
+  {
+    "pair_id": "pair-001",
+    "rubric": "align",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-001",
+    "rubric": "design",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-002",
+    "rubric": "align",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-002",
+    "rubric": "design",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-003",
+    "rubric": "align",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-003",
+    "rubric": "design",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-005",
+    "rubric": "align",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-005",
+    "rubric": "design",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-006",
+    "rubric": "align",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-006",
+    "rubric": "design",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-008",
+    "rubric": "align",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-008",
+    "rubric": "design",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-009",
+    "rubric": "align",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-009",
+    "rubric": "design",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-010",
+    "rubric": "align",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-010",
+    "rubric": "design",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-011",
+    "rubric": "align",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-011",
+    "rubric": "design",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-013",
+    "rubric": "align",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-013",
+    "rubric": "design",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-014",
+    "rubric": "align",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-014",
+    "rubric": "design",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-015",
+    "rubric": "align",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-015",
+    "rubric": "design",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-016",
+    "rubric": "align",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-016",
+    "rubric": "design",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-017",
+    "rubric": "align",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-017",
+    "rubric": "design",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-018",
+    "rubric": "align",
+    "few_shot_vote_share": 0.5,
+    "winner": "order_disagreement"
+  },
+  {
+    "pair_id": "pair-018",
+    "rubric": "design",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-019",
+    "rubric": "align",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  },
+  {
+    "pair_id": "pair-019",
+    "rubric": "design",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-020",
+    "rubric": "align",
+    "few_shot_vote_share": 0.0,
+    "winner": "0shot"
+  },
+  {
+    "pair_id": "pair-020",
+    "rubric": "design",
+    "few_shot_vote_share": 1.0,
+    "winner": "2shot"
+  }
+]

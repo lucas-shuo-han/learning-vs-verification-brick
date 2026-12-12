@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "source_sha256": "3c6ef048e116dc10fe3672ac3ad7c02ef2b317fb4c513b6c907cd66e5a448372",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "uses at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "horned viking helmet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bright blue knight",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broad shovel present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "many sword blades in the throne",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tall throne back",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 8.1,
+    "depth": 12.3,
+    "height": 9.333333333333332
+  },
+  "brick_count": 78,
+  "stdout": ""
+}

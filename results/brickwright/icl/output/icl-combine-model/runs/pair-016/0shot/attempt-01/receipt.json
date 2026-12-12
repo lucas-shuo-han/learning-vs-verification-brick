@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-016",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-016\\0shot\\attempt-01\\records\\20261121-221348-a-black-clad-spy-cac4b92a",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 81,
+    "responses": 81,
+    "assets": 287,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 81,
+  "validations": 21,
+  "usage": {
+    "prompt_tokens": 13857330,
+    "completion_tokens": 181166,
+    "total_tokens": 14038496,
+    "cost_usd": 0.322987,
+    "known_cost_usd": 0.322987,
+    "prompt_tokens_details": {
+      "cached_tokens": 13780992
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 154138,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 2507.165,
+    "llm": 1279.384,
+    "tools": {
+      "explore": 18.6,
+      "write_build": 0.04,
+      "validate": 37.762,
+      "edit_build": 0.337,
+      "multi_edit_build": 0.187,
+      "read_build": 0.014,
+      "render": 1129.017,
+      "finalize": 36.667
+    },
+    "other": 5.157
+  },
+  "semantic_review": "not_reviewed"
+}

@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-019",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-019\\0shot\\attempt-01\\records\\20261121-225615-a-pelican-rides-a-7555a1a7",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 96,
+    "responses": 96,
+    "assets": 265,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 96,
+  "validations": 20,
+  "usage": {
+    "prompt_tokens": 20521217,
+    "completion_tokens": 241418,
+    "total_tokens": 20762635,
+    "cost_usd": 0.433339,
+    "known_cost_usd": 0.433339,
+    "prompt_tokens_details": {
+      "cached_tokens": 20451456
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 212584,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1668.832,
+    "llm": 1510.362,
+    "tools": {
+      "read_build": 0.018,
+      "explore": 46.577,
+      "write_build": 0.116,
+      "validate": 25.799,
+      "edit_build": 4.291,
+      "render": 72.116,
+      "multi_edit_build": 0.165,
+      "finalize": 5.343
+    },
+    "other": 4.045
+  },
+  "semantic_review": "not_reviewed"
+}

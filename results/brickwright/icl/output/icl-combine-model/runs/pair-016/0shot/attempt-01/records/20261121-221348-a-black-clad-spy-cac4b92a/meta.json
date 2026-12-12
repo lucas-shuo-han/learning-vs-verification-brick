@@ -1,0 +1,114 @@
+{
+  "id": "20261121-221348-a-black-clad-spy-cac4b92a",
+  "created": "2026-11-21T22:13:48-08:00",
+  "status": "valid",
+  "validated_source_sha256": "807eb8e9dac07e210065ca7a3c6f4afb6efa20e9d81dcc231f188cb0ffcbb53b",
+  "exported_source_sha256": "807eb8e9dac07e210065ca7a3c6f4afb6efa20e9d81dcc231f188cb0ffcbb53b",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A black-clad spy hangs facedown on a thin cable through an open hatch into an office with an absurdly low ceiling. His body stretches horizontally just above the white tiled floor toward a computer terminal. A man bends double in the doorway and a woman hunches behind a desk, with filing cabinets almost touching the ceiling. The front is open to show the scene.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 81,
+  "validations": 21,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 2,
+      "StopIteration": 1,
+      "ValueError": 1,
+      "KeyError": 1
+    },
+    "failing_checks": {
+      "no_floating": 3,
+      "no_collisions": 7,
+      "connected": 8,
+      "spy is horizontal": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "explore": 15,
+    "write_build": 1,
+    "validate": 21,
+    "edit_build": 16,
+    "multi_edit_build": 10,
+    "read_build": 4,
+    "render": 13,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 2507.165,
+    "llm": 1279.384,
+    "tools": {
+      "explore": 18.6,
+      "write_build": 0.04,
+      "validate": 37.762,
+      "edit_build": 0.337,
+      "multi_edit_build": 0.187,
+      "read_build": 0.014,
+      "render": 1129.017,
+      "finalize": 36.667
+    },
+    "other": 5.157
+  },
+  "usage": {
+    "prompt_tokens": 13857330,
+    "completion_tokens": 181166,
+    "total_tokens": 14038496,
+    "cost_usd": 0.322987,
+    "known_cost_usd": 0.322987,
+    "prompt_tokens_details": {
+      "cached_tokens": 13780992
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 154138,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

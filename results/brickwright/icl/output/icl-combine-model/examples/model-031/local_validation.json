@@ -1,0 +1,70 @@
+{
+  "task": "model-031",
+  "ok": true,
+  "parts": 199,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-031\\20261121-161857-a-small-yellow-cube-e8eab3b0",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "3c0870f44e5a4bd054b001b6b839e36b8b1012bcc2748b5f2e273ff9127855f1",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two binocular lenses",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Living green seedling",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Wide stable track stance",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Eyes gaze downward",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Boot held above tracks",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 14.799999999999999,
+        "depth": 15.0,
+        "height": 14.39822664125801
+      },
+      "brick_count": 199,
+      "stdout": ""
+    }
+  }
+}

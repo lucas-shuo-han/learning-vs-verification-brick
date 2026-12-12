@@ -1,0 +1,320 @@
+{
+  "scope": "Archived experiment files, excluding this manifest.",
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 263,
+      "sha256": "f7d26673ddc1f45cc2713387e2bb7d64d6205f158da613331962e34333c8b9cf"
+    },
+    {
+      "file": "ARTIFACTS.md",
+      "bytes": 588,
+      "sha256": "568223515187d6c83c345cfe80265e30e9025f6fd962724dde3d80712f3370bd"
+    },
+    {
+      "file": "code/brickwright-brickgpt/archive.py",
+      "bytes": 7815,
+      "sha256": "807cc1e9b8e20d970841b075902d5d282eff68a063b219f8f7810513ff37733d"
+    },
+    {
+      "file": "code/brickwright-brickgpt/run_experiment.py",
+      "bytes": 20083,
+      "sha256": "ed6cdade043848752868c8d6b33d2dd04141568b3215cf87e79061963a7d97b9"
+    },
+    {
+      "file": "code/remote_project/cache_vision_features.py",
+      "bytes": 5368,
+      "sha256": "d80c96aee8fe3d5f8e3a3d00bc1d9fb89f88508e84e11999954e746b2718ca8a"
+    },
+    {
+      "file": "code/remote_project/evaluate_local_brickwright.py",
+      "bytes": 16837,
+      "sha256": "b22d2d7656f3091168214ce04909faf51a1a958ce55728bacb03abb4ca7525bd"
+    },
+    {
+      "file": "code/remote_project/experiment_driver.py",
+      "bytes": 9522,
+      "sha256": "e20b950426b52a5160d8e68a2f48c21b2bba11f8cfc4cf896e13a67c7ae0f0ac"
+    },
+    {
+      "file": "code/remote_project/experiment_logic.py",
+      "bytes": 2602,
+      "sha256": "e5937cb275f321fff72ec4d1d2e325fe40e1b3753f69119f8f4af1a36448ae7f"
+    },
+    {
+      "file": "code/remote_project/prepare_sft_data.py",
+      "bytes": 12696,
+      "sha256": "0889dfbd3e820973f1e2b87cb34c161255ed6e9e35faa7d2a879664f548afb03"
+    },
+    {
+      "file": "code/remote_project/prepare_token_cache.py",
+      "bytes": 4480,
+      "sha256": "3d013306367ddaf1384c4a11af7af756604ddc815cd4c9ede34166e576da42b8"
+    },
+    {
+      "file": "code/remote_project/prepare_token_cache_fast.py",
+      "bytes": 2947,
+      "sha256": "7b80958d75f14dcf3c7cbcec1f55ca4132e06e4e78419c680dd7ae8a4c0395cb"
+    },
+    {
+      "file": "code/remote_project/prepare_transfer.py",
+      "bytes": 5431,
+      "sha256": "6421118654800305171d321d3697a8d7713f40689502615b70a8326f13b6373e"
+    },
+    {
+      "file": "code/remote_project/qwen35_generation.py",
+      "bytes": 1233,
+      "sha256": "0a26191f2abfa072c7764ae69b10ed81d433be9abedcb1ef8f330894a4deee17"
+    },
+    {
+      "file": "code/remote_project/qwen35_sampling.py",
+      "bytes": 778,
+      "sha256": "4de98af5f5ca50de3bd2d723feef5ae0e8a8606979b8f37e2efd1f84fa6afc6a"
+    },
+    {
+      "file": "code/remote_project/requirements-qwen35-kernels.txt",
+      "bytes": 247,
+      "sha256": "e028a20d262e71222d1e2fd6e2caf1dd471078fb56d2b9d386c1bcca76141cda"
+    },
+    {
+      "file": "code/remote_project/requirements-qwen35.txt",
+      "bytes": 144,
+      "sha256": "819150d40370dbed9c313b147a7d40c182cb9e2ee3cd7d663499677836cb5e92"
+    },
+    {
+      "file": "code/remote_project/run_curriculum_job.py",
+      "bytes": 975,
+      "sha256": "e22137a1677bfde67836ff934f0acb3e54921e5acb2f198381c19bfea167fd09"
+    },
+    {
+      "file": "code/remote_project/select_curriculum.py",
+      "bytes": 2358,
+      "sha256": "38df5ba50775ea74cd7f89f13d9edc3cafb22d4866a4003252060fd01fee01ff"
+    },
+    {
+      "file": "code/remote_project/test_driver_resume.py",
+      "bytes": 2754,
+      "sha256": "e50719ed75a1028dbc6851b71e1c878c7cc0c36dc08ad2936195a20f4615fa11"
+    },
+    {
+      "file": "code/remote_project/test_experiment_logic.py",
+      "bytes": 2676,
+      "sha256": "abdfeb1735874caa991ba5ab739df0e027530e7b6b03b7bae2335c4ed11a6f72"
+    },
+    {
+      "file": "code/remote_project/test_inference_server.py",
+      "bytes": 7132,
+      "sha256": "9389439bf7f783ddce67b471ac6d480ccc173e68d1dee670bd875ba0ad90f0bb"
+    },
+    {
+      "file": "code/remote_project/train_curriculum_2b.py",
+      "bytes": 12899,
+      "sha256": "29cc67d6c7bf88c450561e9b19fa0cf4b37a3546361dc12259f0c3ffd227f75a"
+    },
+    {
+      "file": "code/remote_project/train_epoch_2b.py",
+      "bytes": 13331,
+      "sha256": "36139e77e4d7fadec15e08783fb89b739f0ff40a4be5356df84ee6ffbdcd6737"
+    },
+    {
+      "file": "code/remote_project/train_lora.py",
+      "bytes": 7587,
+      "sha256": "e8b54f485dc188647f31e73379d33c5e9172868b3f7c64c315f22cedc66375c7"
+    },
+    {
+      "file": "code/remote_project/update_test_progress.py",
+      "bytes": 8923,
+      "sha256": "49eef48a515232f983544856aee6df5b20b16a03183ab86ed564bcd2beae3edd"
+    },
+    {
+      "file": "configs/adapter_config.json",
+      "bytes": 1296,
+      "sha256": "4feffd5fa7456f626f9b1bb75323715339da29f201ea567e56a3cef3e880bffa"
+    },
+    {
+      "file": "configs/evaluation.json",
+      "bytes": 702,
+      "sha256": "a5eaeeff9fd344eefc27a66bc72ad0719415d0ed46175148490ad056923f57b1"
+    },
+    {
+      "file": "configs/sft.json",
+      "bytes": 909,
+      "sha256": "ef87da75b100db5efbe03ae919912116ad91fc307e4356d1d42a263978b06de8"
+    },
+    {
+      "file": "configs/teacher.json",
+      "bytes": 591,
+      "sha256": "e2a1e37fe872a6bd50d0be82586a861f680a9194fa771dd4e9f35d110c1ae477"
+    },
+    {
+      "file": "data/evaluation_cases.json",
+      "bytes": 3204,
+      "sha256": "7b5a57ce7e9d851b2e9bbc04dc699df65e3504e82e660c6145bd96f11c6aeace"
+    },
+    {
+      "file": "data/split_manifest.json",
+      "bytes": 37955,
+      "sha256": "685cc9a9806a5772ae012823fdffe7cca0e43e3b6828769301b5765521bb4e21"
+    },
+    {
+      "file": "data/teacher_dataset_summary.json",
+      "bytes": 1787,
+      "sha256": "ed4bd2ba1feddb412cdf28742beb5127596c5040f981153e353551b0e509b568"
+    },
+    {
+      "file": "data/works.csv",
+      "bytes": 76110,
+      "sha256": "1948c26ace6976654173e8004a33e3c0ce5f71a5b91438b843aa8d4e55d6dddc"
+    },
+    {
+      "file": "docs/DATA.md",
+      "bytes": 3796,
+      "sha256": "a3a421d396251877f3be4bd30f12a8fcc3b998fa4023d77900bfabe941a61a0f"
+    },
+    {
+      "file": "docs/REPRODUCIBILITY.md",
+      "bytes": 4937,
+      "sha256": "c352f2b87422dc5732520f00951e5c1e034a51de5696f0b9c02aec380e6b1e74"
+    },
+    {
+      "file": "examples/student_loop/excerpt.json",
+      "bytes": 7643,
+      "sha256": "81fa218309b6ffe57c466319a7b4940138f44fcbfb3d37c431161ffa39ef902c"
+    },
+    {
+      "file": "examples/student_loop/README.md",
+      "bytes": 721,
+      "sha256": "8bb921eef25861c80663da205dc3c842fa9b299a314f9d13c828a26285f2181c"
+    },
+    {
+      "file": "examples/teacher_basket/build.py",
+      "bytes": 3674,
+      "sha256": "337102c9189b363811126a7876a3ea0a0cd7bb8606755a7e75ed8d9da20e32e1"
+    },
+    {
+      "file": "examples/teacher_basket/images/5739b40e75a07202e809babd81fb361b5cb3d3f11560ca1740e034bc5fe2387e.png",
+      "bytes": 129594,
+      "sha256": "5739b40e75a07202e809babd81fb361b5cb3d3f11560ca1740e034bc5fe2387e"
+    },
+    {
+      "file": "examples/teacher_basket/images/5e1c6e65cfc24faa2ddc2342b2e940220eb6b081b309cf8858e58e9da587d569.png",
+      "bytes": 134879,
+      "sha256": "5e1c6e65cfc24faa2ddc2342b2e940220eb6b081b309cf8858e58e9da587d569"
+    },
+    {
+      "file": "examples/teacher_basket/images/a44571c9936ddf203f8ed3d41cf4323fc34425296bb3947fab4030b44d3aaf01.png",
+      "bytes": 135215,
+      "sha256": "a44571c9936ddf203f8ed3d41cf4323fc34425296bb3947fab4030b44d3aaf01"
+    },
+    {
+      "file": "examples/teacher_basket/messages.json",
+      "bytes": 87020,
+      "sha256": "4d2b8d5d48ab3458f95ff2d455cd887493be1edc830d4e9ec1fc25ec2e5e0230"
+    },
+    {
+      "file": "examples/teacher_basket/README.md",
+      "bytes": 1119,
+      "sha256": "58529093617f59ee3785a22d5c94982466f26945063bafa042d1a973db385997"
+    },
+    {
+      "file": "examples/teacher_basket/result.json",
+      "bytes": 2915,
+      "sha256": "f476def8e3edfb02a1a12396ccf41303caced36f2c79805ae83dcce07a325e24"
+    },
+    {
+      "file": "examples/teacher_basket/turns.json",
+      "bytes": 19070,
+      "sha256": "6cfa7c1b9430e68a2164d75b8d1ce0a18f4e97fe92116206707d3b3ce7ebcc06"
+    },
+    {
+      "file": "EXPERIMENT.md",
+      "bytes": 7306,
+      "sha256": "5bba48d250a12da45edfb12e2dd20b75cbee266c9d1facde288387cd2af5637e"
+    },
+    {
+      "file": "figures/sft_loss_overall.png",
+      "bytes": 179206,
+      "sha256": "b0d0565b00a16c3c6375b1651267ee32bab35f690f53daae1a653e0341276517"
+    },
+    {
+      "file": "figures/teacher_basket.png",
+      "bytes": 135215,
+      "sha256": "a44571c9936ddf203f8ed3d41cf4323fc34425296bb3947fab4030b44d3aaf01"
+    },
+    {
+      "file": "licenses/Brickwright-LICENSE",
+      "bytes": 1097,
+      "sha256": "1680560b31ca6e7033d685b08690ce4ee4fe52869a93b1d5583ea8e29ba7def7"
+    },
+    {
+      "file": "prompts/system_message.json",
+      "bytes": 69445,
+      "sha256": "0ee689f32d406d6f23bea30a82e7bb0760994a63d45ccf29ebca3ce143520253"
+    },
+    {
+      "file": "prompts/tools.json",
+      "bytes": 7512,
+      "sha256": "4d33adc0919d8c1e28ddc7fb270ff7bd1c76916fadbb3ee1c1b0f198bb79439d"
+    },
+    {
+      "file": "provenance/brickwright_source_hashes.json",
+      "bytes": 28999,
+      "sha256": "a6cd775fe842720041eac87b1028e4e031c5e9b40d92503742c648f9dc9719df"
+    },
+    {
+      "file": "provenance/copied_sources.json",
+      "bytes": 8568,
+      "sha256": "ee23425ca0b7bfc7e9146e6b3a7e820867069c620d3ed5885ee3b77183a7962b"
+    },
+    {
+      "file": "provenance/final_checkpoint_record.json",
+      "bytes": 56,
+      "sha256": "6031091dda1bdfb03785b99dc7fabbe37296c4c1b036c90bc78ee4d8696f5f53"
+    },
+    {
+      "file": "README.md",
+      "bytes": 925,
+      "sha256": "9b989ff17740b2807350cb1619261dd28f988b87552bd410029f58ba0e38c0b4"
+    },
+    {
+      "file": "results/final_test.csv",
+      "bytes": 2772,
+      "sha256": "2441c497f34b6f850173ea18ac8dd740a14bb70807993b588070faf5ab8712f3"
+    },
+    {
+      "file": "results/paired_comparison.csv",
+      "bytes": 1172,
+      "sha256": "bb4c845ec40f3e23d665095bc23bdb014b689dedbb0aa969568385e5c1f42574"
+    },
+    {
+      "file": "results/paired_runs.csv",
+      "bytes": 4905,
+      "sha256": "8667286ffc334835144f93415821274758ab274f9a03ac4429cb75ea0ab1fcdf"
+    },
+    {
+      "file": "results/README.md",
+      "bytes": 2229,
+      "sha256": "77ecb03f115bc976d6c18ac57d7a8571140703730b51c324d09519673dc87263"
+    },
+    {
+      "file": "results/summary.json",
+      "bytes": 525,
+      "sha256": "066c2e16757d78a71b4a2db05f9dfb62f12a22678020ccd5b34c151b04d1541d"
+    },
+    {
+      "file": "results/training_metrics.csv",
+      "bytes": 39124,
+      "sha256": "e0ef382410bc8adcffda336cb5dd600a39afa779b642393004a0bac81728ac80"
+    },
+    {
+      "file": "scripts/plot_loss.py",
+      "bytes": 1323,
+      "sha256": "ab672fd08feb266afbdc79b99508ad37a1681d9b2ccb094fe31ae3e2913e2a12"
+    },
+    {
+      "file": "scripts/verify_bundle.py",
+      "bytes": 4254,
+      "sha256": "74495d87b8adea4f4b2fb4909933416c2f8bd3a1497b7dd53da49a8c8cd53bd2"
+    }
+  ]
+}

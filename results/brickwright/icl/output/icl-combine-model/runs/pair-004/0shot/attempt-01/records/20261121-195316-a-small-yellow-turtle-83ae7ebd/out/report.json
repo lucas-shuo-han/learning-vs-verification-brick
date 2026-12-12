@@ -1,0 +1,75 @@
+{
+  "ok": false,
+  "source_sha256": "b2e576a8c3cadd4b0bfd531979dddd00cbfd36f5b6c38b915693b74e2298be78",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": false,
+      "detail": "1 collisions: Plate  1 x  1 Round @ Position(10.5, 10.5, 2.667)  overlaps  Plate  1 x  1 Round @ Position(10.5, 10.5, 2.667)"
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within part budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "crystal ball present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "golden wand present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "red gem present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "thick round glasses",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pointed hat present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "turtle shell",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broad straw tail",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "model_parts_1_to_400",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 16.0,
+    "height": 10.499999999999998
+  },
+  "brick_count": 57,
+  "stdout": ""
+}

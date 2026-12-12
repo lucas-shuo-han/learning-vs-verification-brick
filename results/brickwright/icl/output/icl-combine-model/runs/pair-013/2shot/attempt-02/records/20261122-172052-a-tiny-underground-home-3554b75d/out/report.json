@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "source_sha256": "1de52b7e52dec0b4e172f71aa1ed249ddc06b5dfaa55dde2619b8a3087fa4905",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "round green door",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "arched brick surround over the door",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "round windows flank the door",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "red bed under the roof",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "crafting grid beside the torch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wall-mounted torch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "chimney rises through the grass",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grass covers the flat roof",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "flowers border the path",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "low ceiling over the occupant",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 28.0,
+    "depth": 16.0,
+    "height": 8.999999999999998
+  },
+  "brick_count": 364,
+  "stdout": ""
+}

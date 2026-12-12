@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "source_sha256": "d5f3f02d4263085173797cdf509d8f2c5d557a24579a40c5133c85216657fc44",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "At most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Penguin rides on top of blob",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Foot 4.5 dangles in the air",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Foot 9.5 dangles in the air",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Two round blob eyes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Broad red smile",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Hammer bigger than penguin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Penguin is blue with red cap",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 13.2,
+    "height": 23.166666666666668
+  },
+  "brick_count": 373,
+  "stdout": ""
+}

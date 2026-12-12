@@ -1,0 +1,44 @@
+{
+  "pair_id": "pair-013",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-013\\2shot\\attempt-01\\records\\20261121-175507-a-tiny-underground-home-b3f07b02",
+  "finalized": false,
+  "accepted": false,
+  "archive": {
+    "tool_pairs_complete": false,
+    "asset_hashes_match": true,
+    "requests": 7,
+    "responses": 7,
+    "assets": 0,
+    "complete": false
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\experiments\\combine_runner.py\", line 139, in worker\n    result = loop.run_agent(record, config, runtime=runtime)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\driver\\loop.py\", line 117, in run_agent\n    _run_builder_pass(run)\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\driver\\loop.py\", line 201, in _run_builder_pass\n    _run_tool_calls(run, tool_calls)\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\driver\\loop.py\", line 231, in _run_tool_calls\n    outcome = run.runtime.execute_tool(run.record, run.config, name, arguments)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\experiments\\combine_runtime.py\", line 117, in execute_tool\n    outcome = super().execute_tool(record, config, name, arguments)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\driver\\loop.py\", line 52, in execute_tool\n    return execute_tool(record, config, name, arguments)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\tools\\registry.py\", line 89, in execute_tool\n    return tool.handler(record, config, parsed)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\tools\\registry.py\", line 179, in _explore\n    result = explore(record, args.code, config)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\tools\\exploration.py\", line 34, in explore\n    return build_execution.run_guarded(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\tools\\build_execution.py\", line 69, in run_guarded\n    return run_in_subprocess(fn, args, timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\tools\\build_execution.py\", line 83, in run_in_subprocess\n    proc.start()\n  File \"E:\\anaconda3\\envs\\brick\\Lib\\multiprocessing\\process.py\", line 121, in start\n    self._popen = self._Popen(self)\n                  ^^^^^^^^^^^^^^^^^\n  File \"E:\\anaconda3\\envs\\brick\\Lib\\multiprocessing\\context.py\", line 337, in _Popen\n    return Popen(process_obj)\n           ^^^^^^^^^^^^^^^^^^\n  File \"E:\\anaconda3\\envs\\brick\\Lib\\multiprocessing\\popen_spawn_win32.py\", line 75, in __init__\n    hp, ht, pid, tid = _winapi.CreateProcess(\n                       ^^^^^^^^^^^^^^^^^^^^^^\nOSError: [WinError 1450] 系统资源不足，无法完成请求的服务。\n",
+  "stop_reason": "error",
+  "turns": 7,
+  "validations": 0,
+  "usage": {
+    "prompt_tokens": 247732,
+    "completion_tokens": 13279,
+    "total_tokens": 261011,
+    "cost_usd": 0.019017,
+    "known_cost_usd": 0.019017,
+    "prompt_tokens_details": {
+      "cached_tokens": 242304
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 12581,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 123.383,
+    "llm": 112.187,
+    "tools": {
+      "explore": 7.734
+    },
+    "other": 3.462
+  },
+  "semantic_review": "not_reviewed"
+}

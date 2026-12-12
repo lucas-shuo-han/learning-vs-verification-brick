@@ -1,0 +1,50 @@
+{
+  "pair_id": "pair-004",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-004\\0shot\\attempt-01\\records\\20261121-195316-a-small-yellow-turtle-83ae7ebd",
+  "finalized": false,
+  "accepted": false,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 100,
+    "responses": 100,
+    "assets": 267,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "max_turns",
+  "turns": 100,
+  "validations": 25,
+  "usage": {
+    "prompt_tokens": 23462019,
+    "completion_tokens": 258991,
+    "total_tokens": 23721010,
+    "cost_usd": 0.480727,
+    "known_cost_usd": 0.480727,
+    "prompt_tokens_details": {
+      "cached_tokens": 23362816
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 230731,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 4034.353,
+    "llm": 1609.803,
+    "tools": {
+      "read_build": 0.021,
+      "explore": 37.96,
+      "write_build": 0.07,
+      "validate": 41.506,
+      "edit_build": 0.421,
+      "multi_edit_build": 0.525,
+      "render": 2338.457
+    },
+    "other": 5.59
+  },
+  "semantic_review": "not_reviewed"
+}

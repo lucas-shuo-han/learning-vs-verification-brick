@@ -1,0 +1,50 @@
+{
+  "pair_id": "pair-001",
+  "condition": "2shot",
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-001\\2shot\\attempt-01\\records\\20261121-165052-a-squat-knight-in-d4e7c8c9",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 163,
+    "responses": 163,
+    "assets": 1056,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 163,
+  "validations": 26,
+  "usage": {
+    "prompt_tokens": 31572176,
+    "completion_tokens": 215061,
+    "total_tokens": 31787237,
+    "cost_usd": 0.475377,
+    "known_cost_usd": 0.475377,
+    "prompt_tokens_details": {
+      "cached_tokens": 31477376
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 166510,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1798.534,
+    "llm": 1567.779,
+    "tools": {
+      "read_build": 0.008,
+      "explore": 88.653,
+      "write_build": 0.013,
+      "validate": 43.276,
+      "multi_edit_build": 0.282,
+      "render": 85.643,
+      "edit_build": 0.18,
+      "finalize": 8.87
+    },
+    "other": 3.83
+  },
+  "semantic_review": "not_reviewed"
+}

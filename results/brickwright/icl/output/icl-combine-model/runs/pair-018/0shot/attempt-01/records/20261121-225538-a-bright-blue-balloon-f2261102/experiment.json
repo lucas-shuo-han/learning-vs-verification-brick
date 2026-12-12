@@ -1,0 +1,64 @@
+{
+  "pair": {
+    "pair_id": "pair-018",
+    "source_ids": [
+      "model-043",
+      "model-072"
+    ],
+    "target_prompt": "A bright-blue balloon dog has a rectangular tan pastry body topped with pink frosting. Rounded blue legs, a long muzzle, two upright ears, and a raised tail pinch together at the joints. A six-color rainbow streams behind it and steps down to support the sculpture above a small dark base dotted with white stars."
+  },
+  "condition": "0shot",
+  "examples": [
+    {
+      "task": "model-043",
+      "prompt": "A bright-blue balloon-dog sculpture stands on a white plinth. Its rounded segments pinch together at the joints, with a long muzzle, two upright ears, and a raised tail.",
+      "code": "import bricklayer as bl\nfrom brickwright import TestContext\n\nBLUE = bl.Color.BLUE\nWHITE = bl.Color.WHITE\n\n\ndef capsule(n=1, extra_plates=0):\n    \"\"\"A balloon bubble: narrow foot, swollen cylinder, and domed end.\"\"\"\n    b = bl.LegoBuild()\n    b.add_raw(bl.Element('24947', BLUE), name='lower_round')\n    z = 4/3\n    for i in range(n):\n        b.add_raw(bl.Element('3941', BLUE), bl.Pose(translation=bl.Position(0,0,z)))\n        z += 1\n    for i in range(extra_plates):\n        b.add_raw(bl.Element('4032', BLUE), bl.Pose(translation=bl.Position(0,0,z)))\n        z += 1/3\n    b.add_raw(bl.Element('30367c', BLUE), bl.Pose(translation=bl.Position(0,0,z)), name='upper_round')\n    return b\n\n\ndef create_build():\n    b = bl.LegoBuild()\n    # Two overlapping courses make the broad white display plinth rigid.\n    for y,d in [(0,6),(6,8),(14,6)]:\n        b.add(bl.plate(16,d,WHITE),(0,y,0))\n    for x in (0,8):\n        for y,d in [(0,8),(8,8),(16,4)]:\n            b.add(bl.plate(8,d,WHITE),(x,y,1/3))\n    feet={(6,6),(8,6),(6,13),(8,13)}\n    for x in range(0,16,2):\n        for y in range(0,20,2):\n            cells={(x+i,y+j) for i in range(2) for j in range(2)}\n            if cells & feet:\n                for xx,yy in sorted(cells):\n                    elem=bl.plate(1,1,WHITE) if (xx,yy) in feet else bl.tile(1,1,WHITE)\n                    b.add(elem,(xx,yy,2/3))\n            else:\n                b.add(bl.tile(2,2,WHITE),(x,y,2/3))\n    # Four rounded weight-bearing legs, anchored to the plinth studs.\n    for i,(x,y) in enumerate(sorted(feet)):\n        b.add_raw(capsule(2),bl.Pose(translation=bl.Position(x+.5,y+.5,1)),name=f'leg_{i}')\n    for label,y in [('front',6),('rear',13)]:\n        b.add(bl.plate(3,1,BLUE),(6,y,16/3),name=label+'_leg_twist')\n        b.add(bl.Element('87087' if label=='front' else '4070',BLUE),(7,y,17/3),rotation=bl.Rotation.DEG_180,name=label+'_joint')\n    # Horizontal belly joins both leg pairs through narrow end knots.\n    body=capsule(2,2)\n    b.connect(body,body.named('lower_round').find_connector('tube'),\n              to=b.named('front_joint').find_connector('stud',facing=bl.Direction.BACK),\n              target_rotation=bl.rotation_about(bl.Vec3(1,0,0),-90),name='body')\n    # Neck and raised tail rise from the shoulder and rump twists.\n    for name,joint in [('neck','front_joint'),('tail','rear_joint')]:\n        seg=capsule(1)\n        b.connect(seg,seg.named('lower_round').find_connector('tube'),\n                  to=b.named(joint).find_connector('stud',facing=bl.Direction.UP),name=name)\n    b.add(bl.Element('87087',BLUE),(7,6,10),name='head_joint')\n    muzzle=capsule(1)\n    b.connect(muzzle,muzzle.named('lower_round').find_connector('tube'),\n              to=b.named('head_joint').find_connector('stud',facing=bl.Direction.FRONT),\n              target_rotation=bl.rotation_about(bl.Vec3(1,0,0),90),name='long_muzzle')\n    b.add(bl.plate(3,1,BLUE),(6,6,11),name='ear_twist')\n    for i,x in enumerate((6.5,8.5)):\n        b.add_raw(capsule(1),bl.Pose(translation=bl.Position(x,6.5,34/3)),name=f'ear_{i}')\n    return b\n\n\ndef run_tests():\n    b=create_build()\n    tests=TestContext(b)\n    tests.check_no_floating()\n    tests.check_no_collisions()\n    tests.check_connected(expected_components=1)\n    tests.check('part budget', b.brick_count <=400, f'{b.brick_count} / 400 parts')\n    tests.check('four anchored legs',all(f'leg_{i}' in b.names for i in range(4)))\n    tests.check('two upright ears',all(b.named(f'ear_{i}').height>3 for i in range(2)))\n    tests.check('raised tail',b.named('tail').bounding_box[1].z>b.named('body').bounding_box[1].z+2)\n    tests.check('long muzzle',b.named('long_muzzle').depth>3.8)\n    tests.check('wide stable plinth',b.named('leg_0').bounding_box[0].z==1 and b.width>=16)\n    sculpture_names=['body','neck','tail','long_muzzle']+[f'ear_{i}' for i in range(2)]+[f'leg_{i}' for i in range(4)]\n    tests.check('blue rounded balloon segments',all(all(p.content.color == BLUE for p in b.named(n).content.flattened_placements) for n in sculpture_names))\n    tests.check('four stud-anchored feet',all(abs(b.named(f'leg_{i}').bounding_box[0].z-1)<1e-6 for i in range(4)))\n    return tests.report()\n"
+    },
+    {
+      "task": "model-072",
+      "prompt": "A gray cat has a rectangular tan pastry body with pink frosting. Its short legs and tail stick out around the pastry. A six-color rainbow streams behind it, stepping down to support the cat above a small dark base dotted with white stars.",
+      "code": "import bricklayer as bl\nfrom brickwright import TestContext\n\n\ndef cat_panel():\n    c=bl.LegoBuild()\n    def p(w,d,x,y,z,color,name=None):\n        return c.add(bl.plate(w,d,color),(x,y,z),name=name)\n    tan=bl.Color.TAN; gray=bl.Color.LIGHT_BLUISH_GRAY; pink=bl.Color.BRIGHT_PINK\n    # A thick baked rectangular biscuit, with an inset pink icing layer.\n    p(12,6,0,2,0,tan,'pastry_lower')\n    p(12,2,0,8,0,tan,'pastry_upper')\n    p(8,6,1,3,1/3,pink)\n    c.add(bl.plate(6,2,pink),(9,3,1/3),rotation=bl.Rotation.DEG_90)\n    # Exposed pastry rim.\n    for x in (0,11):\n        c.add(bl.plate(8,1,tan),(x,2,1/3),rotation=bl.Rotation.DEG_90)\n    p(10,1,1,2,1/3,tan)\n    p(10,1,1,9,1/3,tan)\n    # Sprinkle studs, deliberately sparse to retain a clear frosting silhouette.\n    for x,y in [(2,4),(5,4),(8,4),(3,6),(7,6),(9,7),(2,8),(6,8)]:\n        c.add(bl.Element('6141',bl.Color.DARK_PINK),(x,y,2/3))\n    # Four little pixel paws beneath the biscuit.\n    for x,y in [(1,0),(4,1),(8,0),(11,1)]:\n        p(2,2,x,1,-1/3,gray)\n        p(2,2,x,0,0,gray)\n    # Kinked tail on the trailing edge.\n    p(4,2,-3,5,-1/3,gray)\n    p(2,2,-3,5,0,gray)\n    p(2,2,-4,6,1/3,gray)\n    p(2,2,-4,7,2/3,gray)\n    # Large overlapping head plate bridges the face to the biscuit.\n    p(8,6,10,2,2/3,gray,'head')\n    p(4,2,12,1,1/3,gray)\n    p(2,2,10,8,2/3,gray)\n    p(2,2,16,8,2/3,gray)\n    p(2,2,10,7,1,gray)\n    p(2,2,16,7,1,gray)\n    # Face is a smooth, graphic pixel mosaic.\n    black=bl.Color.BLACK; white=bl.Color.WHITE\n    for x in range(10,18):\n        for y in range(2,8):\n            col=gray\n            if (x,y) in [(11,5),(12,5),(15,5),(16,5),(12,4),(16,4)]: col=black\n            if (x,y) in [(11,6),(15,6)]: col=white\n            if (x,y) in [(10,3),(17,3)]: col=pink\n            if (x,y) in [(13,4),(12,2),(13,2),(14,2),(15,2),(11,3),(15,3)]: col=black\n            if y==7 and x in (10,11,16,17): continue\n            c.add(bl.Element('3070b',col),(x,y,1))\n    for x in (10,17):\n        c.add(bl.Element('3070b',pink),(x,8,4/3))\n    return c\n\n\ndef create_build():\n    b=bl.LegoBuild()\n    dark=bl.Color.DARK_BLUE\n    for x in (0,16): b.add(bl.Element('92438',dark),(x,0,0))\n    b.add(bl.Element('92438',dark),(8,0,1/3))\n    for x in (0,24): b.add(bl.Element('41539',dark),(x,0,1/3))\n    # Six colored ribbons form a load-bearing pixel staircase.\n    colors=[bl.Color.DARK_PURPLE,bl.Color.BLUE,bl.Color.GREEN,bl.Color.YELLOW,bl.Color.ORANGE,bl.Color.RED]\n    mount=None\n    for r in range(9):\n        cells=[i for i in range(8) if 0 <= r-i//2 < 6]\n        if not cells: continue\n        z=2/3+r*4/3\n        for i in cells:\n            col=colors[r-i//2]\n            if i==7 and r==7:\n                mount=b.add(bl.Element('11211',col),(2+2*i,3,z),name='cat_mount')\n                b.add(bl.Element('3004',col),(2+2*i,4,z))\n            else:\n                b.add(bl.Element('3003',col),(2+2*i,3,z))\n        # Offset the cap joints from the brick joints, binding the staircase.\n        lo=2+2*min(cells); hi=4+2*max(cells)\n        x=lo\n        if r%2 and hi-lo>=4:\n            b.add(bl.plate(2,2,colors[r-min(cells)//2]),(x,3,z+1)); x+=2\n        while x<hi:\n            w=min(4,hi-x)\n            i=(x-2)//2\n            b.add(bl.plate(w,2,colors[r-i//2]),(x,3,z+1))\n            x+=w\n    panel=cat_panel()\n    source=panel.find_connector('antistud',toward=(2.5,4.5,0))\n    target=mount.find_connector('stud',facing=bl.Direction.FRONT,toward=bl.Direction.RIGHT)\n    spacer=bl.Element('3020',bl.Color.TAN)\n    backing=b.connect(spacer,spacer.find_connector('antistud',toward=bl.Direction.RIGHT),to=target,target_rotation=bl.rotation_about(bl.Vec3(1,0,0),90),name='backing')\n    panel_target=backing.find_connector('stud',toward=target.position)\n    b.connect(panel,source,to=panel_target,target_rotation=bl.rotation_about(bl.Vec3(1,0,0),90),name='cat')\n    # White stars and small stellar pinpricks across the midnight plinth.\n    for x,y in [(2,1),(8,6),(21,1),(28,5)]:\n        b.add(bl.Element('3024',bl.Color.WHITE),(x,y,2/3))\n        for dx,dy in [(-1,0),(1,0),(0,-1),(0,1)]:\n            b.add(bl.Element('3070b',bl.Color.WHITE),(x+dx,y+dy,2/3))\n    for x,y in [(5,6),(12,1),(18,6),(25,2),(30,1)]:\n        b.add(bl.Element('98138',bl.Color.WHITE),(x,y,2/3))\n    # Orient the decorated side toward the standard display camera.\n    display=bl.LegoBuild()\n    display.add(b,(0,0,0),rotation=bl.Rotation.DEG_180,name='scene')\n    return display\n\n\ndef run_tests():\n    build=create_build()\n    tests=TestContext(build)\n    tests.check_no_floating()\n    tests.check_no_collisions()\n    tests.check_connected(expected_components=1)\n    tests.check('At most 400 parts',build.brick_count<=400,str(build.brick_count))\n    palette={p.content.color for p in build.flattened_placements}\n    tests.check('Six rainbow colors',all(c in palette for c in [bl.Color.RED,bl.Color.ORANGE,bl.Color.YELLOW,bl.Color.GREEN,bl.Color.BLUE,bl.Color.DARK_PURPLE]))\n    tests.check('Pastry, frosting, gray cat and white stars',all(c in palette for c in [bl.Color.TAN,bl.Color.BRIGHT_PINK,bl.Color.LIGHT_BLUISH_GRAY,bl.Color.WHITE]))\n    tests.check('Elevated cat',build.named(['scene','cat']).bounding_box[0].z>4)\n    tests.check('Broad display footing',build.width >= 30 and build.depth >= 8)\n    tests.check('Stepped structural rainbow',len([p for p in build.flattened_placements if p.content.ldraw_id=='3003']) >= 40)\n    return tests.report()\n"
+    }
+  ],
+  "config": {
+    "records_dir": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-018\\0shot\\attempt-01\\records",
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "max_validations": 50,
+    "max_turns": 100,
+    "max_cost": 2.0,
+    "build_timeout": 120.0,
+    "render_timeout": 300.0,
+    "request_timeout": 240.0,
+    "subagents_enabled": false,
+    "is_subagent": false,
+    "subagent_tiers": {
+      "openai": {
+        "smart": "openai/gpt-6-astra",
+        "balanced": "openai/gpt-6-sol",
+        "fast": "openai/gpt-6-luna"
+      },
+      "anthropic": {
+        "smart": "anthropic/claude-opus-4-8",
+        "balanced": "anthropic/claude-sonnet-5",
+        "fast": "anthropic/claude-haiku-4-5"
+      },
+      "google": {
+        "smart": "gemini/gemini-pro-latest",
+        "balanced": "gemini/gemini-flash-latest",
+        "fast": "gemini/gemini-flash-lite-latest"
+      }
+    },
+    "max_parallel_subagents": 4,
+    "subagent_max_turns": 100,
+    "subagent_max_cost": 1.0,
+    "max_critique_rounds": 0,
+    "critique_mode": "continue",
+    "critique_model": null,
+    "critique_effort": null,
+    "max_viewpoint_iterations": 6,
+    "viewpoint_model": null,
+    "viewpoint_effort": null
+  },
+  "dataset_root": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model"
+}

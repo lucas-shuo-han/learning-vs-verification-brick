@@ -1,0 +1,60 @@
+{
+  "task": "model-069",
+  "ok": true,
+  "parts": 195,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-069\\20261121-162009-a-fleshy-purple-sea-12739722",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "c795106a9c1e74ac063629f2b21b4d8e605426db707f7b190c9bde1974681fdb",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Twenty rounded tentacles",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Clownfish has white bands and two eyes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Wide stable rock footing",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 16.0,
+        "depth": 12.0,
+        "height": 8.42044326156352
+      },
+      "brick_count": 195,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "20261121-225538-a-bright-blue-balloon-f2261102",
+  "created": "2026-11-21T22:55:38-08:00",
+  "status": "valid",
+  "validated_source_sha256": "787904aedab3a6ef66dfd295809037e76a296c53a28ca95a23fafb5f59389cd6",
+  "exported_source_sha256": "787904aedab3a6ef66dfd295809037e76a296c53a28ca95a23fafb5f59389cd6",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A bright-blue balloon dog has a rectangular tan pastry body topped with pink frosting. Rounded blue legs, a long muzzle, two upright ears, and a raised tail pinch together at the joints. A six-color rainbow streams behind it and steps down to support the sculpture above a small dark base dotted with white stars.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 69,
+  "validations": 21,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1
+    },
+    "failing_checks": {
+      "no_floating": 1,
+      "no_collisions": 1,
+      "connected": 1,
+      "four rounded legs": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "explore": 5,
+    "write_build": 3,
+    "validate": 21,
+    "render": 21,
+    "multi_edit_build": 3,
+    "edit_build": 15,
+    "read_build": 2,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1784.621,
+    "llm": 875.261,
+    "tools": {
+      "explore": 6.773,
+      "write_build": 0.054,
+      "validate": 29.312,
+      "render": 860.27,
+      "multi_edit_build": 0.092,
+      "edit_build": 0.33,
+      "read_build": 0.005,
+      "finalize": 7.758
+    },
+    "other": 4.766
+  },
+  "usage": {
+    "prompt_tokens": 8831904,
+    "completion_tokens": 117685,
+    "total_tokens": 8949589,
+    "cost_usd": 0.216275,
+    "known_cost_usd": 0.216275,
+    "prompt_tokens_details": {
+      "cached_tokens": 8756864
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 102632,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

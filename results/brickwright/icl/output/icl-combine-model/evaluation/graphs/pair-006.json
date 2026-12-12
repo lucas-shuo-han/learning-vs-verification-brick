@@ -1,0 +1,296 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a spaceship?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a hull?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Are there portholes?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there periscopes?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Are there tail fins?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there an engine?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a propeller?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a pilot?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a hatch?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a cradle?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Is there a belly?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the spaceship bright yellow?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the spaceship a delivery spaceship?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "relation",
+      "question": "Does the spaceship have a hull?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the hull rounded?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the hull shaped like a submarine?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "relation",
+      "question": "Does the spaceship have portholes?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Are the portholes circular?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Are the portholes red-rimmed?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Does the spaceship have periscopes?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Are the periscopes bent?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Are the periscopes arranged in a cluster?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "relation",
+      "question": "Are the periscopes on top of the spaceship?",
+      "dependencies": [
+        "q4",
+        "q1"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Are there exactly three tail fins?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Are the tail fins red?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Is the engine at the rear of the spaceship?",
+      "dependencies": [
+        "q6",
+        "q1"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Do the tail fins surround the engine?",
+      "dependencies": [
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Is the propeller large?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Does the propeller project from the back of the spaceship?",
+      "dependencies": [
+        "q7",
+        "q1"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "attribute",
+      "question": "Is the pilot long-haired?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "attribute",
+      "question": "Is the hatch open?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "attribute",
+      "question": "Is the hatch an upper hatch?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Does the pilot peer from the hatch?",
+      "dependencies": [
+        "q8",
+        "q9"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "attribute",
+      "question": "Is the cradle short?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "attribute",
+      "question": "Is the cradle solid?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "attribute",
+      "question": "Is the cradle gray?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Does the cradle support the belly?",
+      "dependencies": [
+        "q10",
+        "q11"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Is the belly part of the spaceship?",
+      "dependencies": [
+        "q11",
+        "q1"
+      ]
+    }
+  ]
+}

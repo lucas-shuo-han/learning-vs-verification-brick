@@ -1,0 +1,112 @@
+{
+  "id": "20261121-182947-a-bright-blue-balloon-f219c7b8",
+  "created": "2026-11-21T18:29:47-08:00",
+  "status": "valid",
+  "validated_source_sha256": "a5485494f7928ab380835ff819d8555f1c67b3d0f27e61e04547b1b98ca8fd8f",
+  "exported_source_sha256": "a5485494f7928ab380835ff819d8555f1c67b3d0f27e61e04547b1b98ca8fd8f",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A bright-blue balloon dog has a rectangular tan pastry body topped with pink frosting. Rounded blue legs, a long muzzle, two upright ears, and a raised tail pinch together at the joints. A six-color rainbow streams behind it and steps down to support the sculpture above a small dark base dotted with white stars.\nRefer to and use BOTH preceding examples: example A (model-043) and example B (model-072). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 32,
+  "validations": 8,
+  "validation_failures": {
+    "build_errors": {
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_floating": 1,
+      "no_collisions": 1,
+      "connected": 1,
+      "pink frosting caps the pastry": 1,
+      "rainbow supports the sculpture above the base": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "explore": 6,
+    "write_build": 1,
+    "validate": 8,
+    "edit_build": 2,
+    "multi_edit_build": 5,
+    "render": 8,
+    "read_build": 1,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1414.286,
+    "llm": 719.834,
+    "tools": {
+      "explore": 5.7,
+      "write_build": 0.018,
+      "validate": 11.061,
+      "edit_build": 0.034,
+      "multi_edit_build": 0.102,
+      "render": 670.186,
+      "read_build": 0.002,
+      "finalize": 4.078
+    },
+    "other": 3.271
+  },
+  "usage": {
+    "prompt_tokens": 3249058,
+    "completion_tokens": 95889,
+    "total_tokens": 3344947,
+    "cost_usd": 0.140103,
+    "known_cost_usd": 0.140103,
+    "prompt_tokens_details": {
+      "cached_tokens": 3230208
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 88170,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

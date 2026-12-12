@@ -1,0 +1,112 @@
+{
+  "id": "20261121-185514-a-blue-dolphin-with-f1e9be03",
+  "created": "2026-11-21T18:55:14-08:00",
+  "status": "valid",
+  "validated_source_sha256": "d0c543b9393a432ee97afc3474e51e02adfce34a3a405e038c2b178014445340",
+  "exported_source_sha256": "d0c543b9393a432ee97afc3474e51e02adfce34a3a405e038c2b178014445340",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A blue dolphin with a pale belly leaps over a fleshy purple sea anemone attached to a low coral rock. Rounded pink tentacles curl around a small orange clownfish beneath the dolphin. A bright rainbow arches behind the dolphin between soft white clouds, with gentle turquoise waves and a little burst of white spray supporting the scene.\nRefer to and use BOTH preceding examples: example A (model-069) and example B (model-070). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 78,
+  "validations": 25,
+  "validation_failures": {
+    "build_errors": {
+      "ValueError": 1,
+      "InvalidPartError": 2
+    },
+    "failing_checks": {
+      "no_floating": 2,
+      "no_collisions": 6,
+      "connected": 2,
+      "Spray column carries the dolphin": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "explore": 5,
+    "write_build": 3,
+    "multi_edit_build": 14,
+    "validate": 25,
+    "edit_build": 10,
+    "render": 18,
+    "read_build": 2,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 3479.943,
+    "llm": 1140.82,
+    "tools": {
+      "explore": 6.145,
+      "write_build": 0.055,
+      "multi_edit_build": 0.265,
+      "validate": 42.731,
+      "edit_build": 0.154,
+      "render": 2233.635,
+      "read_build": 0.012,
+      "finalize": 52.334
+    },
+    "other": 3.792
+  },
+  "usage": {
+    "prompt_tokens": 11924424,
+    "completion_tokens": 154534,
+    "total_tokens": 12078958,
+    "cost_usd": 0.268674,
+    "known_cost_usd": 0.268674,
+    "prompt_tokens_details": {
+      "cached_tokens": 11884672
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 128380,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

@@ -13,5 +13,5 @@ EXP-WO-001	Stage 4: fixed-prefix recoverability	Sec 5.2 + Fig 5	App A.3	ledger	v
 A1/M4/BC-002	Stage 4: live rollouts and fallback	Sec 5.3 + Table 2	App C	ledger	verified
 MECH-1	Stage 3: separate BrickGPT decoding study	Sec 4.3 + Fig 6	App A.2	ledger	verified
 DELAYED	Stage 5: delayed connectivity (offline)	Sec 5.4 or 6 + Fig 7	-	ledger	verified
-BRICKWRIGHT	Stage 5: tool-feedback agent + two-shot ICL (teammate)	Sec 6 short paragraph	App BrickWright (full, unchanged, 2 figures)	brickwright_h5.tex	teammate-reported
+BRICKWRIGHT	Exploratory ICL and agent distillation	Sec 6	Appendix E	results/brickwright/reproduce.py	Offline tables and figures
 BC-003	human audit	Limitations (not done)	-	-	not completed

@@ -1,0 +1,80 @@
+{
+  "task": "model-093",
+  "ok": true,
+  "parts": 105,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-093\\20261121-162031-a-slender-red-dragon-cfa67565",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "d237683514581afe9faab6fe8e19cc9d2f4042157a1e77b0681e71e6626228d7",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "at most 400 pieces",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two antlers and long whiskers",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "gold round gong",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "six pale belly segments",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "tail coils around feet",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide grounded display footing",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "mallet held above rim hand",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "slender upright body",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 24.0,
+        "depth": 12.0,
+        "height": 14.833333333333332
+      },
+      "brick_count": 105,
+      "stdout": ""
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 **An Empirical Study of Training–Inference Mismatch in Physically Constrained Generation**
 
-Bowen Deng, Lucas Han, Chenyang Zhang, Zhenyan Zhu — UC Berkeley CS182/282A final project, December 2026.
+Lucas Han, Bowen Deng, Chenyang Zhang, Zhenyan Zhu — UC Berkeley CS182/282A final project, December 2026.
 
 - Paper: [`paper/paper.pdf`](paper/paper.pdf) (LaTeX source in [`paper/final/`](paper/final/))
 - Trained LoRA checkpoints (ep1, ep5): [`checkpoints-v1` release](https://github.com/lucas-shuo-han/learning-vs-verification-brick/releases/tag/checkpoints-v1)
@@ -26,6 +26,7 @@ results/
   v3/                       main experiments: E1 training curves, M1/M2, data audit, rule ablation,
                             MECH-1 (BrickGPT), delayed connectivity, fallback audits (bc00*)
   exp_wo001/                fixed-prefix recoverability (600 prefixes), live-rollout (a1) and fallback (m4) analyses
+  brickwright/            Appendix E code, run records, training logs and offline figure/table reproduction
   distill_sft/              distillation of 96 validator-guided trajectories into Qwen2.5-1.5B
   paper/                    early SFT pilots (V1) and recognition judgments
 brickexp/, tools/           training, sampling, and Gurobi static-equilibrium evaluation code
@@ -65,9 +66,11 @@ pdflatex main && bibtex main && pdflatex main && pdflatex main
 | Live rollouts and fallback (Table 2) | `results/exp_wo001/a1/`, `results/exp_wo001/m4/`, `results/v3/bc002_fallback_audit/` | `paper/final/verify_v6_claims.py` |
 | BrickGPT decoding study (Fig. 4) | `results/v3/mech1/` | `paper/v5/make_figs_v5.py` |
 | Delayed connectivity (Fig. 7, offline only) | `results/v3/next/delayed.json` | `paper/v5/make_figs_v5.py` |
-| Early SFT pilots, agent distillation (appendix) | `results/paper/`, `results/distill_sft/` | `paper/final/verify_v6_claims.py` |
+| BrickWright combinations (Fig. 8, Table 5) | `results/brickwright/icl/` | `results/brickwright/reproduce.py` |
+| BrickWright distillation (Fig. 9, Tables 6–8) | `results/brickwright/distillation/` | `results/brickwright/reproduce.py` |
+| Early SFT pilots, agent distillation (Appendix D) | `results/paper/`, `results/distill_sft/` | `paper/final/verify_v6_claims.py` |
 
-The BrickWright appendix reports a teammate's separate agent project; its raw data are not in this repository.
+For [BrickWright (Appendix E)](results/brickwright/README.md), run `python results/brickwright/reproduce.py` after installing the Level A dependencies. The script reads the saved records and writes Figures 8–9 and Tables 5–8 to `output/brickwright/` without model calls or training.
 
 ## Limits
 
@@ -78,7 +81,7 @@ All checkpoint comparisons come from a single five-epoch training run, so checkp
 ```bibtex
 @misc{deng2026whenlearning,
   title  = {When Learning and Verification Disagree: An Empirical Study of Training--Inference Mismatch in Physically Constrained Generation},
-  author = {Deng, Bowen and Han, Lucas and Zhang, Chenyang and Zhu, Zhenyan},
+  author = {Han, Lucas and Deng, Bowen and Zhang, Chenyang and Zhu, Zhenyan},
   year   = {2026},
   note   = {UC Berkeley CS182/282A final project}
 }

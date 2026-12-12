@@ -1,0 +1,116 @@
+{
+  "id": "20261121-173804-a-red-steam-locomotive-1a751cb0",
+  "created": "2026-11-21T17:38:04-08:00",
+  "status": "valid",
+  "validated_source_sha256": "7600797aec1e31e97284353045f49a43d77b2f133fc63466662735631b142fe9",
+  "exported_source_sha256": "7600797aec1e31e97284353045f49a43d77b2f133fc63466662735631b142fe9",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A red steam locomotive with a pale grinning face and sharp teeth stands on eight long black spider legs above a short railway track. A rigid jointed metal arm rises from its roof and ends in a large open two-pronged claw reaching over the front. Two spider legs reach forward and black smoke rises from the chimney.\nRefer to and use BOTH preceding examples: example A (model-021) and example B (model-029). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 58,
+  "validations": 12,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1
+    },
+    "failing_checks": {
+      "no_floating": 2,
+      "no_collisions": 2,
+      "connected": 3,
+      "every leg reaches the ground": 1,
+      "six black wheels": 1,
+      "short track under the wheels": 2,
+      "sharp teeth": 1,
+      "arm reaches over the front": 1,
+      "claw open wide above the front": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 2,
+    "explore": 10,
+    "write_build": 1,
+    "validate": 12,
+    "edit_build": 7,
+    "multi_edit_build": 9,
+    "render": 16,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1020.906,
+    "llm": 865.503,
+    "tools": {
+      "read_build": 0.008,
+      "explore": 10.207,
+      "write_build": 0.027,
+      "validate": 16.743,
+      "edit_build": 0.157,
+      "multi_edit_build": 0.22,
+      "render": 117.772,
+      "finalize": 5.049
+    },
+    "other": 5.22
+  },
+  "usage": {
+    "prompt_tokens": 7406251,
+    "completion_tokens": 123834,
+    "total_tokens": 7530085,
+    "cost_usd": 0.202685,
+    "known_cost_usd": 0.202685,
+    "prompt_tokens_details": {
+      "cached_tokens": 7373440
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 109952,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

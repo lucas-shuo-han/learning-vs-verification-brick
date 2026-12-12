@@ -1,0 +1,72 @@
+{
+  "vqa_done": 37,
+  "vqa_total": 37,
+  "blind_votes_done": 68,
+  "blind_votes_total": 68,
+  "renders_done": 37,
+  "render_total": 37,
+  "conditions": {
+    "0shot": {
+      "n": 17,
+      "generation_denominator": 20,
+      "gated_vqa_mean": 0.9750182116190129,
+      "all_requirements_met": 13,
+      "finalized_builds": 17
+    },
+    "2shot": {
+      "n": 20,
+      "generation_denominator": 20,
+      "gated_vqa_mean": 0.9686516630943875,
+      "all_requirements_met": 11,
+      "finalized_builds": 20
+    }
+  },
+  "pairwise": {
+    "align": {
+      "paired_n": 17,
+      "planned_pairs": 17,
+      "few_shot_wins": 5,
+      "zero_shot_wins": 6,
+      "order_disagreements": 6,
+      "few_shot_vote_share": 0.47058823529411764
+    },
+    "design": {
+      "paired_n": 17,
+      "planned_pairs": 17,
+      "few_shot_wins": 5,
+      "zero_shot_wins": 7,
+      "order_disagreements": 5,
+      "few_shot_vote_share": 0.4411764705882353
+    }
+  },
+  "updated": 1795407188.5573456,
+  "missing_final_builds": [
+    {
+      "pair_id": "pair-004",
+      "condition": "0shot",
+      "stop_reason": "max_turns"
+    },
+    {
+      "pair_id": "pair-007",
+      "condition": "0shot",
+      "stop_reason": "max_turns"
+    },
+    {
+      "pair_id": "pair-012",
+      "condition": "0shot",
+      "stop_reason": "max_turns"
+    }
+  ],
+  "matched_vqa": {
+    "0shot": {
+      "n": 17,
+      "planned_n": 17,
+      "gated_mean": 0.9750182116190129
+    },
+    "2shot": {
+      "n": 17,
+      "planned_n": 17,
+      "gated_mean": 0.9796056717519112
+    }
+  }
+}

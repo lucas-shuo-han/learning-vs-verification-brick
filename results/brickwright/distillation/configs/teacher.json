@@ -1,0 +1,11 @@
+{
+  "requested_alias": "deepseek-v4-flash",
+  "returned_model_example": "deepseek-flash",
+  "caption_source": "BrickGPT / stabletext2brick_raw_v1",
+  "works": 275,
+  "prompt_source": "prompts/system_message.json",
+  "tools_source": "prompts/tools.json",
+  "suffix": "Once the result matches the description, finalize it. Do not repeatedly refine minor details.",
+  "student_targets": "Visible content and tool calls only; no reasoning_content or thinking_blocks.",
+  "note": "API alias and returned model are recorded separately; no immutable provider checkpoint is available."
+}

@@ -1,0 +1,2 @@
+# Optional causal convolution accelerator; core training has a correct torch fallback.
+causal-conv1d @ https://github.com/Dao-AILab/causal-conv1d/releases/download/v1.7.0/causal_conv1d-1.7.0%2Bcu11torch2.7cxx11abiTRUE-cp312-cp312-linux_x86_64.whl

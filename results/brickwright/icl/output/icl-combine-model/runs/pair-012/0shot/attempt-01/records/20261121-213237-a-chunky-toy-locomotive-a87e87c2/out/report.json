@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "source_sha256": "86a166f9c5988e7a0b050143a9b2fb045601dd472882975743d26ce0a938cfa4",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three tied-neck money bags",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "money bags are yellow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "each bag hangs from a different branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "small tree with a rounded green canopy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wheels are black and ride under the shared base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "a little shovel rests beside the tree trunk",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bold red, yellow, blue and green blocks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "model_parts_1_to_400",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 24.1,
+    "depth": 8.0,
+    "height": 9.416666666666668
+  },
+  "brick_count": 119,
+  "stdout": ""
+}

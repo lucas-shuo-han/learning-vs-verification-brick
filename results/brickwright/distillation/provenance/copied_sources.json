@@ -1,0 +1,170 @@
+[
+  {
+    "file": "figures/teacher_basket.png",
+    "source_relative_to_original_workspace": "output/progress_sum/teacher_basket.png",
+    "sha256": "a44571c9936ddf203f8ed3d41cf4323fc34425296bb3947fab4030b44d3aaf01"
+  },
+  {
+    "file": "figures/sft_loss_overall.png",
+    "source_relative_to_original_workspace": "output/progress_sum/sft_loss_overall.png",
+    "sha256": "b0d0565b00a16c3c6375b1651267ee32bab35f690f53daae1a653e0341276517"
+  },
+  {
+    "file": "results/training_metrics.csv",
+    "source_relative_to_original_workspace": "remote_project/output/overnight_20261122/training_metrics.csv",
+    "sha256": "e0ef382410bc8adcffda336cb5dd600a39afa779b642393004a0bac81728ac80"
+  },
+  {
+    "file": "provenance/final_checkpoint_record.json",
+    "source_relative_to_original_workspace": "remote_project/output/overnight_20261122/checkpoints/checkpoint_before_shutdown/checkpoint_complete.json",
+    "sha256": "6031091dda1bdfb03785b99dc7fabbe37296c4c1b036c90bc78ee4d8696f5f53"
+  },
+  {
+    "file": "configs/adapter_config.json",
+    "source_relative_to_original_workspace": "remote_project/output/overnight_20261122/checkpoints/checkpoint_before_shutdown/adapter_config.json",
+    "sha256": "4feffd5fa7456f626f9b1bb75323715339da29f201ea567e56a3cef3e880bffa"
+  },
+  {
+    "file": "prompts/system_message.json",
+    "source_relative_to_original_workspace": "remote_project/test_assets/system_message.json",
+    "sha256": "0ee689f32d406d6f23bea30a82e7bb0760994a63d45ccf29ebca3ce143520253"
+  },
+  {
+    "file": "prompts/tools.json",
+    "source_relative_to_original_workspace": "remote_project/test_assets/tools.json",
+    "sha256": "4d33adc0919d8c1e28ddc7fb270ff7bd1c76916fadbb3ee1c1b0f198bb79439d"
+  },
+  {
+    "file": "licenses/Brickwright-LICENSE",
+    "source_relative_to_original_workspace": "brickwright-brickgpt/source/LICENSE",
+    "sha256": "1680560b31ca6e7033d685b08690ce4ee4fe52869a93b1d5583ea8e29ba7def7"
+  },
+  {
+    "file": "code/remote_project/prepare_sft_data.py",
+    "source_relative_to_original_workspace": "remote_project/prepare_sft_data.py",
+    "sha256": "0889dfbd3e820973f1e2b87cb34c161255ed6e9e35faa7d2a879664f548afb03"
+  },
+  {
+    "file": "code/remote_project/prepare_transfer.py",
+    "source_relative_to_original_workspace": "remote_project/prepare_transfer.py",
+    "sha256": "6421118654800305171d321d3697a8d7713f40689502615b70a8326f13b6373e"
+  },
+  {
+    "file": "code/remote_project/prepare_token_cache.py",
+    "source_relative_to_original_workspace": "remote_project/prepare_token_cache.py",
+    "sha256": "3d013306367ddaf1384c4a11af7af756604ddc815cd4c9ede34166e576da42b8"
+  },
+  {
+    "file": "code/remote_project/prepare_token_cache_fast.py",
+    "source_relative_to_original_workspace": "remote_project/prepare_token_cache_fast.py",
+    "sha256": "7b80958d75f14dcf3c7cbcec1f55ca4132e06e4e78419c680dd7ae8a4c0395cb"
+  },
+  {
+    "file": "code/remote_project/cache_vision_features.py",
+    "source_relative_to_original_workspace": "remote_project/cache_vision_features.py",
+    "sha256": "d80c96aee8fe3d5f8e3a3d00bc1d9fb89f88508e84e11999954e746b2718ca8a"
+  },
+  {
+    "file": "code/remote_project/train_lora.py",
+    "source_relative_to_original_workspace": "remote_project/train_lora.py",
+    "sha256": "e8b54f485dc188647f31e73379d33c5e9172868b3f7c64c315f22cedc66375c7"
+  },
+  {
+    "file": "code/remote_project/train_epoch_2b.py",
+    "source_relative_to_original_workspace": "remote_project/train_epoch_2b.py",
+    "sha256": "36139e77e4d7fadec15e08783fb89b739f0ff40a4be5356df84ee6ffbdcd6737"
+  },
+  {
+    "file": "code/remote_project/train_curriculum_2b.py",
+    "source_relative_to_original_workspace": "remote_project/train_curriculum_2b.py",
+    "sha256": "29cc67d6c7bf88c450561e9b19fa0cf4b37a3546361dc12259f0c3ffd227f75a"
+  },
+  {
+    "file": "code/remote_project/select_curriculum.py",
+    "source_relative_to_original_workspace": "remote_project/select_curriculum.py",
+    "sha256": "38df5ba50775ea74cd7f89f13d9edc3cafb22d4866a4003252060fd01fee01ff"
+  },
+  {
+    "file": "code/remote_project/run_curriculum_job.py",
+    "source_relative_to_original_workspace": "remote_project/run_curriculum_job.py",
+    "sha256": "e22137a1677bfde67836ff934f0acb3e54921e5acb2f198381c19bfea167fd09"
+  },
+  {
+    "file": "code/remote_project/qwen35_generation.py",
+    "source_relative_to_original_workspace": "remote_project/qwen35_generation.py",
+    "sha256": "0a26191f2abfa072c7764ae69b10ed81d433be9abedcb1ef8f330894a4deee17"
+  },
+  {
+    "file": "code/remote_project/qwen35_sampling.py",
+    "source_relative_to_original_workspace": "remote_project/qwen35_sampling.py",
+    "sha256": "4de98af5f5ca50de3bd2d723feef5ae0e8a8606979b8f37e2efd1f84fa6afc6a"
+  },
+  {
+    "file": "code/remote_project/test_inference_server.py",
+    "source_relative_to_original_workspace": "remote_project/test_inference_server.py",
+    "sha256": "9389439bf7f783ddce67b471ac6d480ccc173e68d1dee670bd875ba0ad90f0bb"
+  },
+  {
+    "file": "code/remote_project/evaluate_local_brickwright.py",
+    "source_relative_to_original_workspace": "remote_project/evaluate_local_brickwright.py",
+    "sha256": "b22d2d7656f3091168214ce04909faf51a1a958ce55728bacb03abb4ca7525bd",
+    "original_source_sha256": "f06483122cae64253cb15587e286733d17b2299943d330ad990cf288889f31b0",
+    "handoff_modification": "Removed unfinished extension-specific code; retained evaluation behavior."
+  },
+  {
+    "file": "code/remote_project/experiment_logic.py",
+    "source_relative_to_original_workspace": "remote_project/experiment_logic.py",
+    "sha256": "e5937cb275f321fff72ec4d1d2e325fe40e1b3753f69119f8f4af1a36448ae7f",
+    "original_source_sha256": "38f3c4f2885d8d9f2a06355ba3f279f7301ba95c8d02d2498ca9cc934ced4c02",
+    "handoff_modification": "Removed unfinished extension-specific code; retained evaluation behavior."
+  },
+  {
+    "file": "code/remote_project/experiment_driver.py",
+    "source_relative_to_original_workspace": "remote_project/experiment_driver.py",
+    "sha256": "e20b950426b52a5160d8e68a2f48c21b2bba11f8cfc4cf896e13a67c7ae0f0ac",
+    "original_source_sha256": "1c8133d0b174d10913ea5aeb6ea24497245af3b8c29ce5280ac58a1a03a4f543",
+    "handoff_modification": "Removed unfinished extension-specific code; retained evaluation behavior."
+  },
+  {
+    "file": "code/remote_project/update_test_progress.py",
+    "source_relative_to_original_workspace": "remote_project/update_test_progress.py",
+    "sha256": "49eef48a515232f983544856aee6df5b20b16a03183ab86ed564bcd2beae3edd"
+  },
+  {
+    "file": "code/remote_project/test_experiment_logic.py",
+    "source_relative_to_original_workspace": "remote_project/test_experiment_logic.py",
+    "sha256": "abdfeb1735874caa991ba5ab739df0e027530e7b6b03b7bae2335c4ed11a6f72",
+    "original_source_sha256": "203afffdea8a6df252ceee5263c841f5e9e691d433719311efec72126297f69a",
+    "handoff_modification": "Removed unfinished extension-specific code; retained evaluation behavior."
+  },
+  {
+    "file": "code/remote_project/test_driver_resume.py",
+    "source_relative_to_original_workspace": "remote_project/test_driver_resume.py",
+    "sha256": "e50719ed75a1028dbc6851b71e1c878c7cc0c36dc08ad2936195a20f4615fa11"
+  },
+  {
+    "file": "code/remote_project/requirements-qwen35.txt",
+    "source_relative_to_original_workspace": "remote_project/requirements-qwen35.txt",
+    "sha256": "819150d40370dbed9c313b147a7d40c182cb9e2ee3cd7d663499677836cb5e92"
+  },
+  {
+    "file": "code/remote_project/requirements-qwen35-kernels.txt",
+    "source_relative_to_original_workspace": "remote_project/requirements-qwen35-kernels.txt",
+    "sha256": "e028a20d262e71222d1e2fd6e2caf1dd471078fb56d2b9d386c1bcca76141cda"
+  },
+  {
+    "file": "code/brickwright-brickgpt/run_experiment.py",
+    "source_relative_to_original_workspace": "brickwright-brickgpt/run_experiment.py",
+    "sha256": "ed6cdade043848752868c8d6b33d2dd04141568b3215cf87e79061963a7d97b9"
+  },
+  {
+    "file": "code/brickwright-brickgpt/archive.py",
+    "source_relative_to_original_workspace": "brickwright-brickgpt/archive.py",
+    "sha256": "807cc1e9b8e20d970841b075902d5d282eff68a063b219f8f7810513ff37733d"
+  },
+  {
+    "file": "examples/teacher_basket/build.py",
+    "source_relative_to_original_workspace": "brickwright-brickgpt/runs/sample-0001/attempt-001/records/20261121-173721-rectangular-basket-with-fe293904/build.py",
+    "sha256": "337102c9189b363811126a7876a3ea0a0cd7bb8606755a7e75ed8d9da20e32e1"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "task": "model-035",
+  "ok": true,
+  "parts": 203,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-035\\20261121-161902-an-elderly-wizard-sits-8561954b",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "d52c911d18adc98a703e4c02ad5c0070371efa8a1dd512ed7c53c4db0b087cdf",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two hemispheres make the crystal",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "hand above crystal",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide stable foundation",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 16.0,
+        "depth": 16.0,
+        "height": 14.166666666666668
+      },
+      "brick_count": 203,
+      "stdout": ""
+    }
+  }
+}

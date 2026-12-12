@@ -1,0 +1,65 @@
+{
+  "task": "model-021",
+  "ok": true,
+  "parts": 232,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-021\\20261121-161827-a-red-steam-locomotive-652c86aa",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "6b11ee616345ce6004eed3288e86eb05228b4ad6109899cabd33e9819be9e186",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part limit",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "eight legs",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "six suspended wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide stable eight-foot stance",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two forward reaching legs",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 32.0,
+        "depth": 34.0,
+        "height": 22.833333333333332
+      },
+      "brick_count": 232,
+      "stdout": ""
+    }
+  }
+}

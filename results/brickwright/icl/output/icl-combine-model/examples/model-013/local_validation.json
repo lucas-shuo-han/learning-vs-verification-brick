@@ -1,0 +1,80 @@
+{
+  "task": "model-013",
+  "ok": true,
+  "parts": 299,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-013\\20261121-161807-a-bright-yellow-submarin-915f10d0",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "b1179baffcb7361240312d2ca5e2a1c09bec00e156f55cd4ca4f56c5f9f09603",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Eight red circular porthole rims",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Three bent periscopes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Open vertical hatch",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Long-haired crewman",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Large rear propeller",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Broad stable keel",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Predominantly bright yellow",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 25.799999999999994,
+        "depth": 10.399999999999999,
+        "height": 12.038984375
+      },
+      "brick_count": 299,
+      "stdout": ""
+    }
+  }
+}

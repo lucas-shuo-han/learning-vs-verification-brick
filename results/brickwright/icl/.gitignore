@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+temp/
+work/
+raw_archives/
+*.zip
+brickwright/ldraw-library/
+brickwright/packages/bricklayer/src/bricklayer/ldraw/meshes/
+brickwright/packages/bricklayer/src/bricklayer/ldraw/part_connectivity.json
+brickwright/packages/bricklayer/src/bricklayer/ldraw/part_geometry.json
+brickwright/packages/bricklayer/src/bricklayer/ldraw/part_taxonomy.json

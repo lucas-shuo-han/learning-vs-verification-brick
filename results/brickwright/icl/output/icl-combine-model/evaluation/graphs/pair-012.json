@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a toy locomotive?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a wagon?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a shared base?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there geometric blocks?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Are there wheels?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a tree?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a tree canopy?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Are there branches?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a tree trunk?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Are there money bags?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Is there a shovel?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the toy locomotive chunky?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the wagon low?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is at least one geometric block bold red?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is at least one geometric block bold yellow?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is at least one geometric block bold blue?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is at least one geometric block bold green?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Are the wheels black?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Are the wheels decorative?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the tree small?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Is the tree canopy rounded?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the tree canopy green?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Are the money bags yellow?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Are the money bags tied-neck?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the shovel little?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Is the toy locomotive built from geometric blocks?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Is the wagon built from geometric blocks?",
+      "dependencies": [
+        "q2",
+        "q4"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Is the toy locomotive on the shared base?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the wagon on the shared base?",
+      "dependencies": [
+        "q2",
+        "q3"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Are the wheels on the shared base?",
+      "dependencies": [
+        "q5",
+        "q3"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Does the wagon carry the tree?",
+      "dependencies": [
+        "q2",
+        "q6"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the tree canopy on the tree?",
+      "dependencies": [
+        "q6",
+        "q7"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Are the branches on the tree?",
+      "dependencies": [
+        "q6",
+        "q8"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Is the tree trunk on the tree?",
+      "dependencies": [
+        "q6",
+        "q9"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "attribute",
+      "question": "Are there three money bags?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Does the tree canopy bear the money bags?",
+      "dependencies": [
+        "q7",
+        "q10"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the tree canopy free of fruit?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Does each money bag hang from a branch?",
+      "dependencies": [
+        "q10",
+        "q8"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Do the money bags hang from different branches?",
+      "dependencies": [
+        "q10",
+        "q8"
+      ]
+    },
+    {
+      "key": "q40",
+      "type": "relation",
+      "question": "Does the shovel rest beside the tree trunk?",
+      "dependencies": [
+        "q11",
+        "q9"
+      ]
+    }
+  ]
+}

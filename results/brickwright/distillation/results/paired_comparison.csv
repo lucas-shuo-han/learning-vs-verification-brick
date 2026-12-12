@@ -1,0 +1,10 @@
+﻿sample_id,seed,caption,base_stop_reason,sft_stop_reason,base_turns,sft_turns,base_finalized,sft_finalized
+sample-0086,42,Compact bed with layered horizontal surfaces and vertical sections.,repeated_action,repeated_action,5,8,False,False
+sample-0086,43,Compact bed with layered horizontal surfaces and vertical sections.,max_turns,max_turns,30,30,False,False
+sample-0086,44,Compact bed with layered horizontal surfaces and vertical sections.,repeated_action,max_turns,7,30,False,False
+sample-0169,42,Rectangular basket with attached handles on opposite sides.,repeated_action,repeated_action,8,14,False,False
+sample-0169,43,Rectangular basket with attached handles on opposite sides.,repeated_action,repeated_action,10,18,False,False
+sample-0169,44,Rectangular basket with attached handles on opposite sides.,repeated_action,repeated_action,22,7,False,False
+sample-0549,42,Bench with a backrest and leg supports.,repeated_action,max_turns,4,30,False,False
+sample-0549,43,Bench with a backrest and leg supports.,max_turns,repeated_action,30,12,False,False
+sample-0549,44,Bench with a backrest and leg supports.,repeated_action,repeated_action,11,18,False,False

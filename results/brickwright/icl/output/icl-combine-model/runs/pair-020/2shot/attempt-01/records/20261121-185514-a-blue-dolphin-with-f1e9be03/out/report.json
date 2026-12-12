@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "source_sha256": "d0c543b9393a432ee97afc3474e51e02adfce34a3a405e038c2b178014445340",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "At most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dolphin has pale belly and dorsal fin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Clownfish nested in the anemone",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Rainbow spans the scene",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dolphin leaps clear above the tentacles",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Spray column carries the dolphin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Clownfish is orange and tucked below the dolphin",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 32.0,
+    "depth": 16.0,
+    "height": 16.833333333333332
+  },
+  "brick_count": 382,
+  "stdout": ""
+}

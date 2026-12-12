@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "source_sha256": "9659b275ec5fd8a2468ee52de95439b307b222c66c8cd1708971fc572397473d",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three tied-neck money bags",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "little shovel rests on the wagon",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "rounded green canopy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three separate branches",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ten decorative black wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bold red, yellow, blue and green blocks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bags hang above the wagon bed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "each bag hangs from its own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bags hang clear of each other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "shared low base under both vehicles",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 24.0,
+    "depth": 8.0,
+    "height": 8.5
+  },
+  "brick_count": 141,
+  "stdout": ""
+}

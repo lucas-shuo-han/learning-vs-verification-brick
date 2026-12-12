@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "source_sha256": "b8a75c07d311addc41bc717f7057bbad4e0bf84288b7cf31f1ae79e12dc3cde1",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "black brows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "black eyes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "crown is white",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bill protrudes forward",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "leek is three duck heights",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "white cut end points forward",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "round green leaf shield",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "shield is a broad disc",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duck stands on the black bench",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "curved black bench back",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lantern arches above the duck",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pale mushrooms beside a bench leg",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 30.4,
+    "height": 13.500000000000002
+  },
+  "brick_count": 98,
+  "stdout": ""
+}

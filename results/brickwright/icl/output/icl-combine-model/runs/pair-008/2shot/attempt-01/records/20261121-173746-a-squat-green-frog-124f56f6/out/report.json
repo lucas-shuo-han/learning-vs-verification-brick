@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "source_sha256": "b661ef599f8a4688d5fcd186b391dc0ca63f6cf9c5ef59bf38a404f426439f8b",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "six broad webbed feet on the ground",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two bulbous eyes above the mouth",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frog pilot sits inside the mouth",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one enormous claw, one small claw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "small claw holds the grey rock",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "squat proportions",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 26.0,
+    "depth": 22.0,
+    "height": 8.833333333333334
+  },
+  "brick_count": 142,
+  "stdout": ""
+}

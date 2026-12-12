@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-008",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-008\\0shot\\attempt-01\\records\\20261121-204947-a-squat-green-frog-d44ac3fa",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 89,
+    "responses": 89,
+    "assets": 717,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 89,
+  "validations": 25,
+  "usage": {
+    "prompt_tokens": 18508099,
+    "completion_tokens": 225581,
+    "total_tokens": 18733680,
+    "cost_usd": 0.395351,
+    "known_cost_usd": 0.395351,
+    "prompt_tokens_details": {
+      "cached_tokens": 18461824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 203245,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 5038.02,
+    "llm": 1956.269,
+    "tools": {
+      "read_build": 0.01,
+      "explore": 18.416,
+      "write_build": 0.168,
+      "validate": 35.531,
+      "multi_edit_build": 0.342,
+      "edit_build": 0.223,
+      "render": 2934.463,
+      "finalize": 89.079
+    },
+    "other": 3.519
+  },
+  "semantic_review": "not_reviewed"
+}

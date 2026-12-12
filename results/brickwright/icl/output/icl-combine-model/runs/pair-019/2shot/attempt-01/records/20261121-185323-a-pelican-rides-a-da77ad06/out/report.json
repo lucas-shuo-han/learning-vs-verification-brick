@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "source_sha256": "71592e0e5ac97d704b56acafd36e7f5b55f1a89fb1c0f92625005fe4794983bd",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "within part budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "single black wheel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wheel touches the base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "clear brace under the frame",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wings spread wide",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pelican feet on opposite pedals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frog stands beside the unicycle on the base",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frog looks towards the rider",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pelican rides high above the frog",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base carries both riders",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "frog is bright green",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "long bill over a throat pouch",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 20.0,
+    "depth": 15.0,
+    "height": 15.166666666666668
+  },
+  "brick_count": 85,
+  "stdout": ""
+}

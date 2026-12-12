@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-020",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-020\\0shot\\attempt-01\\records\\20261121-225855-a-blue-dolphin-with-af7097af",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 74,
+    "responses": 74,
+    "assets": 437,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 74,
+  "validations": 20,
+  "usage": {
+    "prompt_tokens": 11584079,
+    "completion_tokens": 187480,
+    "total_tokens": 11771559,
+    "cost_usd": 0.304551,
+    "known_cost_usd": 0.304551,
+    "prompt_tokens_details": {
+      "cached_tokens": 11549824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 157724,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1547.466,
+    "llm": 1136.493,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 21.17,
+      "write_build": 0.105,
+      "validate": 28.379,
+      "render": 351.011,
+      "edit_build": 0.154,
+      "multi_edit_build": 0.15,
+      "finalize": 6.146
+    },
+    "other": 3.855
+  },
+  "semantic_review": "not_reviewed"
+}

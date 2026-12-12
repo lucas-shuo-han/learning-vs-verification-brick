@@ -1,0 +1,29 @@
+{
+  "t30": {
+    "completed": 10,
+    "finalized": 0,
+    "loops": 9,
+    "errors": 0,
+    "repeated_rounds": 23,
+    "model": "sft_final",
+    "split": "test"
+  },
+  "b0": {
+    "completed": 9,
+    "finalized": 0,
+    "loops": 7,
+    "errors": 0,
+    "repeated_rounds": 18,
+    "model": "base",
+    "split": "validation"
+  },
+  "l30": {
+    "completed": 9,
+    "finalized": 0,
+    "loops": 6,
+    "errors": 0,
+    "repeated_rounds": 22,
+    "model": "sft_final",
+    "split": "validation"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "20261121-225615-a-pelican-rides-a-7555a1a7",
+  "created": "2026-11-21T22:56:15-08:00",
+  "status": "valid",
+  "validated_source_sha256": "66b8332ef1fcd13d6767faac5d48accdfaa6e031a815dff3649c7ec87eb0a9a1",
+  "exported_source_sha256": "66b8332ef1fcd13d6767faac5d48accdfaa6e031a815dff3649c7ec87eb0a9a1",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A pelican rides a red unicycle with its feet on opposite pedals and its wings extended for balance. The single black wheel touches a small base and a discreet clear brace supports the frame. A bright-green frog with round raised eyes stands beside the unicycle on the same base, looking up at the rider.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 96,
+  "validations": 20,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1,
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_floating": 1,
+      "no_collisions": 4,
+      "connected": 5,
+      "clear brace ties base to frame": 1,
+      "bright green frog on the base": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 6,
+    "explore": 40,
+    "write_build": 4,
+    "validate": 20,
+    "edit_build": 11,
+    "render": 11,
+    "multi_edit_build": 7,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1668.832,
+    "llm": 1510.362,
+    "tools": {
+      "read_build": 0.018,
+      "explore": 46.577,
+      "write_build": 0.116,
+      "validate": 25.799,
+      "edit_build": 4.291,
+      "render": 72.116,
+      "multi_edit_build": 0.165,
+      "finalize": 5.343
+    },
+    "other": 4.045
+  },
+  "usage": {
+    "prompt_tokens": 20521217,
+    "completion_tokens": 241418,
+    "total_tokens": 20762635,
+    "cost_usd": 0.433339,
+    "known_cost_usd": 0.433339,
+    "prompt_tokens_details": {
+      "cached_tokens": 20451456
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 212584,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

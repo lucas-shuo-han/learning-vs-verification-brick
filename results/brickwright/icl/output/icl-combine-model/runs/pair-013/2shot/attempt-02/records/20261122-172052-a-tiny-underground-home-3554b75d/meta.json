@@ -1,0 +1,109 @@
+{
+  "id": "20261122-172052-a-tiny-underground-home-3554b75d",
+  "created": "2026-11-22T17:20:52-08:00",
+  "status": "valid",
+  "validated_source_sha256": "1de52b7e52dec0b4e172f71aa1ed249ddc06b5dfaa55dde2619b8a3087fa4905",
+  "exported_source_sha256": "1de52b7e52dec0b4e172f71aa1ed249ddc06b5dfaa55dde2619b8a3087fa4905",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A tiny underground home is built into a grassy hill with a round green door beneath an arched brick surround and small round windows on either side. Brown dirt blocks form the walls beneath the grass-covered roof and little chimney. The open back reveals a red bed, a crafting table, and a wall-mounted torch under a low ceiling. Flowers border the front path.\nRefer to and use BOTH preceding examples: example A (model-051) and example B (model-059). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 36,
+  "validations": 6,
+  "validation_failures": {
+    "build_errors": {},
+    "failing_checks": {
+      "connected": 2,
+      "chimney rises through the grass": 1,
+      "no_floating": 1,
+      "no_collisions": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 2,
+    "explore": 9,
+    "write_build": 2,
+    "validate": 6,
+    "multi_edit_build": 4,
+    "render": 11,
+    "edit_build": 1,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 912.271,
+    "llm": 829.83,
+    "tools": {
+      "read_build": 0.005,
+      "explore": 10.407,
+      "write_build": 0.031,
+      "validate": 9.939,
+      "multi_edit_build": 0.07,
+      "render": 52.089,
+      "edit_build": 0.017,
+      "finalize": 6.005
+    },
+    "other": 3.878
+  },
+  "usage": {
+    "prompt_tokens": 5278425,
+    "completion_tokens": 155248,
+    "total_tokens": 5433673,
+    "cost_usd": 0.224392,
+    "known_cost_usd": 0.224392,
+    "prompt_tokens_details": {
+      "cached_tokens": 5256576
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 142668,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

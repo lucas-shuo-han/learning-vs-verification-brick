@@ -1,0 +1,112 @@
+{
+  "id": "20261121-172048-a-white-duck-knight-dc162df0",
+  "created": "2026-11-21T17:20:48-08:00",
+  "status": "valid",
+  "validated_source_sha256": "b8a75c07d311addc41bc717f7057bbad4e0bf84288b7cf31f1ae79e12dc3cde1",
+  "exported_source_sha256": "b8a75c07d311addc41bc717f7057bbad4e0bf84288b7cf31f1ae79e12dc3cde1",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A white duck knight with severe black eyebrows stands on a curved black bench beneath an ornate arched streetlamp. He holds a green leek three times his height as a forward-pointing lance and carries a broad round leaf shield. Pale mushrooms grow beside one bench leg.\nRefer to and use BOTH preceding examples: example A (model-006) and example B (model-009). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 65,
+  "validations": 20,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1
+    },
+    "failing_checks": {
+      "no_floating": 1,
+      "connected": 1,
+      "no_collisions": 7,
+      "duck stands on the black bench": 1,
+      "curved black bench back": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 1,
+    "explore": 12,
+    "write_build": 1,
+    "validate": 20,
+    "edit_build": 16,
+    "multi_edit_build": 6,
+    "render": 7,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1085.633,
+    "llm": 995.35,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 11.983,
+      "write_build": 0.014,
+      "validate": 25.109,
+      "edit_build": 0.427,
+      "multi_edit_build": 0.163,
+      "render": 42.411,
+      "finalize": 6.286
+    },
+    "other": 3.887
+  },
+  "usage": {
+    "prompt_tokens": 10647060,
+    "completion_tokens": 164009,
+    "total_tokens": 10811069,
+    "cost_usd": 0.272214,
+    "known_cost_usd": 0.272214,
+    "prompt_tokens_details": {
+      "cached_tokens": 10607872
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 152318,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

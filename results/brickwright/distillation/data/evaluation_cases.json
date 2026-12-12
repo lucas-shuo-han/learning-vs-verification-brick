@@ -1,0 +1,96 @@
+{
+  "test": {
+    "le15": [
+      {
+        "sample_id": "sample-0185",
+        "object_id": "c4dbc5a64db6c2d72a9a1691b6f98331",
+        "prompt": "Compact sofa with high backrest and short armrests.",
+        "total_teacher_turns": 9
+      },
+      {
+        "sample_id": "sample-0365",
+        "object_id": "c279df97ad444bf8cb2ecbd32dc2119e",
+        "prompt": "A rectangular bus with a box-like form.",
+        "total_teacher_turns": 10
+      },
+      {
+        "sample_id": "sample-0484",
+        "object_id": "769f607f748898c737ac8d648045f9c5",
+        "prompt": "Rectangular basket with an open bottom.",
+        "total_teacher_turns": 13
+      },
+      {
+        "sample_id": "sample-0631",
+        "object_id": "3ebac03588e8a43450da8b99982a3057",
+        "prompt": "A rectangular LEGO basket with a recessed interior.",
+        "total_teacher_turns": 12
+      }
+    ],
+    "16to30": [
+      {
+        "sample_id": "sample-0102",
+        "object_id": "c8b3d39ca53c0cfa4b3c42e318f3affc",
+        "prompt": "Cube-shaped table with a simple geometric design.",
+        "total_teacher_turns": 16
+      },
+      {
+        "sample_id": "sample-0156",
+        "object_id": "9726bf2b38d817eab169d2793795b997",
+        "prompt": "Compact camera with a prominent lens cylinder and squared edges.",
+        "total_teacher_turns": 29
+      },
+      {
+        "sample_id": "sample-0160",
+        "object_id": "1ae4ba2e963a82777cba7aa754e5342",
+        "prompt": "Jar with tiered cylindrical body and irregular surface features.",
+        "total_teacher_turns": 25
+      },
+      {
+        "sample_id": "sample-0225",
+        "object_id": "22ea33abd17d1a24c87275f53cae84a",
+        "prompt": "A compact, upright piano with distinct geometric lines.",
+        "total_teacher_turns": 25
+      },
+      {
+        "sample_id": "sample-0399",
+        "object_id": "a3f6f17c5febd688cb5e9b11b96f53b9",
+        "prompt": "Vessel with staggered, interlocking rectangular forms.",
+        "total_teacher_turns": 19
+      },
+      {
+        "sample_id": "sample-0522",
+        "object_id": "7205a833bced185c41bad6f6f893aff7",
+        "prompt": "Compact table with geometric design and layered appearance.",
+        "total_teacher_turns": 21
+      }
+    ]
+  },
+  "validation": {
+    "validation": [
+      {
+        "sample_id": "sample-0169",
+        "object_id": "284c23b810fc7823466f97f37dccbde",
+        "split": "validation",
+        "turns": 27,
+        "category_id": "02801938",
+        "prompt": "Rectangular basket with attached handles on opposite sides."
+      },
+      {
+        "sample_id": "sample-0086",
+        "object_id": "fb9019af9de69ffaf50f16ba773dd73d",
+        "split": "validation",
+        "turns": 14,
+        "category_id": "02818832",
+        "prompt": "Compact bed with layered horizontal surfaces and vertical sections."
+      },
+      {
+        "sample_id": "sample-0549",
+        "object_id": "b09f17c66d25a38cf155d75bbf62b80",
+        "split": "validation",
+        "turns": 13,
+        "category_id": "02828884",
+        "prompt": "Bench with a backrest and leg supports."
+      }
+    ]
+  }
+}

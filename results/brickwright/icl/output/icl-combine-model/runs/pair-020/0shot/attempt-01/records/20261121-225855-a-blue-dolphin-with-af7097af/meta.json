@@ -1,0 +1,111 @@
+{
+  "id": "20261121-225855-a-blue-dolphin-with-af7097af",
+  "created": "2026-11-21T22:58:55-08:00",
+  "status": "valid",
+  "validated_source_sha256": "4c0275a553ad567755253dc28f356803bb785b88eb39c3ba0e6aedcbad0daca4",
+  "exported_source_sha256": "4c0275a553ad567755253dc28f356803bb785b88eb39c3ba0e6aedcbad0daca4",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A blue dolphin with a pale belly leaps over a fleshy purple sea anemone attached to a low coral rock. Rounded pink tentacles curl around a small orange clownfish beneath the dolphin. A bright rainbow arches behind the dolphin between soft white clouds, with gentle turquoise waves and a little burst of white spray supporting the scene.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 74,
+  "validations": 20,
+  "validation_failures": {
+    "build_errors": {
+      "AttributeError": 1,
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_floating": 3,
+      "no_collisions": 5,
+      "connected": 3
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 1,
+    "explore": 18,
+    "write_build": 5,
+    "validate": 20,
+    "render": 16,
+    "edit_build": 10,
+    "multi_edit_build": 7,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1547.466,
+    "llm": 1136.493,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 21.17,
+      "write_build": 0.105,
+      "validate": 28.379,
+      "render": 351.011,
+      "edit_build": 0.154,
+      "multi_edit_build": 0.15,
+      "finalize": 6.146
+    },
+    "other": 3.855
+  },
+  "usage": {
+    "prompt_tokens": 11584079,
+    "completion_tokens": 187480,
+    "total_tokens": 11771559,
+    "cost_usd": 0.304551,
+    "known_cost_usd": 0.304551,
+    "prompt_tokens_details": {
+      "cached_tokens": 11549824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 157724,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

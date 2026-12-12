@@ -1,0 +1,65 @@
+{
+  "task": "model-012",
+  "ok": true,
+  "parts": 162,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-012\\20261121-161803-a-giant-yellow-duck-9ae59cf5",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "b67bf338b24d05d227a01d62596f18ec3f25d761dec3bcebcd71cb6094ea2848",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Four small wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Yellow duck with orange bill",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Short driver and black top hat",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Black umbrella",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 10.2,
+        "depth": 18.0,
+        "height": 10.125
+      },
+      "brick_count": 162,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "source_sha256": "f9f3e8164a63e4c2bae08149e40f65fcd3a472b851b6c1cd56cd135cda01c2fa",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "round green door",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two round windows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "grass covered roof",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dirt walls",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "red bed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "crafting table",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "torch flame",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "flowers in the yard",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "open back reveals the interior",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "hill is wider than it is deep",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "little chimney above the roof",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 14.0,
+    "depth": 12.0,
+    "height": 9.833333333333334
+  },
+  "brick_count": 199,
+  "stdout": ""
+}

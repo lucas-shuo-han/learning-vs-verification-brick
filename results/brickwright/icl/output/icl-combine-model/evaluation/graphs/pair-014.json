@@ -1,0 +1,264 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a doughnut shop?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a skyscraper?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Are there serving windows?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a street?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a boy mascot?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Are there overalls?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a doughnut?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a shop entrance?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Are there window strips?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a laboratory?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Is there a notch?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the doughnut shop tiny?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the skyscraper slender?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the skyscraper pink?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "relation",
+      "question": "Does the doughnut shop occupy the ground floor of the skyscraper?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Are the serving windows broad?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "relation",
+      "question": "Do the serving windows face the street?",
+      "dependencies": [
+        "q3",
+        "q4"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Is the boy mascot smiling?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Are the overalls blue?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Is the boy mascot wearing the overalls?",
+      "dependencies": [
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Is the doughnut enormous?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the doughnut ring-shaped?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "relation",
+      "question": "Does the boy mascot hold the doughnut?",
+      "dependencies": [
+        "q5",
+        "q7"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "relation",
+      "question": "Is the shop entrance an entrance of the doughnut shop?",
+      "dependencies": [
+        "q8",
+        "q1"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "relation",
+      "question": "Is the doughnut above the shop entrance?",
+      "dependencies": [
+        "q7",
+        "q8"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Are the window strips blue-green?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Do the window strips rise up the skyscraper?",
+      "dependencies": [
+        "q9",
+        "q2"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Do the window strips extend to the laboratory?",
+      "dependencies": [
+        "q9",
+        "q10"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "attribute",
+      "question": "Is the laboratory oversized?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "attribute",
+      "question": "Is the laboratory angular?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Is the laboratory at the top of the skyscraper?",
+      "dependencies": [
+        "q10",
+        "q2"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the notch on the laboratory?",
+      "dependencies": [
+        "q11",
+        "q10"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "attribute",
+      "question": "Is the notch open?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "attribute",
+      "question": "Is the notch shaped like a wrench's jaws?",
+      "dependencies": [
+        "q11"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "source_sha256": "6dab897e304a7cbd9c52832b76e73f0b124d3eb0aa956304fae72179f9a59715",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three sharks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sharks at different heights",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spout rises from water to a broad cap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "water pool beside the spout",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "windmill is tall",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "steep dark roof",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 32.0,
+    "depth": 16.0,
+    "height": 17.166666666666668
+  },
+  "brick_count": 214,
+  "stdout": ""
+}
