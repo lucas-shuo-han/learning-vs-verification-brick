@@ -1,7 +1,7 @@
-# 学生失败示例：连续重复 explore
+# Student example — repeated explore calls
 
-[excerpt.json](excerpt.json) 来自主测试 sample-0484、seed=42，模型为最终 SFT adapter。它保存第 12–14 轮的真实可见回答、调用参数和各次请求前最近的工具反馈；省略系统长提示及更早历史。
+The [excerpt](excerpt.json) shows turns 12–14 of test case `sample-0484` with seed 42 and the final adapter. It includes the latest tool feedback before each request, the visible response and the call arguments. Earlier history and the long system prompt are omitted.
 
-三个回答的随机 tool-call ID 不同，但规范化后的 `explore` 调用及代码参数相同。第 14 轮触发连续 3 轮重复终止，回答已记录，工具没有再次执行。该示例说明循环规则依据的是实际动作，不是只比较 token 数或回答长度。
+The call IDs differ, but the normalized `explore` calls contain identical code. On turn 14, the driver recorded the same action for the third consecutive turn and stopped before executing it. The rule compares actions and arguments regardless of response length.
 
-它是一个失败片段，不代表全部作品的失败原因。总体比例请引用 `results/final_test.csv`，不从单例外推。
+See [all ten test runs](../../results/final_test.csv) for the distribution of stop reasons.

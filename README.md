@@ -62,7 +62,7 @@ pdflatex main && bibtex main && pdflatex main && pdflatex main
 | Training curve (Fig. 2) | `results/v3/loss/train_loss_E1.tsv`, `results/v3/val_loss_E1.json` | `paper/v5/make_figs_v5.py` |
 | M1/M2 verification results (Fig. 3) | `results/v3/analysis/per_sample.tsv`, `results/v3/eval1_historical_reevaluation/` | `paper/v5/make_figs_v5.py` |
 | Training-data audit, rule ablation (Fig. 5) | `results/v3/data_audit/`, `results/v3/physics_rule_ablation/` | `paper/v5/make_figs_v5.py` |
-| Fixed-prefix recoverability (Fig. 6) | `results/exp_wo001/main_out/`, `results/exp_wo001/manifest/` | `results/exp_wo001/analyze.py` |
+| Fixed-prefix recoverability (Fig. 6) | `results/exp_wo001/main_out/`, `results/exp_wo001/manifest/` | [Run the Figure 6 analysis](docs/REPRODUCIBILITY.md#figure-6) |
 | Live rollouts and fallback (Table 2) | `results/exp_wo001/a1/`, `results/exp_wo001/m4/`, `results/v3/bc002_fallback_audit/` | `paper/final/verify_v6_claims.py` |
 | BrickGPT decoding study (Fig. 4) | `results/v3/mech1/` | `paper/v5/make_figs_v5.py` |
 | Delayed connectivity (Fig. 7, offline only) | `results/v3/next/delayed.json` | `paper/v5/make_figs_v5.py` |

@@ -6,6 +6,6 @@ The student learns to predict the next visible assistant action from a DeepSeek 
 
 - [Teacher data and splits](docs/DATA.md), [work list](data/works.csv) and [12-turn example](examples/teacher_basket/README.md)
 - [Settings](configs/), [prompts](prompts/), [training and evaluation code](code/) and [environment](docs/REPRODUCIBILITY.md)
-- [Experiment details](EXPERIMENT.md), [artifact scope](ARTIFACTS.md) and [licenses](licenses/)
+- [Historical experiment notes in Chinese](EXPERIMENT.md), [artifact scope](ARTIFACTS.md) and [licenses](licenses/)
 
 Run `python scripts/verify_bundle.py` from this directory to check hashes, object-level splits, paired evaluation records and the training log.

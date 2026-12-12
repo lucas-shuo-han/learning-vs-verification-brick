@@ -6,7 +6,7 @@ The two conditions use the same targets and tools. Only the two-shot prompt incl
 
 - [Pair definitions](output/icl-combine-model/pairs.json) and [40 source examples](output/icl-combine-model/examples/) identify the inputs.
 - [Attempt index](generation_attempts.csv) includes five superseded infrastructure attempts. [Run records](output/icl-combine-model/runs/) include receipts, metadata and selected requests.
-- [Metrics](PAPER_NOTES.md), [field definitions](DATA_DICTIONARY.md), [evaluation method](output/icl-combine-model/evaluation/METHOD.md) and [additional results](output/icl-combine-model/evaluation/RESULTS.md) describe the separate visual assessments.
-- [Experiment notes](EXPERIMENT_1.md) and [runtime notes](REPRODUCE.md) describe the original environment. Run `python tools/verify_bundle.py` from this directory to check file integrity.
+- The [data dictionary](DATA_DICTIONARY.md) explains the denominators and visual scores. See the [runtime notes](REPRODUCE.md) for offline checks and the original setup.
+- Historical notes in Chinese cover the [experiment](EXPERIMENT_1.md), [metrics](PAPER_NOTES.md), [visual evaluation](output/icl-combine-model/evaluation/METHOD.md) and [additional results](output/icl-combine-model/evaluation/RESULTS.md).
 
 The source builds come from [BrickBench-Runs](https://huggingface.co/datasets/kulits/BrickBench-Runs/tree/feecb33e7f2aa9d35e6e894c7333d44602c12ca0). See [BrickWright](https://github.com/AvaLovelace1/brickwright), [source revision](provenance/source_revision.txt), [license](brickwright/LICENSE) and [asset attribution](brickwright/packages/bricklayer/NOTICE).

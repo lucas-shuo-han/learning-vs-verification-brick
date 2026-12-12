@@ -11,7 +11,20 @@ python paper/final/verify_v6_claims.py
 
 Expected last line: `SUMMARY Counter({'PASS': 36, 'INFO': 14})`. The script compares the reported numbers with the frozen results in `results/`. It does not check the wording of the paper.
 
-`python paper/v5/make_figs_v5.py` redraws the data panels behind Figures 1-5 and 7, and `python results/exp_wo001/analyze.py` produces the analysis behind Figure 6. The published figures use the same data with a different visual style; the restyling code is not included.
+`python paper/v5/make_figs_v5.py` redraws the data panels for Figures 1–5 and 7. The published figures, including Figure 6, use the same data with different styling. The final styling code is unavailable.
+
+### Figure 6
+
+Run this command from the repository root to analyze the saved proposals for all 600 prefixes on CPU. No model generation is needed.
+
+```bash
+python results/exp_wo001/analyze.py \
+  --raw results/exp_wo001/main_out/raw \
+  --manifest results/exp_wo001/manifest/prefixes_main.jsonl \
+  --out results/exp_wo001/reproduced
+```
+
+Open `fig_wo001.pdf` or `fig_wo001.png` in `results/exp_wo001/reproduced/`. The same directory contains `metrics.json`, `per_prefix.tsv` and `main_table.md`. Compare the table with the [saved analysis](../results/exp_wo001/main_analysis/main_table.md).
 
 ### Appendix E (BrickWright)
 

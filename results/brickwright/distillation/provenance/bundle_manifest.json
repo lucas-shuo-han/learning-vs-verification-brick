@@ -168,13 +168,13 @@
     },
     {
       "file": "docs/DATA.md",
-      "bytes": 3796,
-      "sha256": "a3a421d396251877f3be4bd30f12a8fcc3b998fa4023d77900bfabe941a61a0f"
+      "bytes": 2322,
+      "sha256": "afca1656375e6d7a8cda87d3e5ae263aad3b9ed9e242848b903550d5726b3583"
     },
     {
       "file": "docs/REPRODUCIBILITY.md",
-      "bytes": 4937,
-      "sha256": "c352f2b87422dc5732520f00951e5c1e034a51de5696f0b9c02aec380e6b1e74"
+      "bytes": 2910,
+      "sha256": "25bf06f9e80557fe1c452b8b1b6c0f027e2c4d02aa33ecd2ba5edb7207068651"
     },
     {
       "file": "examples/student_loop/excerpt.json",
@@ -183,8 +183,8 @@
     },
     {
       "file": "examples/student_loop/README.md",
-      "bytes": 721,
-      "sha256": "8bb921eef25861c80663da205dc3c842fa9b299a314f9d13c828a26285f2181c"
+      "bytes": 680,
+      "sha256": "4528deb873c8e29bf681c3f6bfd0c2702d84c9c31e57bcff8ea278c75eb688e8"
     },
     {
       "file": "examples/teacher_basket/build.py",
@@ -213,8 +213,8 @@
     },
     {
       "file": "examples/teacher_basket/README.md",
-      "bytes": 1119,
-      "sha256": "58529093617f59ee3785a22d5c94982466f26945063bafa042d1a973db385997"
+      "bytes": 887,
+      "sha256": "0875c1c9dddfe930280292eba15b6851515b6f2a06bdbf032e7bcda3f810f39b"
     },
     {
       "file": "examples/teacher_basket/result.json",
@@ -273,8 +273,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 925,
-      "sha256": "9b989ff17740b2807350cb1619261dd28f988b87552bd410029f58ba0e38c0b4"
+      "bytes": 945,
+      "sha256": "bf8d39f4de0dac7b895dcef3b06776bd36598145ee906531b126316061216775"
     },
     {
       "file": "results/final_test.csv",
@@ -293,8 +293,8 @@
     },
     {
       "file": "results/README.md",
-      "bytes": 2229,
-      "sha256": "77ecb03f115bc976d6c18ac57d7a8571140703730b51c324d09519673dc87263"
+      "bytes": 1716,
+      "sha256": "af0330603564c3a41c40bd085739ee65d3930b3f2789d205c3a701a0e071c0cb"
     },
     {
       "file": "results/summary.json",

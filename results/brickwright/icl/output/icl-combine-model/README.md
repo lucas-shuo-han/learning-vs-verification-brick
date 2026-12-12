@@ -1,5 +1,7 @@
-# 实验一数据与结果
+# Combination tasks and results
 
-本目录是可浏览子集，不含完整原始轨迹和评测请求。入口：[实验报告](../../EXPERIMENT_1.md)、[图片与提示词对照](ICL_COMBINE_VISUAL_REVIEW.md)、[论文指标说明](../../PAPER_NOTES.md)、[原始档案清单](../../ARCHIVES.md)。
+Browse the [20 pairs, prompts and images](ICL_COMBINE_VISUAL_REVIEW.md) or use the [data dictionary](../../DATA_DICTIONARY.md) to read the [run table](../../results_master.csv).
 
-`runs/`保留45次尝试的回执与meta，以及40个最终采用运行的代码、首次实际请求和可用验证报告。完整消息、所有后续请求、工具状态、过程图和3D资产在外部ZIP中。保留的原始JSON可能包含历史Windows路径；统计重算不依赖这些绝对路径。
+The [runs](runs/) directory contains receipts and metadata for all 45 attempts. For the 40 selected runs, it also includes generated code, the first request and available validation reports. Full interaction histories, intermediate images and 3D assets are stored separately. The offline checks ignore historical Windows paths in the JSON files.
+
+Historical notes in Chinese cover the [experiment](../../EXPERIMENT_1.md), [metrics](../../PAPER_NOTES.md) and [external archives](../../ARCHIVES.md).

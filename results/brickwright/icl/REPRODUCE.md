@@ -1,16 +1,19 @@
-# 核对与复现
+# Checking the combination study
 
-## 1. 无API核对（推荐先做）
+For Figure 8 and Table 5, follow the [Appendix E instructions](../README.md). For a more detailed audit, run these commands from `results/brickwright/icl/` with standard Python.
 
-`python tools/recompute_results.py --root .`只用标准库，按回执目录定位文件，不依赖原始Windows绝对路径。它重新计算40个采用运行的完成率/轮数、37个作品的依赖门控VQA，以及17组双顺序偏好；随后与保存的汇总逐项比较。
+```bash
+python tools/verify_bundle.py --root .
+python tools/recompute_results.py --root .
+```
 
-`python tools/verify_bundle.py --root .`验证仓库正文的文件SHA256；附上`--archive-dir`可校验外部ZIP。脚本不会发起模型请求。
+The first command checks SHA-256 hashes. The second compares saved summaries with completion and turns for 40 runs, dependency-aware visual scores for 37 exports and preference votes for 17 pairs. Neither command calls a model or requires the original Windows paths.
 
-## 2. 原生运行环境
+## Original generation environment
 
-原实验使用Windows、Conda `brick`环境、RTX 4060 8GB。具体Python/依赖以`provenance/environment.json`和`requirements-snapshot.txt`为准。现有实验批处理和渲染互斥锁使用Windows的`msvcrt`，不能宣称未经适配就在Linux上运行。
+The original runs used Windows, Conda environment `brick` and an RTX 4060 with 8 GB of memory. See `provenance/environment.json` and `requirements-snapshot.txt`. Batch and rendering locks use Windows `msvcrt`. Linux requires changes.
 
-先恢复SDK运行资产，再安装本地两个包：
+The following setup requires the separate SDK archives, which are outside this release. Use a working copy.
 
 ```bash
 python tools/restore_archives.py --archive-dir ../raw_archives --kind sdk --output .
@@ -18,21 +21,12 @@ python -m pip install -r requirements-snapshot.txt
 python -m pip install -e brickwright/packages/bricklayer -e brickwright/packages/brickwright
 ```
 
-LDraw零件库体积较大，未重复打包；按`brickwright/setup_rendering.ps1`和框架README取得零件库，并设置`LDRAW_LIBRARY_PATH`。运行模型时在自己的环境变量中设置`DS_API`，不把密钥写进文件或仓库。并发前将`OPENBLAS_NUM_THREADS`、`OMP_NUM_THREADS`、`MKL_NUM_THREADS`、`NUMEXPR_NUM_THREADS`均设为1。
+Follow `brickwright/setup_rendering.ps1` and the framework README to install LDraw and set `LDRAW_LIBRARY_PATH`. Supply `DS_API` through the environment for live requests. Before concurrent runs, set `OPENBLAS_NUM_THREADS`, `OMP_NUM_THREADS`, `MKL_NUM_THREADS` and `NUMEXPR_NUM_THREADS` to 1. Run framework tests from `brickwright/` after restoring the assets.
 
-## 3. 代码入口
+## Code map
 
-- `brickwright/.../experiments/combine_data.py`：冻结配对和任务文本。
-- `combine_prepare.py`：来源示例准备、原生验证。
-- `combine_runtime.py`、`driver/loop.py`：ICL初始化、原生agent闭环、400零件和当前版本看图验收。
-- `combine_archive.py`：完整轨迹、图片与代码状态归档。
-- `combine_runner.py`、`combine_retry.py`：原生成与系统异常恢复；正式模型失败/轮数上限不重抽样。
-- `combine_eval_core.py`、`combine_evaluate.py`：问题图、VQA、匿名判断与统计。
-- `combine_eval_render.py`：白底原生高分辨率渲染。
-- `combine_progress_report.py`：实验报告生成；本仓库的论文报告入口是`EXPERIMENT_1.md`。
+In the [experiments directory](brickwright/packages/brickwright/src/brickwright/experiments/), `combine_data.py` defines the pairs and targets. `combine_prepare.py` prepares and validates examples. `combine_runtime.py` initializes the prompt and enforces the 400-part limit and inspection checks.
 
-这些名称位于`brickwright/packages/brickwright/src/brickwright/experiments/`下。历史JSON原样保留了当时的部分绝对路径，原生续跑脚本并未全面重定位；离线核对工具不依赖这些路径。重新生成请在独立工作副本中准备新的输出目录，并检查ROOT/OUTPUT配置，避免覆写已发表结果。已有回执和缓存会跳过已完成任务；不要把“跳过旧结果”误认为一次新的复现实验。
+`combine_runner.py` and `combine_retry.py` handle generation and infrastructure recovery. Model failures and turn limits remain in the results. `combine_archive.py` records trajectories, images and code. `combine_eval_render.py` renders the builds. `combine_eval_core.py` and `combine_evaluate.py` implement visual questions and anonymous comparisons. `combine_progress_report.py` produces progress reports.
 
-代码快照是打包时工作树，不是每一轮框架代码的历史冻结；当时的实际请求、工具状态和生成源码以原始ZIP为证。云模型别名可能更新，temperature在DeepSeek thinking模式下不生效，不能保证逐位复现。
-
-测试从`brickwright/`运行；SDK资产需先恢复。离线统计核对已经在交付包中执行并保存输出，不能把这个校验当作在全新机器上再次跑过全部API实验。
+Check root and output paths before running the drivers. Existing receipts can cause tasks to be skipped. Use a fresh output directory. The code reflects the working tree at packaging time. Hosted model aliases can change, and DeepSeek thinking mode ignores temperature. New generations may differ.
