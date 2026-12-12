@@ -1,7 +1,7 @@
 """Append the EVAL-0 section to RESEARCH_LOG.md (append-only, LF, UTF-8 no BOM)."""
 import os
 
-ROOT = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO'
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 LOG = os.path.join(ROOT, 'RESEARCH_LOG.md')
 
 SECTION = """

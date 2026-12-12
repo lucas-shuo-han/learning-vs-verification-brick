@@ -24,7 +24,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO")
+ROOT = Path((__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + ""))
 OUT = ROOT / "results" / "v3" / "eval1_historical_reevaluation"
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "vendor" / "BrickGPT" / "src"))

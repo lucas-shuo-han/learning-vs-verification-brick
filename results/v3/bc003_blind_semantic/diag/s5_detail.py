@@ -2,7 +2,7 @@
 """S5: print terminal-step detail + counterfactuals for the 9 observed pairs."""
 import json, os, collections
 
-DIAG = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO\results\v3\bc003_blind_semantic\diag"
+DIAG = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "/results/v3/bc003_blind_semantic/diag")
 T = json.load(open(os.path.join(DIAG, "traj.json"), encoding="utf-8"))
 OBS = ["P0%d" % i for i in range(1, 10)]
 

@@ -2,7 +2,7 @@
 """S1: probe run-log schema for one known key (P02)."""
 import json, os
 
-RUNS = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO\results\v3\physics_rule_ablation\runs"
+RUNS = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "/results/v3/physics_rule_ablation/runs")
 key = "eval_ruleab_ep5_B50_sup_s1|c207f87d-f81b-432e-9bbc-1eeda7addfae"
 tag, pid = key.split("|")
 path = os.path.join(RUNS, tag + ".jsonl")

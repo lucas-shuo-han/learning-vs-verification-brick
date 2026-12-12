@@ -2,7 +2,7 @@
 """S9b: render only the exemplars needed for the diagnosis (jar / tower / bus)."""
 import json, os, sys, time
 
-ROOT = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO"
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 sys.path.insert(0, ROOT)
 from tools.render4 import render4  # noqa: E402
 

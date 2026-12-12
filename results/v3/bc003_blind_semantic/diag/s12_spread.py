@@ -3,7 +3,7 @@
 import json, os, statistics
 import pyarrow as pa
 
-ROOT = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO"
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 ARROW = os.path.join(ROOT, r"data\hf_cache\AvaLovelace___stable_text2_brick\default\0.0.0"
                            r"\fd4c7b12cf925325665b7d1117615a18f1296b7a\stable_text2_brick-test.arrow")
 DIAG = os.path.join(ROOT, r"results\v3\bc003_blind_semantic\diag")

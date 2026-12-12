@@ -115,7 +115,7 @@ def main():
     if sample:
         from eval0_lib import parse, run_patched
         import pyarrow as pa
-        base = os.path.join(r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO',
+        base = os.path.join((__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + ""),
                             'data', 'hf_cache', 'AvaLovelace___stable_text2_brick')
         txt = {}
         for dirpath, _d, files in os.walk(base):

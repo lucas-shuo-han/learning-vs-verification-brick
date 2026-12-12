@@ -2,7 +2,7 @@
 """S2: reconcile prefix_n between run log, samples.jsonl, blind_key for the 9 observed pairs."""
 import json, os
 
-V3 = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO\results\v3"
+V3 = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "/results/v3")
 BC3 = os.path.join(V3, "bc003_blind_semantic")
 BK = json.load(open(os.path.join(BC3, "blind_key.json"), encoding="utf-8"))["pairs"]
 

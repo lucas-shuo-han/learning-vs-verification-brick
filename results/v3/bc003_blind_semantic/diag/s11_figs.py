@@ -3,7 +3,7 @@
 import json, os
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO"
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 BC3 = os.path.join(ROOT, r"results\v3\bc003_blind_semantic")
 DIAG = os.path.join(BC3, "diag")
 REND = os.path.join(ROOT, r"results\v3\bc002b_prefix_semantics\renders")

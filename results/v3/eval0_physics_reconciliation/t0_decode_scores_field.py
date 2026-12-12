@@ -4,7 +4,7 @@ import os
 import numpy as np
 import pyarrow as pa
 
-ROOT = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO'
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 BASE = os.path.join(ROOT, 'data', 'hf_cache', 'AvaLovelace___stable_text2_brick')
 OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)

@@ -29,7 +29,7 @@ import pyarrow as pa
 OUT = os.path.dirname(os.path.abspath(__file__))
 ATLAS = os.path.join(OUT, 'discrepancy_atlas')
 os.makedirs(ATLAS, exist_ok=True)
-ROOT = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO'
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 BASE = os.path.join(ROOT, 'data', 'hf_cache', 'AvaLovelace___stable_text2_brick')
 RAW_JSONL = os.path.join(OUT, 'reference_200_raw.jsonl')
 DIAG_JSONL = os.path.join(ATLAS, 'disagreements_diagnostics.jsonl')

@@ -2,7 +2,7 @@
 """S0: probe what offline evidence actually exists. Read-only."""
 import json, os, sys, collections
 
-V3 = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO\results\v3"
+V3 = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "/results/v3")
 P = os.path.join(V3, "bc002b_prefix_semantics", "samples.jsonl")
 
 rows = []

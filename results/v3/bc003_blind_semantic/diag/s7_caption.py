@@ -2,7 +2,7 @@
 """S7: caption-side evidence (H2). Lexical inventory + per-structure caption multiplicity."""
 import json, os, re, collections, statistics
 
-ROOT = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO"
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 DIAG = os.path.join(ROOT, r"results\v3\bc003_blind_semantic\diag")
 REFS = json.load(open(os.path.join(DIAG, "refs.json"), encoding="utf-8"))
 DS = json.load(open(os.path.join(DIAG, "dataset_stats.json"), encoding="utf-8"))

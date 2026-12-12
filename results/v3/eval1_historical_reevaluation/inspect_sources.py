@@ -6,7 +6,7 @@ import os
 import re
 import sys
 
-ROOT = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO'
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, 'vendor', 'BrickGPT', 'src'))
 

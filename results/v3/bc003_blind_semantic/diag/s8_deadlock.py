@@ -9,7 +9,7 @@ Answers three offline-decidable questions:
 from __future__ import annotations
 import json, os, sys, collections, statistics
 
-ROOT = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO"
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 V3 = os.path.join(ROOT, "results", "v3")
 DIAG = os.path.join(V3, "bc003_blind_semantic", "diag")
 sys.path.insert(0, os.path.join(V3, "bc002_fallback_audit"))

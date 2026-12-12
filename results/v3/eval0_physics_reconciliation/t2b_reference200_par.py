@@ -19,7 +19,7 @@ import pyarrow as pa
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, OUT)
-ROOT = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO'
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 BASE = os.path.join(ROOT, 'data', 'hf_cache', 'AvaLovelace___stable_text2_brick')
 JSONL = os.path.join(OUT, 'reference_200_raw.jsonl')
 TARGET_N = 200

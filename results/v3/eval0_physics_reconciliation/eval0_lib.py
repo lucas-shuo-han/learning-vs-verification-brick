@@ -21,7 +21,7 @@ import traceback
 
 import numpy as np
 
-ROOT = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO'
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 VENDOR = os.path.join(ROOT, 'vendor', 'BrickGPT', 'src')
 for p in (VENDOR, ROOT):
     if p not in sys.path:

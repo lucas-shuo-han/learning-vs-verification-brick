@@ -17,7 +17,7 @@ from eval0_lib import diagnose_light, parse  # noqa: E402
 
 import pyarrow as pa  # noqa: E402
 
-ROOT = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO'
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 BASE = os.path.join(ROOT, 'data', 'hf_cache', 'AvaLovelace___stable_text2_brick')
 OUT = os.path.dirname(os.path.abspath(__file__))
 ATLAS = os.path.join(OUT, 'discrepancy_atlas')

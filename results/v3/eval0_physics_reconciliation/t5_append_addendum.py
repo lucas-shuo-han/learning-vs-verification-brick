@@ -1,6 +1,6 @@
 import os
 
-LOG = r'D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO\RESEARCH_LOG.md'
+LOG = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "/RESEARCH_LOG.md")
 
 SEC = """
 ### EVAL-0 补记：200/200 跑满，协议升级为 FROZEN（2026-11-30）

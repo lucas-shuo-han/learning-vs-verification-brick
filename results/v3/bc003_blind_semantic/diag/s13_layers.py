@@ -2,7 +2,7 @@
 """S13: what the missing part actually is -- layer-by-layer, prefix vs full vs dataset reference."""
 import json, os, sys
 
-ROOT = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO"
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 V3 = os.path.join(ROOT, "results", "v3")
 BC3 = os.path.join(V3, "bc003_blind_semantic")
 DIAG = os.path.join(BC3, "diag")

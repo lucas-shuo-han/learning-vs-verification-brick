@@ -5,12 +5,13 @@
 Bowen Deng, Lucas Han, Chenyang Zhang, Zhenyan Zhu — UC Berkeley CS182/282A final project, December 2026.
 
 - Paper: [`paper/paper.pdf`](paper/paper.pdf) (LaTeX source in [`paper/final/`](paper/final/))
+- Trained LoRA checkpoints (ep1, ep5): [`checkpoints-v1` release](https://github.com/lucas-shuo-han/learning-vs-verification-brick/releases/tag/checkpoints-v1)
 - Response to peer reviews: [`REVIEW_RESPONSE.md`](REVIEW_RESPONSE.md)
-- Every number in the paper is listed in [`paper/final/evidence/CLAIM_LEDGER.tsv`](paper/final/evidence/CLAIM_LEDGER.tsv) together with the file it comes from.
+- The main reported numbers are listed in [`paper/final/evidence/CLAIM_LEDGER.tsv`](paper/final/evidence/CLAIM_LEDGER.tsv) together with the files they come from.
 
 ## What the paper finds
 
-We fine-tune `Qwen2.5-1.5B-Instruct` to generate brick structures from text, one brick at a time, and pair it with a local check that rejects bricks that have no support underneath. Training five epochs instead of one improves held-out loss and semantic alignment, but the physical-validity gain from the verifier shrinks by 12.2 percentage points (95% CI [−20.4, −3.7]). The main reason we find is that 86.0% of training sequences place a temporarily unsupported brick on the way to a final structure that is stable. The local rule therefore conflicts with valid data. At such prefixes the later checkpoint has fewer acceptable candidates, uses up its retry budget more often, and then falls back to unchecked placements. A separate study on BrickGPT shows the same trade-off between stability and recognizability. An offline replay suggests that delaying the connectivity check by two layers removes most false rejections.
+We fine-tune `Qwen2.5-1.5B-Instruct` to generate brick structures from text, one brick at a time, and pair it with a local check that rejects bricks with nothing directly beneath them. Training five epochs instead of one improves held-out loss and semantic alignment, but the physical-validity gain from the verifier shrinks by 12.2 percentage points (95% CI [−20.4, −3.7]). One reason is that 86.0% of training sequences place a temporarily unsupported brick on the way to a final structure that is stable. The local rule therefore conflicts with valid data. At such prefixes the later checkpoint has fewer acceptable candidates, uses up its retry budget more often, and then falls back to unchecked placements. A separate study on BrickGPT shows the same trade-off between stability and recognizability. An offline replay suggests that delaying the connectivity check by two layers removes most false rejections.
 
 ## Repository layout
 
@@ -19,17 +20,17 @@ paper/
   paper.pdf                 final paper
   final/                    LaTeX source, figures, bibliography
     evidence/               claim ledger, experiment registry, figure inventory, content map
-    verify_v6_claims.py     checks every claim against the frozen results (CPU, seconds)
+    verify_v6_claims.py     checks the main reported numbers against the frozen results (CPU, seconds)
   v5/                       earlier working paper and its figure scripts (archived)
 results/
   v3/                       main experiments: E1 training curves, M1/M2, data audit, rule ablation,
                             MECH-1 (BrickGPT), delayed connectivity, fallback audits (bc00*)
   exp_wo001/                fixed-prefix recoverability (600 prefixes), live-rollout (a1) and fallback (m4) analyses
-  distill_sft/              agent-trajectory distillation into Qwen3.5-2B
+  distill_sft/              distillation of 96 validator-guided trajectories into Qwen2.5-1.5B
   paper/                    early SFT pilots (V1) and recognition judgments
 brickexp/, tools/           training, sampling, and Gurobi static-equilibrium evaluation code
 configs/                    experiment configurations
-data/README.md              how to obtain StableText2Brick and the split manifests
+data/                       training targets, evaluation prompts, and how to get StableText2Brick
 docs/                       reproduction levels and experiment reference
 ```
 
@@ -59,10 +60,10 @@ pdflatex main && bibtex main && pdflatex main && pdflatex main
 |---|---|---|
 | Training curve (Fig. 2) | `results/v3/loss/train_loss_E1.tsv`, `results/v3/val_loss_E1.json` | `paper/v5/make_figs_v5.py` |
 | M1/M2 verification results (Fig. 3) | `results/v3/analysis/per_sample.tsv`, `results/v3/eval1_historical_reevaluation/` | `paper/v5/make_figs_v5.py` |
-| Training-data audit, rule ablation (Fig. 4) | `results/v3/data_audit/`, `results/v3/physics_rule_ablation/` | `paper/v5/make_figs_v5.py` |
-| Fixed-prefix recoverability (Fig. 5) | `results/exp_wo001/main_out/`, `results/exp_wo001/manifest/` | `results/exp_wo001/analyze.py` |
+| Training-data audit, rule ablation (Fig. 5) | `results/v3/data_audit/`, `results/v3/physics_rule_ablation/` | `paper/v5/make_figs_v5.py` |
+| Fixed-prefix recoverability (Fig. 6) | `results/exp_wo001/main_out/`, `results/exp_wo001/manifest/` | `results/exp_wo001/analyze.py` |
 | Live rollouts and fallback (Table 2) | `results/exp_wo001/a1/`, `results/exp_wo001/m4/`, `results/v3/bc002_fallback_audit/` | `paper/final/verify_v6_claims.py` |
-| BrickGPT decoding study (Fig. 6) | `results/v3/mech1/` | `paper/v5/make_figs_v5.py` |
+| BrickGPT decoding study (Fig. 4) | `results/v3/mech1/` | `paper/v5/make_figs_v5.py` |
 | Delayed connectivity (Fig. 7, offline only) | `results/v3/next/delayed.json` | `paper/v5/make_figs_v5.py` |
 | Early SFT pilots, agent distillation (appendix) | `results/paper/`, `results/distill_sft/` | `paper/final/verify_v6_claims.py` |
 
@@ -70,7 +71,7 @@ The BrickWright appendix reports a teammate's separate agent project; its raw da
 
 ## Limits
 
-All checkpoint comparisons come from a single five-epoch training run, so checkpoint and learning-rate schedule are confounded. Semantic alignment is measured with a calibrated OpenCLIP proxy rather than human labels. The delayed-connectivity result is an offline replay on reference sequences, not an online generation test. StableText2Brick and third-party model weights are not redistributed (see `data/README.md`).
+All checkpoint comparisons come from a single five-epoch training run, so checkpoint and learning-rate schedule are confounded. Semantic alignment is measured with a calibrated OpenCLIP proxy rather than human labels. The delayed-connectivity result is an offline replay on reference sequences, not an online generation test. The full StableText2Brick dataset and third-party base models are not redistributed (see `data/README.md`).
 
 ## Citation
 

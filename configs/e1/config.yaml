@@ -45,5 +45,5 @@ inference:
   fallback: unchecked_completion
 evaluation:
   physics: p_frozen_gurobi_14.0.0_tol_1e-6
-  semantics: calibrated_openclip_top1
+  semantics: calibrated_openclip_category_margin
   bootstrap_resamples: 10000

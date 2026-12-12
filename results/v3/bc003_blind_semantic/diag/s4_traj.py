@@ -13,7 +13,7 @@ and tests a few counterfactuals that are decidable offline:
 from __future__ import annotations
 import json, os, sys, collections
 
-ROOT = r"D:\HuaweiMoveData\Users\18547\Desktop\RLtheLEGO"
+ROOT = (__import__("os").environ.get("BRICK_ROOT", __import__("os").getcwd()) + "")
 BC2 = os.path.join(ROOT, r"results\v3\bc002_fallback_audit")
 sys.path.insert(0, BC2)
 import bc002_lib as L  # noqa: E402

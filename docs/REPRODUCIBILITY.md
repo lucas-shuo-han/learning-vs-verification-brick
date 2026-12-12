@@ -1,40 +1,68 @@
-# Reproducibility Guide
+# Reproducibility guide
 
-This repository supports three distinct levels of reproducibility. We explicitly separate what runs immediately on CPU from what requires external datasets, model weights, or GPU/Gurobi compute.
+Run every command from the repository root.
 
-## Level A — Paper Reproduction (Immediate, CPU, < 15s)
-Recompiles the V5 working paper and regenerates all 6 figures from frozen result artifacts in `results/v3/`.
+## Level A: check the numbers (CPU, about a minute)
 
 ```bash
 pip install -r requirements-lock.txt
-python paper/v5/make_figs_v5.py
-cd paper/v5 && tectonic -X compile main.tex
+python paper/final/verify_v6_claims.py
 ```
-**Expected output:**
-- `paper/v5/figs/fig1_pipeline.{pdf,png}` through `fig6_delayed.{pdf,png}`
-- `paper/v5/main.pdf` (12 pages; core text ends on page 9; 0 undefined citations/references)
 
-**Common failure:** `tectonic: command not found` — install Tectonic (`https://tectonic-typesetting.github.io/`) or compile `paper/v5/main.tex` with `pdflatex` + `bibtex`.
+Expected last line: `SUMMARY Counter({'PASS': 36, 'INFO': 14})`. The script compares the reported numbers with the frozen results in `results/`. It does not check the wording of the paper.
 
-## Level B — Analysis & Claim-Ledger Reproduction (Immediate, CPU, < 10s)
-Recomputes all headline metrics, prompt-clustered bootstrap 95% CIs (10,000 resamples), denominators, and discrepancies directly from raw/frozen artifacts (`results/paper/`, `results/v3/`), and emits `paper/v5/CLAIM_LEDGER.tsv`.
+`python paper/v5/make_figs_v5.py` redraws the data panels behind Figures 1-5 and 7, and `python results/exp_wo001/analyze.py` produces the analysis behind Figure 6. The published figures use the same data with a different visual style; the restyling code is not included.
+
+## Level B: rebuild the PDF
 
 ```bash
-python paper/v5/check_numbers.py
-# Or run Level A + Level B together:
-python scripts/reproduce_lite.py
+cd paper/final
+pdflatex main && bibtex main && pdflatex main && pdflatex main
 ```
-**Expected output:**
-- `All V5 checks passed! Wrote .../paper/v5/CLAIM_LEDGER.tsv (14 claims).`
 
-**Common failure:** Running from outside the repository root can break relative paths if `cwd` is wrong; invoke from `RLtheLEGO/` root.
+## Level C: rerun the experiments
 
-## Level C — Full Experiment Reproduction (Requires External Compute & Licenses)
-Full end-to-end training, generation, and physics/VLM judging require:
-1. **Base Models & Adapters:** `Qwen/Qwen2.5-1.5B-Instruct` (V1, E1) and `AvaLovelace/BrickGPT` (Llama-3.2-1B adapter for MECH-1). Local Qwen LoRA adapters are slated for public release by Dec 12 (`paper/v5/V6_BACKLOG.md`).
-2. **Dataset:** StableText2Brick (`42,604` train / `4,785` test) — see `data/README.md`.
-3. **Physics Solver:** `gurobipy >= 11` (tested with Gurobi `14.0.0`, requires a valid academic or commercial Gurobi license).
-4. **Hardware & Budget:**
-   - **E1 SFT:** 5 epochs (`1,185` optimizer steps, `25.69M` input tokens, `max_len=3072`, effective batch 16) on Kaggle/Modal GPU (T4/L4/A10G class).
-   - **M1/M2/dev30 Inference:** `2,160 + 252 + 540 = 2,952` Qwen generations + Gurobi equilibrium solves.
-   - **MECH-1:** `60` test prompts × `9` CRN arms + `42` train prompts replication + `300` 4-view renders evaluated by blind VLM APIs (`claude-opus-5-5` and `Qwen2.5-VL-7B`).
+This needs a CUDA GPU, the commented packages in `requirements-lock.txt` plus `vllm` and `open_clip_torch`, and a Gurobi license (we used 14.0.0). We have not rerun this level end to end from a clean clone.
+
+1. **BrickGPT code.** The solver and checker import the official package:
+
+   ```bash
+   git clone https://github.com/AvaLovelace1/BrickGPT vendor/BrickGPT
+   ```
+
+2. **Data.** `data/e1_train_4000.jsonl` holds the 4,000 sampled training targets, of which 211 exceed the length limit. `data/splits/` holds the M1, M2 and dev30 prompts. `python -m brickexp.data` downloads the full StableText2Brick dataset from Hugging Face.
+
+3. **Checkpoints.** Download the ep1 and ep5 LoRA adapters from the [`checkpoints-v1` release](https://github.com/lucas-shuo-han/learning-vs-verification-brick/releases/tag/checkpoints-v1), or retrain:
+
+   ```bash
+   python -m brickexp.train_sft --model Qwen/Qwen2.5-1.5B-Instruct --out runs/e1 \
+     --data_jsonl data/e1_train_4000.jsonl --epochs 5 --lr 2e-4 --rank 16 \
+     --bs 2 --grad_accum 8 --max_len 3072 --seed 0 --snap_steps 237
+   ```
+
+4. **Qwen generations (M1 and M2).** Each released adapter is a zip; unpack it under `checkpoints/`, then merge and sample. Repeat for both checkpoints, budgets 0, 1, 10, 50 and seeds 0, 1, 2:
+
+   ```bash
+   python tools/merge_adapter.py checkpoints/ep1 merged/ep1
+   python -m brickexp.brick_reject --model merged/ep1 --arm budget --budget 50 --seed 0 \
+     --eval_jsonl data/splits/eval90.jsonl --out_dir runs --tag m1_snap_237_B50_s0
+   ```
+
+   Our own raw generations are in `results/v3/eval_m1_*.jsonl` and `results/v3/eval_m2_*.jsonl`.
+
+5. **Scoring.** `results/v3/pipeline.py` runs the Gurobi check, rendering, and OpenCLIP scoring (`gurobi`, `render`, `clip`), and `results/v3/analyze_m.py` builds the tables.
+
+6. **Other experiments.**
+
+   | Experiment | Code |
+   |---|---|
+   | Support-rule ablation (dev30) | `tools/kaggle_rule_ablation.py`, `results/v3/physics_rule_ablation/` |
+   | Fixed-prefix probe | `results/exp_wo001/kaggle_kernel_main/`, `results/exp_wo001/analyze.py` |
+   | BrickGPT decoding study | `results/v3/mech1/run.py`, `phys.py`, `sem/` |
+   | Delayed connectivity | `results/v3/next/delayed.py` |
+
+Scripts that need absolute paths read the repository root from `BRICK_ROOT` and default to the current directory.
+
+## Tests
+
+`pytest` needs `vendor/BrickGPT` (step 1) and its dependencies; without it, the checker tests cannot be imported.

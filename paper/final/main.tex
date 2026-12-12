@@ -18,7 +18,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Constrained generation systems pair learned sequence models with inference-time verifiers to enforce structural rules. In text-conditioned brick assembly, a completed build must satisfy global static equilibrium and match its text prompt, whereas autoregressive decoding emits one brick at a time. We study how a local step-level support verifier interacts with supervised fine-tuning (SFT) on \texttt{Qwen2.5-1.5B-Instruct}. Extending SFT from one to five epochs lowers held-out cross-entropy and raises OpenCLIP semantic-proxy alignment by +23.0 percentage points, yet reduces the additive physical-validity gain from a 50-retry support verifier by 12.2 percentage points ($[-20.4, -3.7]$), even as relative verification lifts remain similar (4.69$\times$ vs.\ 4.89$\times$). Auditing the training set shows why: 86.0\% of target sequences contain intermediate bricks that violate the local support rule while passing global static equilibrium once completed. At conflicting prefixes, the \texttt{ep5} checkpoint shows sharper candidate distributions than \texttt{ep1} in this training run, increases the fraction of prefixes with no locally supported candidate among 32 draws from 15.7\% to 22.3\%, and exhibits higher retry-budget exhaustion during live generation. A separate decoding study on BrickGPT confirms that local support enforcement trades semantic identification for stability, while offline replay suggests that delaying connectivity checks by two layers reduces false vetoes on valid sequences to 1.27\%.
+Constrained generation systems pair learned sequence models with inference-time verifiers to enforce structural rules. In text-conditioned brick assembly, a completed build must satisfy global static equilibrium and match its text prompt, whereas autoregressive decoding emits one brick at a time. We study how a local step-level support verifier interacts with supervised fine-tuning (SFT) on \texttt{Qwen2.5-1.5B-Instruct}. Extending SFT from one to five epochs lowers held-out cross-entropy and raises OpenCLIP semantic-proxy alignment by +23.0 percentage points, yet reduces the additive physical-validity gain from a 50-retry support verifier by 12.2 percentage points ($[-20.4, -3.7]$), even as relative verification lifts remain similar (4.69$\times$ vs.\ 4.89$\times$). An audit of the training set points to one reason: 86.0\% of target sequences contain intermediate bricks that violate the local support rule while passing global static equilibrium once completed. At conflicting prefixes, the \texttt{ep5} checkpoint shows sharper candidate distributions than \texttt{ep1} in this training run, increases the fraction of prefixes with no locally supported candidate among 32 draws from 15.7\% to 22.3\%, and exhibits higher retry-budget exhaustion during live generation. A separate decoding study on BrickGPT finds that local support enforcement trades semantic identification for stability, while offline replay suggests that delaying connectivity checks by two layers reduces false vetoes on valid sequences to 1.27\%.
 \end{abstract}
 
 \section{Introduction}
@@ -28,7 +28,7 @@ Constrained generation systems combine learned model weights with inference-time
 
 Generating a buildable object from text requires both global static stability under gravity and visual agreement with the prompt. Yet autoregressive generators emit bricks sequentially in bottom-up layer order, producing intermediate states that need not resemble completed stable structures. A tabletop, arch, or overhang often contains bricks with no occupied voxel directly beneath them when first placed, before later layers bridge the span and anchor the build to the ground (Figure~\ref{fig:pipeline}).
 
-Running a full static-equilibrium solver after every token is expensive, so practical pipelines filter proposals with a fast local rule that checks immediate vertical or stud contact at each step. That local check is cheap, but it disagrees with globally valid assembly sequences whenever a build requires temporary cantilevers. How does a local step-level support verifier interact with an autoregressive model trained on globally stable brick assemblies when valid construction sequences contain temporarily unsupported placements?
+Running a full static-equilibrium solver after every brick is expensive, so practical pipelines filter proposals with a fast local rule that checks whether each new brick rests on the ground or on a brick in the layer directly below. That local check is cheap, but it disagrees with globally valid assembly sequences whenever a build requires temporary cantilevers. How does a local step-level support verifier interact with an autoregressive model trained on globally stable brick assemblies when valid construction sequences contain temporarily unsupported placements?
 
 We answer this question through controlled experiments on StableText2Brick \citep{pun2025brickgpt}. First, we evaluate checkpoints from a five-epoch LoRA fine-tuning run of \texttt{Qwen2.5-1.5B-Instruct} across verification budgets, separating physical validity, OpenCLIP-based semantic-proxy alignment, and joint success. Second, we trace why \texttt{ep5} and \texttt{ep1} diverge under finite-budget recovery by auditing training targets, ablating the local rule, probing proposal distributions at 600 fixed prefixes, and measuring retry exhaustion in live rollouts. Third, we examine the trade-off between local support enforcement and semantic identification on fixed BrickGPT weights \citep{pun2025brickgpt} and test delayed ground-connectivity checks in offline replay.
 
@@ -54,7 +54,7 @@ Our work makes three contributions:
 
 Autoregressive transformers synthesize 3D objects by serializing geometry, mesh faces, or parametric operations into token sequences \citep{siddiqui2024meshgpt,wang2024llamamesh,wu2021deepcad}. MeshGPT \citep{siddiqui2024meshgpt} quantizes local triangle patches into a learned codebook so causal decoding generates compact surfaces, while LLaMA-Mesh \citep{wang2024llamamesh} represents vertex coordinates and face indices directly as text tokens inside a pretrained language model. In computer-aided design and procedural modeling, DeepCAD \citep{wu2021deepcad} and CAD-MLLM \citep{xu2024cadmllm} serialize sketch-and-extrude command histories, whereas ShapeAssembly \citep{jones2020shapeassembly} and Im2Struct \citep{niu2018im2struct} generate part programs that attach cuboids through spatial relations. Across these representations, next-token cross-entropy optimizes local sequence likelihood rather than global physical admissibility. Generated 3D shapes therefore suffer from disconnected parts, self-intersections, or structural collapse unless physics-aware objectives or external validators are added \citep{mezghanni2021physically,mezghanni2022physical,whiting2009procedural}.
 
-Discrete brick assembly sharpens this mismatch because every placed block must satisfy combinatorial stud-grid geometry alongside macroscopic static equilibrium under gravity \citep{luo2015legolization,pun2025brickgpt,ni2026brickanything}. Early legolization pipelines convert target meshes into buildable brick layouts through combinatorial optimization and stability heuristics \citep{luo2015legolization}, restricting generation to existing 3D meshes rather than open-ended text prompts. BrickGPT \citep{pun2025brickgpt} instead fine-tunes an autoregressive language model on bottom-up serialized builds from StableText2Brick, pairing next-brick prediction with step-level validity checks and post-hoc mixed-integer equilibrium verification \citep{livesley1978,gurobi}. Later work explores reinforcement learning with physics feedback \citep{stable2026,pvpo2026} and agentic builders \citep{kulits2026brickbench,pun2026brickwright} that place language models inside iterative tool-use loops to inspect validator diagnostics and repair unstable subassemblies. Even when ground-truth training sequences depict statically stable completed builds, bottom-up serialization places cantilevered or bridging bricks before their supporting columns exist, creating a gap between local prefix checks and global equilibrium.
+Discrete brick assembly sharpens this mismatch because every placed block must satisfy combinatorial stud-grid geometry alongside macroscopic static equilibrium under gravity \citep{luo2015legolization,pun2025brickgpt,ni2026brickanything}. Early legolization pipelines convert target meshes into buildable brick layouts through combinatorial optimization and stability heuristics \citep{luo2015legolization}, restricting generation to existing 3D meshes rather than open-ended text prompts. BrickGPT \citep{pun2025brickgpt} instead fine-tunes an autoregressive language model on bottom-up serialized builds from StableText2Brick, pairing next-brick prediction with step-level validity checks and post-hoc force-equilibrium verification \citep{livesley1978,gurobi}. Later work explores reinforcement learning with physics feedback \citep{stable2026,pvpo2026} and agentic builders \citep{kulits2026brickbench,pun2026brickwright} that place language models inside iterative tool-use loops to inspect validator diagnostics and repair unstable subassemblies. Even when ground-truth training sequences depict statically stable completed builds, bottom-up serialization places cantilevered or bridging bricks before their supporting columns exist, creating a gap between local prefix checks and global equilibrium.
 
 \subsection{Constraint-Guided Generation and Inference-Time Verification}
 \label{sec:rw_verify}
@@ -89,6 +89,7 @@ Training runs for five epochs in a single trajectory of 1,185 optimizer steps (1
 \caption{Primary \texttt{Qwen2.5-1.5B-Instruct} training and inference hyperparameters with design rationale.}
 \label{tab:hparams}
 \small
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{lll}
 \toprule
 Component & Setting & Rationale \\
@@ -101,21 +102,21 @@ Schedule & 5 epochs, 1,185 steps (\texttt{ep1}: 237; \texttt{ep5}: 1,185) & 118 
 Retry budgets & $B \in \{0, 1, 10, 50\}$; $C_{\mathrm{step}}{=}32$; $T_{\max}{=}512$ & Spans open-loop decoding to bounded retry caps \\
 Decoding & Temp $0.6$, $\text{top-}p{=}1.0$, $24$-tok brick cap & Preserves candidate diversity for retry sampling \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 \subsection{Step-Level Support Verifier and Retry Budget}
 \label{sec:verifier}
 
-During inference, each proposed brick is checked for valid format, collision freedom, and immediate local support, which requires contact with the ground plane ($z{=}0$) or an existing brick directly above or below. Rejected candidates are discarded without adding rejection feedback to the prompt context (Algorithm~\ref{alg:sampler}). Each rollout allocates a global rejection budget $B \in \{0, 1, 10, 50\}$ ($B{=}0$ runs open-loop) and a per-step cap $C_{\mathrm{step}}{=}32$. Once either limit is reached, the sampler enters unchecked fallback mode and generates the remainder of the sequence freely until end-of-sequence (\texttt{EOS}) or the length cap.
+During inference, each proposed brick is checked for valid format, collision freedom, and immediate local support, which requires contact with the ground plane ($z{=}0$) or an existing brick in the layer directly below. Rejected candidates are discarded without adding rejection feedback to the prompt context (Algorithm~\ref{alg:sampler}). Each rollout allocates a global rejection budget $B \in \{0, 1, 10, 50\}$ ($B{=}0$ runs open-loop) and a per-step cap $C_{\mathrm{step}}{=}32$. Once either limit is reached, the sampler enters unchecked fallback mode and generates the remainder of the sequence freely until end-of-sequence (\texttt{EOS}) or the length cap.
 
 \subsection{Physical Validity and Semantic Evaluation}
 \label{sec:metrics}
 
 We measure physical stability and semantic correspondence separately:
 \begin{itemize}
-\item \textbf{Physical validity ($P$):} Completed assemblies reaching \texttt{EOS} are converted to contact graphs and tested for static equilibrium under gravity via a Gurobi mixed-integer linear program (MILP) \citep{pun2025brickgpt,gurobi}. Reconciling solver tolerances against 200 reference builds eliminates zero-tolerance false rejections (200/200 pass under frozen tolerances \texttt{P-frozen} vs.\ 145/200 at \texttt{tol=0}; Appendix~\ref{app:eval}).
-\item \textbf{Semantic proxy ($S_{\mathrm{clip}}$) and joint success ($J_{\mathrm{clip}}$):} For Qwen outputs, multi-view renders are scored against the prompt using OpenCLIP cosine similarity \citep{hessel2021clipscore} and thresholded into a binary indicator $S_{\mathrm{clip}} \in \{0, 1\}$, with $J_{\mathrm{clip}} = P \cdot S_{\mathrm{clip}}$. Calibrated against two blind vision-language model (VLM) judges on 240 structures (47 positives), $S_{\mathrm{clip}}$ achieves 0.829 balanced accuracy (0.766 sensitivity, 0.891 specificity) and agrees on 7/13 physics-valid builds (Appendix~\ref{app:eval}).
+\item \textbf{Physical validity ($P$):} Assemblies that reach \texttt{EOS} and pass format, bounds, and collision checks are tested for static equilibrium under gravity with the BrickGPT force model, solved in Gurobi \citep{pun2025brickgpt,gurobi}. Reconciling solver tolerances against 200 reference builds eliminates zero-tolerance false rejections (200/200 pass under frozen tolerances \texttt{P-frozen} vs.\ 145/200 at \texttt{tol=0}; Appendix~\ref{app:eval}).
+\item \textbf{Semantic proxy ($S_{\mathrm{clip}}$) and joint success ($J_{\mathrm{clip}}$):} Every Qwen output, physically valid or not, is rendered from four views and compared with the 21 object-category names using OpenCLIP cosine similarity \citep{hessel2021clipscore}. The margin of the target category over the best other category is thresholded into $S_{\mathrm{clip}} \in \{0, 1\}$, with $J_{\mathrm{clip}} = P \cdot S_{\mathrm{clip}}$. Calibrated against two blind vision-language model (VLM) judges on 240 structures (47 positives), $S_{\mathrm{clip}}$ achieves 0.829 balanced accuracy (0.766 sensitivity, 0.891 specificity) and agrees on 7/13 physics-valid builds (Appendix~\ref{app:eval}).
 \end{itemize}
 
 \subsection{Evaluation Protocols and Statistical Inference}
@@ -126,7 +127,7 @@ We evaluate across five protocols: (1) \textbf{M1}, evaluating \texttt{ep1} and 
 \section{Main Experimental Results}
 \label{sec:lv}
 
-Initial one-epoch SFT pilots confirmed that fine-tuning is required for syntactic and physical competence: untrained \texttt{Qwen2.5-1.5B-Instruct} produced 0/90 physics-valid structures, whereas one-epoch SFT on human and mixed demonstration splits raised open-loop validity to 15--26/90 under the historical solver configuration (Appendix~\ref{app:pilots}). Across those valid pilot outputs, 0/82 were recognized by a visual judge, motivating our five-epoch LoRA run on 3,789 human targets evaluated under \texttt{P-frozen} and $S_{\mathrm{clip}}$.
+Initial one-epoch SFT pilots confirmed that fine-tuning is required for syntactic and physical competence: untrained \texttt{Qwen2.5-1.5B-Instruct} produced 0/90 physics-valid structures, whereas one-epoch SFT on human and mixed human-plus-teacher data raised open-loop validity to 15--26/90 under the historical solver configuration (Appendix~\ref{app:pilots}). Across those valid pilot outputs, 0/82 were recognized by a visual judge, motivating our five-epoch LoRA run on 3,789 human targets evaluated under \texttt{P-frozen} and $S_{\mathrm{clip}}$.
 
 \subsection{Training Fit and Semantic Alignment}
 \label{sec:e1_fit}
@@ -166,13 +167,13 @@ To test local support enforcement in an independent model family, we evaluate fi
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.7\linewidth]{fig5_mech1}
-\caption{BrickGPT common-random-number decoding comparison across 60 unseen prompts, contrasting open-loop decoding (\texttt{H}), local support (\texttt{S}), global equilibrium rollback (\texttt{G6}), and combined rules (\texttt{SG}).}
+\caption{BrickGPT common-random-number decoding comparison across 60 unseen prompts, contrasting bounds and collision checks only (\texttt{H}), added local support (\texttt{S}), global equilibrium rollback (\texttt{G6}), and both (\texttt{SG}). Category identification averages two blind VLM judges; caption match is rated by Claude (Rev.~B) only. Parentheses give mean proposals per prompt.}
 \label{fig:mech1}
 \end{figure}
 
-Local support enforcement (\texttt{S}) raises BrickGPT physical validity from 17/60 (28.3\%) under open-loop decoding (\texttt{H}) to 55/60 (91.7\%), a $+$63.3 percentage-point gain ($[50.0, 76.7]$), and increases single-component connectivity from 13/60 (22\%) to 24/60 (40\%) (25/60 under \texttt{SG}; 30/60 under \texttt{G6}).
+Local support enforcement (\texttt{S}) raises BrickGPT physical validity from 17/60 (28.3\%) with only bounds and collision checks (\texttt{H}) to 55/60 (91.7\%), a $+$63.3 percentage-point gain ($[50.0, 76.7]$), and increases single-component connectivity from 13/60 (22\%) to 24/60 (40\%) (25/60 under \texttt{SG}; 30/60 under \texttt{G6}).
 
-\paragraph{Semantic fidelity.} Across 300 four-view renders scored by two blind VLM judges, local support (\texttt{S}) reduces blind category identification by $-$13 percentage points ($[-22, -5]$) and lowers prompt-match ratings by $-$0.48 points ($[-0.73, -0.25]$) relative to \texttt{H}. Global equilibrium rollback (\texttt{G6}) attains 46/60 (76.7\%) physical validity without a significant semantic identification drop, showing that rejecting locally unsupported placements distorts object geometry even while improving stability.
+\paragraph{Semantic fidelity.} We score 300 four-view renders with blind VLM judges. Relative to \texttt{H}, local support (\texttt{S}) lowers category identification, averaged over two judges, by 13 percentage points ($[-22, -5]$) and lowers the Claude judge's 1--5 prompt-match rating by 0.48 points ($[-0.73, -0.25]$). Global equilibrium rollback (\texttt{G6}) attains 46/60 (76.7\%) physical validity without a significant semantic identification drop, which suggests that rejecting locally unsupported placements changes object shape even as it improves stability.
 
 \section{Explaining the Interaction}
 \label{sec:diag}
@@ -180,7 +181,7 @@ Local support enforcement (\texttt{S}) raises BrickGPT physical validity from 17
 \subsection{The Local Rule Conflicts with Valid Assembly Sequences}
 \label{sec:audit}
 
-Auditing the training data shows that the immediate local support rule frequently conflicts with valid bottom-up assembly sequences. Across the 3,789 SFT training targets, 3,260 (86.0\%) contain at least one intermediate brick lacking direct support beneath it (Figure~\ref{fig:audit_ablation}, left). Across the full 42,604-sequence training split, 37,146 sequences (87.2\%) and 416,934 of 4,581,531 bricks (9.1\%) violate the local rule, with 14.0\% triggering cascading downstream rejections. Yet in a stratified Gurobi check, 100/100 sampled targets pass global static equilibrium (92 on the first pass and 8 on numerical recheck), including 89/89 violators. Under bottom-up serialization, tabletops, arches, and overhangs contain bricks with no occupied voxel beneath them when first placed, before subsequent layers bridge the span.
+Auditing the training data shows that the immediate local support rule frequently conflicts with valid bottom-up assembly sequences. Across the 3,789 SFT training targets, 3,260 (86.0\%) contain at least one intermediate brick lacking direct support beneath it (Figure~\ref{fig:audit_ablation}, left). Across the full 42,604-sequence training split, 37,146 sequences (87.2\%) and 416,934 of 4,581,531 bricks (9.1\%) violate the local rule; if each rejected brick is also removed, the share rises to 14.0\% because bricks resting on it lose their support. Yet in a stratified Gurobi check, 100/100 sampled targets pass global static equilibrium (92 on the first pass and 8 on numerical recheck), including 89/89 violators. Under bottom-up serialization, tabletops, arches, and overhangs contain bricks with no occupied voxel beneath them when first placed, before subsequent layers bridge the span.
 
 \begin{figure}[t]
 \centering
@@ -208,7 +209,7 @@ First, \texttt{ep5} does not selectively reinforce local-rule violations over su
 \subsection{What Happens in Live Generation?}
 \label{sec:a1}
 
-Live rollout diagnostics on \texttt{dev30} at $B{=}50$ link prefix concentration to full-sequence outcomes (Table~\ref{tab:rollout}). In this training run, \texttt{ep5} exhibits a higher initial rejection rate per checked step than \texttt{ep1} while terminating after fewer checked steps, leaving conflict episodes per rollout nearly unchanged and yielding a non-significant difference in post-rejection conditional recovery.
+Live rollout diagnostics on \texttt{dev30} at $B{=}50$ link prefix concentration to full-sequence outcomes (Table~\ref{tab:rollout}). In this training run, \texttt{ep5} exhibits a higher initial support-rejection rate per checked step than \texttt{ep1} while terminating after fewer checked steps, leaving conflict episodes per rollout nearly unchanged and yielding a non-significant difference in post-rejection conditional recovery.
 
 \begin{table}[t]
 \centering
@@ -219,7 +220,7 @@ Live rollout diagnostics on \texttt{dev30} at $B{=}50$ link prefix concentration
 \toprule
 Metric & \texttt{ep1} & \texttt{ep5} & Change (\texttt{ep5} $-$ \texttt{ep1}) \\
 \midrule
-Initial rejection / checked step & 4.5\% & 7.7\% & $+$3.2 pp $[1.3, 4.9]$ \\
+Initial support rejection / checked step & 4.5\% & 7.7\% & $+$3.2 pp $[1.3, 4.9]$ \\
 Checked steps / rollout & 94.4 & 55.4 & $-$39.0 \\
 Conflict episodes / rollout & 4.24 & 4.28 & $+$0.04 \\
 Conditional recovery & 0.895 (342/382) & 0.852 (328/385) & $-$0.043 $[-0.103, +0.009]$ \\
@@ -251,7 +252,7 @@ To test whether relaxing the support horizon reduces false rejections, we run an
 Our results point to a tension between local step feasibility and global structural validity. In bottom-up brick assembly, an immediate local support check enforces a stricter prefix invariant than the global static-equilibrium criterion satisfied by valid training targets. In this training run, the \texttt{ep5} checkpoint shows higher semantic alignment than \texttt{ep1} alongside sharper candidate distributions at conflicting prefixes, where finite retry budgets exhaust more often and fall back to unchecked placements that destabilize the completed build. Separating physical stability from semantic identification is therefore necessary when evaluating constrained generators, because lower next-token loss can hide divergent behavior across structure and meaning.
 
 \paragraph{Toward horizon-aware and interactive verification.}
-Two exploratory directions address the limits of rigid per-step rejection. First, our offline replay shows that delaying ground-connectivity checks by two layers cuts false vetoes on valid sequences from 94.5\% to 1.27\%. Allowing a bounded multi-layer lookahead before enforcing connectivity accommodates temporary cantilevers during bottom-up construction while still pruning persistently unanchored components before the build finishes, making online delayed-horizon samplers a natural target for future testing. Second, moving from passive rejection to interactive tool feedback offers another way around overly restrictive local rules. In teammate experiments with BrickWright \citep{pun2026brickwright}, adding two-shot in-context learning with validator diagnostics raises validated exports from 17/20 to 20/20 across 20 tasks while cutting mean interaction turns from 80.75 to 62.05, whereas distilled student baselines in that study recorded 0/9, 0/9, and 0/10 validated exports (Appendix~\ref{app:brickwright}). Similarly, our own distillation experiment fine-tuning \texttt{Qwen3.5-2B} on validator-guided trajectories yielded 12/90 physically valid structures open-loop and 14/90 with up to three feedback turns, with 0/14 valid outputs visually recognized compared to 12/14 on matched human references (Appendix~\ref{app:pilots}). Taken together, these results show that this \texttt{Qwen3.5-2B} distillation attempt did not reproduce the teacher's multi-turn repair behavior; higher model capacity or online search remain possible directions for future work.
+Two exploratory directions address the limits of rigid per-step rejection. First, our offline replay shows that delaying ground-connectivity checks by two layers cuts false vetoes on valid sequences from 94.5\% to 1.27\%. Allowing a bounded multi-layer lookahead before enforcing connectivity accommodates temporary cantilevers during bottom-up construction while still pruning persistently unanchored components before the build finishes, making online delayed-horizon samplers a natural target for future testing. Second, moving from passive rejection to interactive tool feedback offers another way around overly restrictive local rules. In teammate experiments with BrickWright \citep{pun2026brickwright}, an agent with validator and render tools produced validated exports on 17/20 tasks zero-shot and 20/20 with two in-context demonstrations, while mean turns fell from 80.75 to 62.05. A \texttt{Qwen3.5-2B} student fine-tuned on that kind of agent trace exported no valid build (0/9 on validation runs, the same as the untrained model, and 0/10 on held-out objects; Appendix~\ref{app:brickwright}). Similarly, our own small distillation experiment, which fine-tuned \texttt{Qwen2.5-1.5B-Instruct} on 96 validator-guided trajectories, yielded 12/90 physically valid structures open-loop and 14/90 with up to three feedback turns, with 0/14 valid outputs visually recognized compared to 12/14 on matched human references (Appendix~\ref{app:pilots}). Neither distillation attempt reproduced the teacher's multi-turn repair behavior; more data, higher model capacity, or online search remain possible directions for future work.
 
 \paragraph{Limitations.}
 Eight limitations bound these findings:
@@ -267,7 +268,7 @@ Eight limitations bound these findings:
 \end{enumerate}
 
 \paragraph{Conclusion.}
-A local step-level support verifier substantially improves physical validity on autoregressive brick generators, but 86.0\% of globally stable training targets contain temporarily unsupported intermediate placements, and the \texttt{ep5} checkpoint shows sharper proposal distributions at conflicting prefixes, more prefixes with zero locally supported candidates among 32 draws, and higher retry-budget exhaustion than \texttt{ep1} in this training run. Longer supervised fine-tuning therefore improves semantic alignment while yielding a smaller additive physical-validity gain under a fixed verification budget, even though relative verification lifts remain similar. Aligning inference-time verification horizons with multi-step physical feasibility---rather than relying solely on stricter per-step filtering or additional supervised fine-tuning---is essential for structured 3D generation.
+A local step-level support verifier substantially improves physical validity on autoregressive brick generators, but 86.0\% of globally stable training targets contain temporarily unsupported intermediate placements, and the \texttt{ep5} checkpoint shows sharper proposal distributions at conflicting prefixes, more prefixes with zero locally supported candidates among 32 draws, and higher retry-budget exhaustion than \texttt{ep1} in this training run. Longer supervised fine-tuning therefore improves semantic alignment while yielding a smaller additive physical-validity gain under a fixed verification budget, even though relative verification lifts remain similar. Aligning inference-time verification horizons with multi-step physical feasibility---rather than relying solely on stricter per-step filtering or additional supervised fine-tuning---is a promising direction for structured 3D generation.
 
 
 \paragraph{AI use and team contributions.}
@@ -286,12 +287,12 @@ Claude Code (Claude Opus) \citep{claudecode} assisted with implementation, Kaggl
 \subsection{Training and Inference Configuration}
 \label{app:hparams}
 
-All supervised fine-tuning runs use \texttt{Qwen2.5-1.5B-Instruct} \citep{qwen25} with LoRA adapters \citep{hu2022lora} ($r{=}16$, $\alpha{=}32$, dropout $0.05$) applied to attention and MLP projection modules on the StableText2Brick corpus \citep{pun2025brickgpt}. The primary five-epoch trajectory trains on 3,789 sequences fitting within the context window (211 over-length sequences dropped from the 4,000-example split) using AdamW with a cosine learning-rate schedule (peak $2 \times 10^{-4}$), an effective batch size of $16$ ($2 \times 8$ gradient accumulation), and random seed $0$ on a 16\,GB T4 GPU. Training runs for 1,185 optimizer steps with 118 logged loss points, saving checkpoints at epoch~1 (\texttt{ep1}, step 237) and epoch~5 (\texttt{ep5}, step 1,185). Validation cross-entropy is tracked on 174 deduplicated held-out examples. Inference uses ancestral sampling (temperature $0.6$, $\text{top-}p = 1.0$, $\text{top-}k$ off, $24$-token per-brick cap) with verification budgets $B \in \{0, 1, 10, 50\}$ and per-step cap $C_{\mathrm{step}} = 32$; rejected candidates are excluded from the prompt context so the policy resamples from the unchanged prefix distribution.
+The main and pilot fine-tuning runs use \texttt{Qwen2.5-1.5B-Instruct} \citep{qwen25} with LoRA adapters \citep{hu2022lora} ($r{=}16$, $\alpha{=}32$, dropout $0.05$) applied to attention and MLP projection modules on the StableText2Brick corpus \citep{pun2025brickgpt}. The primary five-epoch trajectory trains on 3,789 sequences fitting within the context window (211 over-length sequences dropped from the 4,000-example split) using AdamW with a cosine learning-rate schedule (peak $2 \times 10^{-4}$), an effective batch size of $16$ ($2 \times 8$ gradient accumulation), and random seed $0$ on a 16\,GB T4 GPU. Training runs for 1,185 optimizer steps with 118 logged loss points, saving checkpoints at epoch~1 (\texttt{ep1}, step 237) and epoch~5 (\texttt{ep5}, step 1,185). Validation cross-entropy is tracked on 174 deduplicated held-out examples. Inference uses ancestral sampling (temperature $0.6$, $\text{top-}p = 1.0$, $\text{top-}k$ off, $24$-token per-brick cap) with verification budgets $B \in \{0, 1, 10, 50\}$ and per-step cap $C_{\mathrm{step}} = 32$; rejected candidates are excluded from the prompt context so the policy resamples from the unchanged prefix distribution.
 
 \subsection{Repository Structure and Replication Scope}
 \label{app:repo}
 
-The public repository (\url{\REPOURL}) contains the fine-tuned LoRA weights, inference scripts (\texttt{brick\_reject.py}), MILP verification code, OpenCLIP calibration scripts, and analysis notebooks used to reproduce the main figures and tables. Exact physical verification requires an academic or commercial Gurobi license \citep{gurobi}; precomputed solver outputs and bootstrap tables are included so all statistical analyses and figures can be regenerated without re-solving every MILP instance.
+The public repository (\url{\REPOURL}) contains the training, sampling (\texttt{brick\_reject.py}), equilibrium-checking, OpenCLIP scoring, BrickGPT decoding, and analysis scripts, together with the evaluation prompts and the raw Qwen generations. The \texttt{ep1} and \texttt{ep5} LoRA adapters are attached to the repository's \texttt{checkpoints-v1} release. Re-running the physical evaluation requires an academic or commercial Gurobi license \citep{gurobi}; precomputed solver outputs are included so that the reported statistics can be checked without one. The BrickWright code and traces (Appendix~\ref{app:brickwright}) are not part of the repository.
 
 \subsection{Complete M1 and M2 Cell Counts}
 \label{app:m1}
@@ -303,6 +304,7 @@ Table~\ref{tab:app_m1} reports full cell counts across the M1 factorial benchmar
 \caption{Physical validity ($P$, under \texttt{P-frozen}), joint success ($J_{\mathrm{clip}}$), and retry-exhaustion counts on M1 and M2.}
 \label{tab:app_m1}
 \small
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llcccc}
 \toprule
 Benchmark & Checkpoint & Budget $B$ & Physical Validity $P$ & Joint Success $J_{\mathrm{clip}}$ & Per-Step Cap / Budget Exh. \\
@@ -315,34 +317,38 @@ M1 (90 prompts) & \texttt{ep5} & 50 & 93/270 (34.4\%) & $\le 17/270$ & 134 / 50 
 M2 (42 prompts) & \texttt{ep5} & 0 & 9/126 (7.1\%) & 0/126 (0.0\%) & --- \\
 M2 (42 prompts) & \texttt{ep5} & 50 & 36/126 (28.6\%) & 3/126 (2.4\%) & --- \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
 On M1, the additive physical-validity interaction is $I_P = -12.2\text{ pp}$ ($[-20.4, -3.7]$), while relative lifts are $136/29 = 4.69\times$ (\texttt{ep1}) and $93/19 = 4.89\times$ (\texttt{ep5}). Semantic-proxy alignment $S_{\mathrm{clip}}$ increases from \texttt{ep1} to \texttt{ep5} by $+$23.0~pp at $B{=}0$ and $+$22.6~pp at $B{=}50$, yielding a non-significant joint-success interaction $I_J = +1.1\text{ pp}$ ($[-2.6, 4.8]$).
 
-\section{Evaluator Reconciliation, Full MILP Formulation, and Semantic Calibration}
+\section{Static-Equilibrium Solver, Tolerance Reconciliation, and Semantic Calibration}
 \label{app:eval}
 
-\subsection{Static Equilibrium MILP Formulation}
+\subsection{Static-Equilibrium Formulation}
 \label{app:milp}
 
-Following BrickGPT \citep{pun2025brickgpt,livesley1978}, a completed assembly of $N$ bricks is represented as a contact graph whose vertices are bricks $i \in \{1, \dots, N\}$ (plus the ground plane $g$) and whose directed edges $e \in \mathcal{E}$ index vertical support interfaces, stud-clutch connections, and horizontal adjacency contacts. Let $m_i$ denote brick mass and $\mathbf{g} = (0, 0, -g_0)^\top$ denote gravitational acceleration. For each contact interface $e$ with contact center $\mathbf{r}_e$ and outward normal $\mathbf{n}_e$, the Gurobi solver \citep{gurobi} introduces normal compression forces $f_e^{n} \ge 0$, tangential friction/clutch forces $\mathbf{f}_e^{t}$, and torque variables $\boldsymbol{\tau}_e$ subject to Coulomb friction and stud-clutch capacity bounds $C_e$:
-\begin{align}
-\sum_{e \in \delta^+(i)} \mathbf{f}_e - \sum_{e \in \delta^-(i)} \mathbf{f}_e + m_i \mathbf{g} &= \mathbf{0}, \quad \forall i \in \{1, \dots, N\}, \\
-\sum_{e \in \delta^+(i)} \big(\mathbf{r}_e \times \mathbf{f}_e + \boldsymbol{\tau}_e\big) - \sum_{e \in \delta^-(i)} \big(\mathbf{r}_e \times \mathbf{f}_e + \boldsymbol{\tau}_e\big) + \mathbf{r}_i \times m_i \mathbf{g} &= \mathbf{0}, \quad \forall i \in \{1, \dots, N\}, \\
-\|\mathbf{f}_e^{t}\|_1 \le \mu f_e^{n} + C_e, \quad \|\boldsymbol{\tau}_e\|_1 &\le \tau_{\max} C_e, \quad f_e^{n} \ge 0, \quad \forall e \in \mathcal{E}.
-\end{align}
-An assembly is statically stable if Gurobi finds a feasible force-torque assignment satisfying equilibrium within numerical tolerances.
+Validity is checked in two stages. Geometry checks first reject outputs that are malformed, leave the $20^3$ grid, collide, or contain a brick with nothing directly above or below it. The remaining assemblies are tested with the BrickGPT force model \citep{pun2025brickgpt,livesley1978}, using its constants: stud pitch $0.0078$\,m, brick height $0.0096$\,m, $g = 9.8$\,m/s$^2$, brick masses $m_i$ from the BrickGPT library, and stud holding capacity $T_{\mathrm{stud}} = 0.98$\,N.
+
+For every pair of vertically connected cells, the model places three or four contact points $c$, each with a compressive force $n_c \ge 0$ and a stud tension $f_c \ge 0$ that cannot both be active:
+\begin{equation}
+n_c\, f_c = 0, \qquad n_c, f_c \ge 0 .
+\end{equation}
+Connected studs and side-by-side bricks also exchange non-negative horizontal forces. Every force acts with equal magnitude and opposite direction on the two bricks it joins, and cells in the bottom layer connect to the ground in the same way. For brick $i$, let $R^x_i, R^y_i, R^z_i$ be the net force along each axis, where $R^z_i$ includes the weight $-m_i g$, and let $R^{\tau_x}_i, R^{\tau_y}_i$ be the net torques about the two horizontal axes through the brick's center. Gurobi \citep{gurobi} minimizes
+\begin{equation}
+\sum_{i=1}^{N} \Big( |R^x_i| + |R^y_i| + |R^z_i| + |R^{\tau_x}_i| + |R^{\tau_y}_i| \Big) + \alpha \sum_{i=1}^{N} \max_{c \in \mathcal{B}_i} f_c + \beta \sum_{i=1}^{N} \sum_{c \in \mathcal{B}_i} f_c ,
+\end{equation}
+where $\mathcal{B}_i$ is the set of contact points on the underside of brick $i$, $\alpha = 10^{-3}$, and $\beta = 10^{-6}$. The assembly is stable if, for every brick, all five residuals are at most the tolerance ($10^{-6}$ under \texttt{P-frozen}) and $f_c < T_{\mathrm{stud}}$ for all $c \in \mathcal{B}_i$.
 
 \subsection{Solver Tolerance Reconciliation (\texttt{EVAL-0} to \texttt{EVAL-1})}
 \label{app:reconcile}
 
-Under strict zero-tolerance thresholds (\texttt{tol=0}), floating-point roundoff in moment-balance equations causes false instability rejections on valid human builds: only 145/200 reference structures pass at \texttt{tol=0}, whereas 200/200 pass under frozen numerical tolerances (\texttt{P-frozen}). Re-evaluating 3,940 historical observations (3,289 unique structures) under \texttt{P-frozen} yields strictly one-directional flips: 152 of 1,214 previously unstable structures flip to stable, with 0 reverse flips. All main-text Qwen results use \texttt{P-frozen}.
+Under strict zero-tolerance thresholds (\texttt{tol=0}), floating-point roundoff in moment-balance equations causes false instability rejections on valid human builds: only 145/200 reference structures pass at \texttt{tol=0}, whereas 200/200 pass under frozen numerical tolerances (\texttt{P-frozen}). Re-evaluating 3,940 historical observations (3,289 unique structures) under \texttt{P-frozen} yields strictly one-directional flips: of the 1,214 unique structures that pass the geometry checks, 152 flip from unstable to stable and none flip the other way. All main-text Qwen results use \texttt{P-frozen}.
 
 \subsection{OpenCLIP Proxy Calibration}
 \label{app:clip}
 
-To validate $S_{\mathrm{clip}}$, we compare OpenCLIP multi-view cosine similarity scores \citep{hessel2021clipscore} against two blind VLM judges \citep{zheng2023judging} across 240 generated structures (47 VLM-positive assemblies). At the selected threshold, $S_{\mathrm{clip}}$ attains 0.829 balanced accuracy (0.766 sensitivity, 0.891 specificity) and agrees with VLM consensus on 7/13 physics-valid structures.
+We score each output with OpenCLIP \texttt{ViT-B-32} (\texttt{laion2b\_s34b\_b79k}) \citep{hessel2021clipscore}. Four rendered views are embedded separately, each of the 21 category names is embedded with three prompt templates, and image--text cosine similarity is averaged over views. $S_{\mathrm{clip}} = 1$ when the target category's similarity minus the highest similarity among the other 20 categories is at least $-0.0062$. The score is computed for all 2,412 M1 and M2 outputs, including those that fail the physical checks. It tests category recognition, not agreement with every detail of the prompt. To set and validate the threshold, we compare it against two blind VLM judges \citep{zheng2023judging} across 240 generated structures (47 VLM-positive assemblies). At the selected threshold, $S_{\mathrm{clip}}$ attains 0.829 balanced accuracy (0.766 sensitivity, 0.891 specificity) and agrees with VLM consensus on 7/13 physics-valid structures.
 
 \section{Sampler Mechanics, Fixed-Prefix Protocol, Extended Audit, and BrickGPT Details}
 \label{app:mech1}
@@ -350,19 +356,17 @@ To validate $S_{\mathrm{clip}}$, we compare OpenCLIP multi-view cosine similarit
 \subsection{Stateless Rejection-Fallback Sampler and BrickGPT Rollback Protocol}
 \label{app:sampler_pseudocode}
 
-Algorithm~\ref{alg:sampler} specifies the step-level rejection-fallback sampler (\texttt{brick\_reject.py}) used in \textbf{M1}, \textbf{M2}, and \texttt{dev30}. Candidates are drawn from $\tilde{\pi}_\theta(\cdot \mid x, y)$ at temperature $0.6$ ($\text{top-}p = 1.0$, $\text{top-}k$ off) with a $24$-token per-brick cap (truncated outputs count as rejected attempts) and a rollout limit of $T_{\max} = 512$ total generated positions including $\mathrm{EOS}$ (up to $511$ bricks) plus a $32{,}768$-token rollout budget and per-rollout check cap. Sequences that exhaust all $T_{\max} = 512$ positions or the $32{,}768$-token budget without emitting $\mathrm{EOS}$ return a \texttt{truncated} status, fail the $\mathrm{EOS}$-termination requirement, and receive $P = 0$. Once $r_{\mathrm{step}}$ reaches $C_{\mathrm{step}} = 32$ rejected attempts or $r_{\mathrm{total}}$ reaches the rollout budget $B$, the sampler sets an unchecked mode flag, stops checking, and lets the policy freely generate the remaining sequence from the current accepted prefix. In the BrickGPT experiments \citep{pun2025brickgpt} ($60$ prompts under common random numbers [CRN]), condition \texttt{H} decodes without geometric checks, \texttt{S} applies the immediate vertical-support filter without physics-aware rollback, \texttt{G6} runs the official BrickGPT physics-aware rollback using the reconciled solver verdict with residual tolerance $10^{-6}$ (capped at $10$ regenerations vs.\ $100$ in official BrickGPT, and $400$ bricks; sharing \texttt{H}'s first pass), \texttt{SG} runs the same rollback with the support filter \texttt{S} as first pass, and \texttt{G0} runs the same rollback with the official \texttt{tol=0} solver verdict.
+Algorithm~\ref{alg:sampler} specifies the step-level rejection-fallback sampler (\texttt{brick\_reject.py}) used in \textbf{M1}, \textbf{M2}, and \texttt{dev30}. Candidates are drawn from $\tilde{\pi}_\theta(\cdot \mid x, y)$ at temperature $0.6$ ($\text{top-}p = 1.0$, $\text{top-}k$ off) with a $24$-token per-brick cap (truncated outputs count as rejected attempts) and a rollout limit of $T_{\max} = 512$ total generated positions including $\mathrm{EOS}$ (up to $511$ bricks) plus a $32{,}768$-token rollout budget and per-rollout check cap. Sequences that exhaust all $T_{\max} = 512$ positions or the $32{,}768$-token budget without emitting $\mathrm{EOS}$ return a \texttt{truncated} status, fail the $\mathrm{EOS}$-termination requirement, and receive $P = 0$. Once $r_{\mathrm{step}}$ reaches $C_{\mathrm{step}} = 32$ rejected attempts or $r_{\mathrm{total}}$ reaches the rollout budget $B$, the sampler sets an unchecked mode flag, stops checking, and lets the policy freely generate the remaining sequence from the current accepted prefix in a single call of at most $12{,}000$ tokens. Outputs at $B = 0$ are generated the same way from an empty prefix. The $512$-position and $24$-token limits apply only while bricks are being checked. In the BrickGPT experiments \citep{pun2025brickgpt} ($60$ prompts under common random numbers [CRN]), condition \texttt{H} rejects and resamples bricks that are out of bounds, collide, or are not in the brick library, \texttt{S} adds the immediate-support rule to \texttt{H} without physics-aware rollback, \texttt{G6} runs the official BrickGPT physics-aware rollback using the reconciled solver verdict with residual tolerance $10^{-6}$ (capped at $10$ regenerations vs.\ $100$ in official BrickGPT, and $400$ bricks; sharing \texttt{H}'s first pass), \texttt{SG} runs the same rollback with the support filter \texttt{S} as first pass, and \texttt{G0} runs the same rollback with the official \texttt{tol=0} solver verdict.
 
 \begin{algorithm}[h]
 \caption{Stateless Step-Level Support Rejection and Unchecked Fallback Decoding}
 \label{alg:sampler}
 \small
 \textbf{Input:} Prompt $x$, policy $\pi_\theta$, global rejection budget $B$, per-step cap $C_{\mathrm{step}} = 32$, position cap $T_{\max} = 512$ ($\le 511$ bricks + $\mathrm{EOS}$), token budget $L_{\max} = 32{,}768$.\\
-\textbf{Initialize:} Brick sequence $y \leftarrow []$, tokens $L_{\mathrm{used}} \leftarrow 0$, global rejections $r_{\mathrm{total}} \leftarrow 0$, $\mathrm{unchecked} \leftarrow (B = 0)$.\\
+\textbf{Procedure} $\mathrm{FreeRun}(y)$: sample from $\pi_\theta(\cdot \mid x, y)$ at temperature $0.6$ in one call until $\mathrm{EOS}$ or $\min(12{,}000,\, L_{\max} - L_{\mathrm{used}})$ tokens, without checks; return $\mathrm{completed}$ on $\mathrm{EOS}$, else $\mathrm{truncated}$ ($P = 0$).\\
+\textbf{Initialize:} Brick sequence $y \leftarrow []$, tokens $L_{\mathrm{used}} \leftarrow 0$, global rejections $r_{\mathrm{total}} \leftarrow 0$. \textbf{If} $B = 0$ \textbf{return} $\mathrm{FreeRun}(y)$.\\
 \textbf{For} position $t = 1, 2, \dots, T_{\max}$:\\
 \hspace*{1.2em} \textbf{If} $L_{\mathrm{used}} \ge L_{\max}$ \textbf{return} $(y, \mathrm{truncated})$ ($P = 0$).\\
-\hspace*{1.2em} \textbf{If} $\mathrm{unchecked}$:\\
-\hspace*{2.4em} Sample candidate $b_t \sim \tilde{\pi}_\theta(\cdot \mid x, y)$ (temp $0.6$, $\text{top-}p=1.0$, $24$-token brick cap); update $L_{\mathrm{used}}$.\\
-\hspace*{2.4em} \textbf{If} $b_t = \mathrm{EOS}$ \textbf{return} $(y, \mathrm{completed})$; else append $b_t$ to $y$ without verification and \textbf{continue}.\\
 \hspace*{1.2em} Set per-step rejections $r_{\mathrm{step}} \leftarrow 0$.\\
 \hspace*{1.2em} \textbf{Loop}:\\
 \hspace*{2.4em} \textbf{If} $L_{\mathrm{used}} \ge L_{\max}$ \textbf{return} $(y, \mathrm{truncated})$ ($P = 0$).\\
@@ -371,9 +375,7 @@ Algorithm~\ref{alg:sampler} specifies the step-level rejection-fallback sampler 
 \hspace*{2.4em} \textbf{If} $\mathrm{ValidFormat}(b_t)$ \textbf{and} $\mathrm{NonColliding}(b_t, y)$ \textbf{and} $\mathrm{ImmediateSupport}(b_t, y)$:\\
 \hspace*{3.6em} Append accepted $b_t$ to $y$; \textbf{break}.\\
 \hspace*{2.4em} Increment $r_{\mathrm{step}} \leftarrow r_{\mathrm{step}} + 1$, $r_{\mathrm{total}} \leftarrow r_{\mathrm{total}} + 1$.\\
-\hspace*{2.4em} \textbf{If} $r_{\mathrm{step}} \ge C_{\mathrm{step}}$ \textbf{or} $r_{\mathrm{total}} \ge B$:\\
-\hspace*{3.6em} Set $\mathrm{unchecked} \leftarrow \mathrm{True}$ (stop checking; freely generate entire remainder from $y$).\\
-\hspace*{3.6em} Sample new candidate $b_t \sim \tilde{\pi}_\theta(\cdot \mid x, y)$; update $L_{\mathrm{used}}$; \textbf{if} $b_t = \mathrm{EOS}$ \textbf{return} $(y, \mathrm{completed})$; append $b_t$ to $y$; \textbf{break}.\\
+\hspace*{2.4em} \textbf{If} $r_{\mathrm{step}} \ge C_{\mathrm{step}}$ \textbf{or} $r_{\mathrm{total}} \ge B$ \textbf{return} $\mathrm{FreeRun}(y)$ (unchecked fallback).\\
 \textbf{Return} $(y, \mathrm{truncated})$ (reached $T_{\max} = 512$ positions without $\mathrm{EOS}$; $P = 0$).
 \end{algorithm}
 
@@ -393,7 +395,7 @@ To evaluate state-level likelihood and finite-budget next-brick recoverability w
 Checking sequential brick placements against immediate local support shows widespread conflict across StableText2Brick:
 \begin{itemize}
 \item \textbf{SFT training subset (3,789 sequences):} 3,260 sequences (86.0\%) contain at least one locally unsupported brick.
-\item \textbf{Full training split (42,604 sequences; 4,581,531 bricks):} 37,146 sequences (87.2\%) and 416,934 bricks (9.1\%) fail immediate support, with 14.0\% triggering cascading downstream rejections.
+\item \textbf{Full training split (42,604 sequences; 4,581,531 bricks):} 37,146 sequences (87.2\%) and 416,934 bricks (9.1\%) fail immediate support; if each rejected brick is also removed, 639,614 bricks (14.0\%) fail because bricks resting on it lose their support.
 \item \textbf{Global equilibrium check:} In a stratified Gurobi audit of 100 training targets, 92/100 pass static equilibrium initially and 8/100 pass on numerical recheck (100/100 total), including 89/89 violators.
 \item \textbf{Sampler rejection and fallback counts:} Across 540 audited rollouts on \texttt{dev30}, the verifier rejects 4,462 unsupported proposals without prompt feedback. Auditing 175 fallback structures shows that in 149/175 cases (85.1\%), fallback accepts the exact rejected brick; 127/175 prefixes were statically valid prior to fallback, whereas only 2/175 completed builds pass global equilibrium.
 \end{itemize}
@@ -401,7 +403,7 @@ Checking sequential brick placements against immediate local support shows wides
 \subsection{BrickGPT VLM Judging Controls}
 \label{app:brickgpt_ext}
 
-In the BrickGPT study \citep{pun2025brickgpt}, two blind VLM judges (\texttt{Claude} and \texttt{Qwen2.5-VL} \citep{qwen25vl}) score 300 four-view renders on category identification and a 1--5 prompt-match rating. On a mismatched-caption control, the Claude judge passes 0.733 ($n{=}30$) versus 0.470 for the Qwen judge ($n{=}300$), motivating two-judge reporting.
+In the BrickGPT study \citep{pun2025brickgpt}, two blind VLM judges (\texttt{Claude} and \texttt{Qwen2.5-VL} \citep{qwen25vl}) score 300 four-view renders on category identification and a 1--5 prompt-match rating. On a mismatched-caption control, the Claude judge rates the true caption above a mismatched one in 0.733 of cases ($n{=}30$), versus 0.470 for the Qwen judge ($n{=}300$). We therefore average both judges for category identification but use only the Claude judge's prompt-match ratings.
 
 \section{Early SFT Pilots, Data Mixtures, and Agent Distillation}
 \label{app:pilots}
@@ -409,30 +411,30 @@ In the BrickGPT study \citep{pun2025brickgpt}, two blind VLM judges (\texttt{Cla
 \subsection{Initial One-Epoch SFT Pilots (\texttt{V1-ABC})}
 \label{app:v1}
 
-Before running the five-epoch training trajectory, we tested one-epoch SFT across human demonstrations, mixed human-plus-teacher demonstrations, and $3\times$ upsampled human demonstrations on 90 held-out prompts (evaluated under the historical solver configuration). Untrained \texttt{Qwen2.5-1.5B-Instruct} produced 0/90 physics-valid structures, whereas one-epoch SFT raised open-loop validity to 15/90 and 17/90 (human), 26/90 and 20/90 (human+teacher), and 21/90 and 18/90 ($3\times$ human), with differences between mixture conditions statistically inconclusive ($p{=}0.46$). Across 82 valid structures judged visually from four of those runs (35 valid outputs from two runs unjudged), 0/82 were recognized as the target object category, motivating multi-epoch training. Intermediate logging checkpoints along the subsequent five-epoch trajectory recorded open-loop validity counts of 21, 13, 16, 12, and 12 out of 90 across steps 237--1,185 under the historical evaluator log.
+Before running the five-epoch training trajectory, we tested one-epoch SFT across human demonstrations, mixed human-plus-teacher demonstrations, and human demonstrations with $3\times$ additional human data on 90 held-out prompts (evaluated under the historical solver configuration). Untrained \texttt{Qwen2.5-1.5B-Instruct} produced 0/90 physics-valid structures, whereas one-epoch SFT raised open-loop validity to 15/90 and 17/90 (human), 26/90 and 20/90 (human+teacher), and 21/90 and 18/90 ($3\times$ human), with differences between mixture conditions statistically inconclusive ($p{=}0.46$). Across 82 valid structures judged visually from four of those runs (35 valid outputs from two runs unjudged), 0/82 were recognized as the target object category, motivating multi-epoch training. Intermediate logging checkpoints along the subsequent five-epoch trajectory recorded open-loop validity counts of 21, 13, 16, 12, and 12 out of 90 across steps 237--1,185 under the historical evaluator log.
 
-\subsection{Agent-Trajectory Distillation into \texttt{Qwen3.5-2B}}
+\subsection{Distilling Validator-Guided Trajectories into \texttt{Qwen2.5-1.5B}}
 \label{app:distill}
 
-To test whether a compact model can internalize iterative repair trajectories from an agentic pipeline, we fine-tuned \texttt{Qwen3.5-2B} on validator-guided construction trajectories and evaluated open-loop ($k{=}0$) versus multi-turn feedback decoding ($\le 3$ feedback turns) across 90 prompts (Table~\ref{tab:distill}). The distillation study was limited to a single A800 GPU and a small API budget for collecting teacher trajectories.
+To test whether a compact model can internalize iterative repair trajectories from an agentic pipeline, we fine-tuned \texttt{Qwen2.5-1.5B-Instruct} (LoRA $r{=}16$, 2 epochs) on 96 filtered trajectories in which a DeepSeek teacher received text error messages from the checker, and evaluated open-loop ($k{=}0$) versus multi-turn feedback decoding ($\le 3$ feedback turns) across 90 prompts (Table~\ref{tab:distill}). Outputs were first screened with a connectivity check, and Gurobi confirmed that all accepted structures are stable. This experiment is separate from the BrickWright distillation in Appendix~\ref{app:brickwright}.
 
 \begin{table}[h]
 \centering
-\caption{Agent-trajectory distillation results on \texttt{Qwen3.5-2B} across 90 prompts, compared against human reference recognition.}
+\caption{Trajectory distillation results on \texttt{Qwen2.5-1.5B-Instruct} across 90 prompts, compared against human reference recognition.}
 \label{tab:distill}
 \small
 \begin{tabular}{lcc}
 \toprule
 Model / Condition & Physics Valid & Visual Recognition (on Valid) \\
 \midrule
-Distilled \texttt{Qwen3.5-2B} ($k{=}0$, open-loop) & 12/90 (13.3\%) & --- \\
-Distilled \texttt{Qwen3.5-2B} ($\le 3$ feedback turns) & 14/90 (15.6\%) & 0/14 (0.0\%) \\
+Distilled \texttt{Qwen2.5-1.5B} ($k{=}0$, open-loop) & 12/90 (13.3\%) & --- \\
+Distilled \texttt{Qwen2.5-1.5B} ($\le 3$ feedback turns) & 14/90 (15.6\%) & 0/14 (0.0\%) \\
 Human reference baseline & --- & 12/14 (85.7\%) \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Distillation achieves 12/90 valid structures open-loop and 14/90 with up to three feedback turns, with 0/14 valid outputs visually recognized (versus 12/14 on matched human references), showing that this \texttt{Qwen3.5-2B} distillation attempt did not reproduce the teacher's multi-turn repair behavior (Appendix~\ref{app:brickwright}).
+Distillation achieves 12/90 valid structures open-loop and 14/90 with up to three feedback turns, with 0/14 valid outputs visually recognized (versus 12/14 on matched human references), so feedback added only two valid structures and the student did not reproduce the teacher's multi-turn repair behavior.
 
 \section{BrickWright: In-Context Combination and Distillation}\label{app:brickwright}
 \label{app:brickwright-icl-distillation}
