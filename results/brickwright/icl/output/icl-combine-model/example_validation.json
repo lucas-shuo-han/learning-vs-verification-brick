@@ -1,0 +1,2787 @@
+[
+  {
+    "task": "model-002",
+    "ok": true,
+    "parts": 240,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-002\\20261121-161731-a-squat-knight-in-a9a866f6",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "1fb28e3b7a9b73282de7a75da2df13830b1cf0694174ba9d2dbb319dad0dcd3b",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "at most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two large ivory horns",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "raised foot on dirt",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "red gem in mound",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "broad shovel blade",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 17.0,
+          "depth": 12.0,
+          "height": 17.500000000000004
+        },
+        "brick_count": 240,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-005",
+    "ok": true,
+    "parts": 281,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-005\\20261121-161736-a-dark-metal-throne-2b3fde5c",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "1f4be0c351fa9e1050927c0c09eef13614f5671beb8cdd87da17db20fa154e66",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Three shallow tiled steps",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Sword armrests and descending sword legs",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Fan of nine swords",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 18.0,
+          "depth": 18.0,
+          "height": 12.083333333333332
+        },
+        "brick_count": 281,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-006",
+    "ok": true,
+    "parts": 251,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-006\\20261121-161741-a-white-duck-with-4ad154f3",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "56a12a28f087bc2c0aae6194ed745101eb4d1b79820cb3053d3b3ae9bc9e3e40",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two eyes and severe black brows",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Lance is three duck heights",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Forward white cut end",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Leaf shield and stable lance rest",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 24.0,
+          "depth": 48.4,
+          "height": 13.5
+        },
+        "brick_count": 251,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-007",
+    "ok": true,
+    "parts": 365,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-007\\20261121-161745-a-round-blue-penguin-73324561",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "95244f28a75ff44cbbf0c835acdfa3f2f13b3dcd4c672e1293f803ee9220d6b4",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Hammer taller than penguin",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "One foot elevated on throne",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Throne supports the raised foot",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Royal penguin palette",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 32.0,
+          "depth": 16.0,
+          "height": 22.666666666666664
+        },
+        "brick_count": 365,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-009",
+    "ok": true,
+    "parts": 103,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-009\\20261121-161750-a-tiny-figure-in-1dd72d94",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "b34ddcc639b39337e9207d0bc0d1566ba0d1850339e79745788dc1504bbd174b",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two long white horns",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "three pale mushrooms",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "lamp above the mask",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "nail longer than the horned figure",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "broad supporting plinth",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "curved black bench",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 20.0,
+          "depth": 12.0,
+          "height": 17.607083333333332
+        },
+        "brick_count": 103,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-010",
+    "ok": true,
+    "parts": 141,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-010\\20261121-161754-a-tiny-silver-armored-093ead5d",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "aee97764f13640925236a3dc4b4af05120c9eb03961ee9c553f1516345986fd4",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Broad blob wider than rider",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Boots clear the ground",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Sword and yellow shield",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two round eyes",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Broad upturned red smile",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Raised sword",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Wide stable footprint",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 12.0,
+          "depth": 10.8,
+          "height": 10.848588286620146
+        },
+        "brick_count": 141,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-011",
+    "ok": true,
+    "parts": 281,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-011\\20261121-161758-a-hamburger-shaped-car-5dca5bc0",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "d96291d945340d49b297fad9c9b1847a3225458a08e97347a4c71319fcfbd1ba",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four thick pickle wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Sesame seed bun",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two side-by-side characters",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four wheels share the support plane",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Thick pickle slices",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Bun patty cheese and lettuce",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Open cockpit steering position",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 20.799999999999997,
+          "depth": 16.0,
+          "height": 9.749999999999998
+        },
+        "brick_count": 281,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-012",
+    "ok": true,
+    "parts": 162,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-012\\20261121-161803-a-giant-yellow-duck-9ae59cf5",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "b67bf338b24d05d227a01d62596f18ec3f25d761dec3bcebcd71cb6094ea2848",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four small wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Yellow duck with orange bill",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Short driver and black top hat",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Black umbrella",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 10.2,
+          "depth": 18.0,
+          "height": 10.125
+        },
+        "brick_count": 162,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-013",
+    "ok": true,
+    "parts": 299,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-013\\20261121-161807-a-bright-yellow-submarin-915f10d0",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "b1179baffcb7361240312d2ca5e2a1c09bec00e156f55cd4ca4f56c5f9f09603",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Eight red circular porthole rims",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Three bent periscopes",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Open vertical hatch",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Long-haired crewman",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Large rear propeller",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Broad stable keel",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Predominantly bright yellow",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 25.799999999999994,
+          "depth": 10.399999999999999,
+          "height": 12.038984375
+        },
+        "brick_count": 299,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-014",
+    "ok": true,
+    "parts": 164,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-014\\20261121-161812-a-small-red-sailboat-dea865ca",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "fe2efd5a553656c77dd0334f99316fea4e89d7e773c48beaa2144b6eae02cf70",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two yellow horns",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "White sail above the boy",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Conductor carries a baton",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Broad stable hull",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 12.0,
+          "depth": 20.0,
+          "height": 18.166666666666668
+        },
+        "brick_count": 164,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-017",
+    "ok": true,
+    "parts": 178,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-017\\20261121-161816-a-squat-green-frog-90949e09",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "74bba15a3c3c59aa448eb4ac38d27a98e83a7dca69790b9decdbfc704c325298",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two bulbous eyes",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Frog pilot in the mouth",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Broad stance",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Asymmetric arms",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two broad grounded feet",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Wide open cockpit",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Low crouched load path",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 23.0,
+          "depth": 12.0,
+          "height": 14.250000000000002
+        },
+        "brick_count": 178,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-018",
+    "ok": true,
+    "parts": 136,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-018\\20261121-161820-a-red-crab-mech-af5971f0",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "870c54ed864feed5f99f002279bc8a2a4dbf045a366fc5e1b44c8b22706cbc73",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "at most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "six grounded mechanical feet",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "round cockpit and two eyes",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "asymmetric claws with captured rock",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 21.0,
+          "depth": 20.0,
+          "height": 6.833333333333333
+        },
+        "brick_count": 136,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-019",
+    "ok": true,
+    "parts": 105,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-019\\20261121-161824-a-little-green-delivery-ad3c5d52",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "14702210167dabfffe8821c7ff8bf1e1238500f3f2e90734aacae255c2278dcd",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Three red tail fins",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Raised cockpit",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Solid low cradle",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 12.0,
+          "depth": 19.0,
+          "height": 6.0
+        },
+        "brick_count": 105,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-021",
+    "ok": true,
+    "parts": 232,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-021\\20261121-161827-a-red-steam-locomotive-652c86aa",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "6b11ee616345ce6004eed3288e86eb05228b4ad6109899cabd33e9819be9e186",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part limit",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "eight legs",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "six suspended wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide stable eight-foot stance",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two forward reaching legs",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 32.0,
+          "depth": 34.0,
+          "height": 22.833333333333332
+        },
+        "brick_count": 232,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-022",
+    "ok": true,
+    "parts": 349,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-022\\20261121-161832-a-square-green-creature-114e357a",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "d17d6fd62e1633c574d3cd5ea06598610009eca89ddc8dee0df0bfafe5ef7d0a",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two minecarts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Eight cart wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four short creature legs",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Red and white cargo",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Square green head",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 24.0,
+          "height": 13.5
+        },
+        "brick_count": 349,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-023",
+    "ok": true,
+    "parts": 111,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-023\\20261121-161837-a-toy-locomotive-and-14fe2508",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "93b069e0135ad752bdaa288435610c8d4d18ddce45c873742c09c17f576f3ad6",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Ten decorative wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two vehicles on shared low base",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Stacked boiler and chimney",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four bold toy colors",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 24.0,
+          "depth": 8.4,
+          "height": 7.333333333333333
+        },
+        "brick_count": 111,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-024",
+    "ok": true,
+    "parts": 76,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-024\\20261121-161841-a-tiny-red-locomotive-f36b18a6",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "bd31b4a1654c67ae608b3c512c969dd978ee24dfa6087c9cdedcf02bef4b8de4",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four small wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Pig with purple cap",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Tyres directly on paved base",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Blue funnel and green circular front",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Yellow boiler detailing",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Compact stable footprint",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 8.0,
+          "depth": 16.0,
+          "height": 6.958333333333334
+        },
+        "brick_count": 76,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-027",
+    "ok": true,
+    "parts": 142,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-027\\20261121-161845-a-little-blue-engine-2c2992c0",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "7b34232b740f3dba48b739a3d259cf2e17681e6781658a048f3d36e6455ff73a",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Ten fixed decorative wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Cheerful face and teddy",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "One low wagon behind the engine",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Colorful secured cargo",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 6.0,
+          "depth": 24.5,
+          "height": 7.166666666666667
+        },
+        "brick_count": 142,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-029",
+    "ok": true,
+    "parts": 226,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-029\\20261121-161849-a-long-ochre-diesel-0266e2c0",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "fc3283875d1e6a251d63e103ef16cd19c40c0c416588be36c492a7f77739fd3b",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Long diesel proportions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four wheelsets",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Dark roof vents",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Claw held open above cab",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Gray face below two cab windows",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Rigid roof arm",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 8.0,
+          "depth": 26.6,
+          "height": 17.791666666666664
+        },
+        "brick_count": 226,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-030",
+    "ok": true,
+    "parts": 150,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-030\\20261121-161853-a-toy-steam-locomotive-cc6638dc",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "cb5c6b7ed916169ac52211f87f4a8506556dc6d45487aa782d7227defaae6f08",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Four square caboose wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Six round locomotive wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two eyes",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Square wheels rest flat on the ground",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Tall chimney above boiler",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 8.399999999999999,
+          "depth": 30.0,
+          "height": 9.666666666666666
+        },
+        "brick_count": 150,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-031",
+    "ok": true,
+    "parts": 199,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-031\\20261121-161857-a-small-yellow-cube-e8eab3b0",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "3c0870f44e5a4bd054b001b6b839e36b8b1012bcc2748b5f2e273ff9127855f1",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two binocular lenses",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Living green seedling",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Wide stable track stance",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Eyes gaze downward",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Boot held above tracks",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 14.799999999999999,
+          "depth": 15.0,
+          "height": 14.39822664125801
+        },
+        "brick_count": 199,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-035",
+    "ok": true,
+    "parts": 203,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-035\\20261121-161902-an-elderly-wizard-sits-8561954b",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "d52c911d18adc98a703e4c02ad5c0070371efa8a1dd512ed7c53c4db0b087cdf",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two hemispheres make the crystal",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "hand above crystal",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide stable foundation",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 16.0,
+          "height": 14.166666666666668
+        },
+        "brick_count": 203,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-039",
+    "ok": true,
+    "parts": 94,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-039\\20261121-161907-a-small-yellow-turtle-4a319135",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "42ea52d3e5e747731a05e2b2e966d8fcc7cac2d504ab171537fb2748dc67b75d",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "at most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two round spectacles",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wizard accessories",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "broad straw bundle",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide stable plinth",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 24.0,
+          "height": 16.5
+        },
+        "brick_count": 94,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-043",
+    "ok": true,
+    "parts": 144,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-043\\20261121-161911-a-bright-blue-balloon-9c9a224f",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "b287e1db2b2ce1430105bd0e64db1a2fa106cfb2d0a8bf7633b87c2eb17831f0",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "four anchored legs",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two upright ears",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "raised tail",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "long muzzle",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide stable plinth",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "blue rounded balloon segments",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "four stud-anchored feet",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 20.0,
+          "height": 14.833333333333334
+        },
+        "brick_count": 144,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-048",
+    "ok": true,
+    "parts": 90,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-048\\20261121-161916-a-lava-lamp-has-57bf012d",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "42b772dbc63f7367892713c97fadeb3dc108f1da2fae5ec5dd2836f3700c3061",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "tall tapered clear chamber",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "three levels of pink lava",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide stable foot and narrow waist",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 24.333333333333332
+        },
+        "brick_count": 90,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-051",
+    "ok": true,
+    "parts": 188,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-051\\20261121-161921-a-small-underground-home-c1ce127d",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "e8e2fedbb63b4a050224c306061d2893e77de378ffbd4b1597ba2d2222e08d3b",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Round green entry",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two round windows",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Six flowers border the path",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Chimney above grass roof",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 24.0,
+          "depth": 16.0,
+          "height": 9.666666666666668
+        },
+        "brick_count": 188,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-052",
+    "ok": true,
+    "parts": 305,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-052\\20261121-161927-a-slender-pink-skyscrape-5cbe7561",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "02a1421d9b99323848b602e5ac0aa4f67db86b38cfe4cfdd42f31e4b8de3f9b0",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Slender tall shaft",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Enormous laboratory overhang",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Deep open wrench-jaw notch",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Wide anchored pedestal",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Tall blue-green window strips",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 22.0,
+          "depth": 17.0,
+          "height": 33.0
+        },
+        "brick_count": 305,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-053",
+    "ok": true,
+    "parts": 398,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-053\\20261121-161933-a-weathered-cream-colore-af2f1eb5",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "9a95863ac2c5ea00513d4fb64c283b03c38a19bd4bde7b4c7dd891982f922a31",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Tall open farm windmill",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Eight-bladed farm rotor",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Front porch and door",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 32.0,
+          "depth": 24.0,
+          "height": 19.169583333333332
+        },
+        "brick_count": 398,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-054",
+    "ok": true,
+    "parts": 340,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-054\\20261121-161941-a-little-doughnut-shop-cea60b24",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "c5a345e8e4651d97e073c3ea0f0c249486aa87b1f0daf9ded9661de7775da625",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "at most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "mascot towers over kiosk",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two broad open serving windows",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "raised hand above head",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "large open ring",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 20.0,
+          "depth": 13.0,
+          "height": 35.16666666666667
+        },
+        "brick_count": 340,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-057",
+    "ok": true,
+    "parts": 129,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-057\\20261121-161948-a-black-clad-spy-06709acb",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "3fbe3d0574e19549361c0251373e3d54ca42492c7078471a80747836ac397ae7",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "at most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "one computer terminal",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "thin vertical suspension cable",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "spy close above floor",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide horizontal arms",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "cable passes through open hatch",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "separate horizontal legs",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "terminal beyond hands",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "white tiled floor",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 16.0,
+          "height": 11.5
+        },
+        "brick_count": 129,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-058",
+    "ok": true,
+    "parts": 93,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-058\\20261121-161952-a-narrow-office-has-4bdafb0b",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "bbef96425cccf29ecb3d78ee1f7e0ed617c23e8f5429be9ad62d642594d3cbfa",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Two bent workers",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Low office",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Filing cabinets and desk",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Pendant below ceiling",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Cabinets nearly touch ceiling",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "stooping_man bent almost double",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "hunched_woman bent almost double",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 10.0,
+          "height": 4.833333333333333
+        },
+        "brick_count": 93,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-059",
+    "ok": true,
+    "parts": 182,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-059\\20261121-161956-a-tiny-rectangular-house-203c4492",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "a364b932b001e889e4280b627ad7d5244bae261061e56b3d35d2201d81524d44",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Flat grass roof",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Red bed and crafting grid",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "One wall torch",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Open rear above the furniture",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Predominantly earthen and timber construction",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Low ceiling above occupant",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 12.0,
+          "depth": 10.4,
+          "height": 6.166666666666667
+        },
+        "brick_count": 182,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-066",
+    "ok": true,
+    "parts": 142,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-066\\20261121-162000-a-small-tree-with-6c673b32",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "bd05be80dbced5a185340012be58d73ec9c66642329747bd19a4b1ff2f975052",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "at most 400 pieces",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "three suspended money bags",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "excavated hole below lawn",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "small shovel included",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "broad stable foundation",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "bags clear of ground",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "three narrow tied necks",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "rounded green crown",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 16.0,
+          "height": 12.833333333333332
+        },
+        "brick_count": 142,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-067",
+    "ok": true,
+    "parts": 310,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-067\\20261121-162004-a-twisting-gray-tornado-b0086149",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "b07d2e776baf7dfe2fcb6842b7901fb8a029e209d37c05417dfa2e62c49b602f",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "three sharks",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "tall widening funnel",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "broad storm cap",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "sharks at three distinct heights",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "three different shark tilts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide load-bearing water base",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 26.945164639229795,
+          "depth": 25.27869263903144,
+          "height": 24.5
+        },
+        "brick_count": 310,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-069",
+    "ok": true,
+    "parts": 195,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-069\\20261121-162009-a-fleshy-purple-sea-12739722",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "c795106a9c1e74ac063629f2b21b4d8e605426db707f7b190c9bde1974681fdb",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Twenty rounded tentacles",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Clownfish has white bands and two eyes",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Wide stable rock footing",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 16.0,
+          "depth": 12.0,
+          "height": 8.42044326156352
+        },
+        "brick_count": 195,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-070",
+    "ok": true,
+    "parts": 349,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-070\\20261121-162014-a-blue-dolphin-leaps-fd48791a",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "62833d492acb760c5b192f8343525762328ad2b0ca5e3dc3751f359dff37b22d",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Six rainbow colours",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Dolphin features",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Broad stable sea base",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 32.0,
+          "depth": 16.0,
+          "height": 17.166666666666668
+        },
+        "brick_count": 349,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-071",
+    "ok": true,
+    "parts": 179,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-071\\20261121-162019-a-pelican-riding-a-f790efdb",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "0defef8a8c1f6a28fd60a55a0479b32d06544c0549226fbe3ae8d2fce94f5939",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two bicycle wheels",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "pelican bill is long",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide stability base",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 32.0,
+          "depth": 16.0,
+          "height": 21.833333333333332
+        },
+        "brick_count": 179,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-072",
+    "ok": true,
+    "parts": 188,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-072\\20261121-162023-a-gray-cat-has-3980705c",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "b38d7246fc0d099ef9188def746eacf0cf31ed484a3e4347d201b31ec002d855",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "At most 400 parts",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Six rainbow colors",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Pastry, frosting, gray cat and white stars",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Elevated cat",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Broad display footing",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "Stepped structural rainbow",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 32.0,
+          "depth": 8.0,
+          "height": 15.16666666666667
+        },
+        "brick_count": 188,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-076",
+    "ok": true,
+    "parts": 84,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-076\\20261121-162028-a-bright-green-frog-3f1f39ad",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "310ac2e9f44e0ef3d455e3fb3518f8963de3872fc822225b188d74a821248e4c",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "part budget",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "one black tyre",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two long feet",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "transparent support",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wheel touches base landing",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "opposite pedals",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "raised paired eyes",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "long feet on pedals",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 12.0,
+          "depth": 9.0,
+          "height": 14.166666666666668
+        },
+        "brick_count": 84,
+        "stdout": ""
+      }
+    }
+  },
+  {
+    "task": "model-093",
+    "ok": true,
+    "parts": 105,
+    "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-093\\20261121-162031-a-slender-red-dragon-cfa67565",
+    "report": {
+      "ok": true,
+      "error": null,
+      "validation": {
+        "ok": true,
+        "source_sha256": "d237683514581afe9faab6fe8e19cc9d2f4042157a1e77b0681e71e6626228d7",
+        "build_error": null,
+        "error_type": null,
+        "checks": [
+          {
+            "name": "no_floating",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "no_collisions",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "connected",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "at most 400 pieces",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "two antlers and long whiskers",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "gold round gong",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "six pale belly segments",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "tail coils around feet",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "wide grounded display footing",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "mallet held above rim hand",
+            "passed": true,
+            "detail": null
+          },
+          {
+            "name": "slender upright body",
+            "passed": true,
+            "detail": null
+          }
+        ],
+        "dimensions": {
+          "width": 24.0,
+          "depth": 12.0,
+          "height": 14.833333333333332
+        },
+        "brick_count": 105,
+        "stdout": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "source_sha256": "577089e6cba76050d314421c3b89844a42dba9685ba9b659f5bb6a44da08c88a",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dragon, boat and rigging assembled",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "model_parts_1_to_400",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 8.0,
+    "depth": 16.6,
+    "height": 11.0
+  },
+  "brick_count": 96,
+  "stdout": ""
+}

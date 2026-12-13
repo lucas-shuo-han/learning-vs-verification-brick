@@ -1,0 +1,112 @@
+{
+  "id": "20261121-172048-a-whimsical-open-cockpit-9d880038",
+  "created": "2026-11-21T17:20:48-08:00",
+  "status": "valid",
+  "validated_source_sha256": "536d009710223ed087d9b15c38f9a6fe676dfafc61b5341b96e98c3107ddc6d4",
+  "exported_source_sha256": "536d009710223ed087d9b15c38f9a6fe676dfafc61b5341b96e98c3107ddc6d4",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A whimsical open-cockpit car has a sesame-seed hamburger bun body containing a brown patty, yellow cheese, and green lettuce. A giant yellow duck head with an orange beak forms the front, and four thick green pickle slices serve as wheels. A yellow sponge and a pink starfish sit side by side in the top-bun cockpit, with a black umbrella behind their seats.\nRefer to and use BOTH preceding examples: example A (model-011) and example B (model-012). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 37,
+  "validations": 10,
+  "validation_failures": {
+    "build_errors": {
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_floating": 3,
+      "no_collisions": 3,
+      "connected": 3,
+      "four wheels share the road": 1,
+      "open cockpit": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 1,
+    "explore": 9,
+    "write_build": 4,
+    "validate": 10,
+    "multi_edit_build": 5,
+    "edit_build": 3,
+    "render": 6,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 884.21,
+    "llm": 797.851,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 10.278,
+      "write_build": 0.087,
+      "validate": 18.064,
+      "multi_edit_build": 0.135,
+      "edit_build": 0.075,
+      "render": 47.031,
+      "finalize": 6.908
+    },
+    "other": 3.778
+  },
+  "usage": {
+    "prompt_tokens": 5028428,
+    "completion_tokens": 141404,
+    "total_tokens": 5169832,
+    "cost_usd": 0.207705,
+    "known_cost_usd": 0.207705,
+    "prompt_tokens_details": {
+      "cached_tokens": 5001728
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 121719,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

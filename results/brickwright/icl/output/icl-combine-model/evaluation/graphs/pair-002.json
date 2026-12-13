@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a penguin king?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a blob?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a robe?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a cap?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a pom-pom?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a hammer?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there ground?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Are there feet?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there an eye?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a smile?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "attribute",
+      "question": "Is the penguin king blue?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the penguin king round?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "relation",
+      "question": "Is the penguin king wearing the robe?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the robe red?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the robe fur-trimmed?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "relation",
+      "question": "Is the penguin king wearing the cap?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the cap red?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "relation",
+      "question": "Does the cap have a pom-pom?",
+      "dependencies": [
+        "q4",
+        "q5"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the pom-pom white?",
+      "dependencies": [
+        "q5",
+        "q18"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Is the penguin king riding the blob?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Is the blob large?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the blob green?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the blob smiling?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the blob bulging?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "relation",
+      "question": "Is the blob beneath the penguin king?",
+      "dependencies": [
+        "q2",
+        "q1"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Are the feet part of the penguin king?",
+      "dependencies": [
+        "q8",
+        "q1"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Are the feet yellow?",
+      "dependencies": [
+        "q8",
+        "q26"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Are the feet dangling?",
+      "dependencies": [
+        "q8",
+        "q26"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Are the feet above the ground?",
+      "dependencies": [
+        "q8",
+        "q7"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Is the penguin king raising the hammer?",
+      "dependencies": [
+        "q1",
+        "q6"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "attribute",
+      "question": "Is the hammer wooden?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the hammer larger than the penguin king's body?",
+      "dependencies": [
+        "q6",
+        "q1"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Does the blob have an eye?",
+      "dependencies": [
+        "q2",
+        "q9"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "attribute",
+      "question": "Is the eye on the blob round?",
+      "dependencies": [
+        "q9",
+        "q33"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Are there exactly two eyes on the blob?",
+      "dependencies": [
+        "q9",
+        "q33"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Does the blob have a smile?",
+      "dependencies": [
+        "q2",
+        "q10"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "attribute",
+      "question": "Is the smile broad?",
+      "dependencies": [
+        "q10",
+        "q36"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "attribute",
+      "question": "Is the smile red?",
+      "dependencies": [
+        "q10",
+        "q36"
+      ]
+    }
+  ]
+}

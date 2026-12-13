@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a locomotive?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "attribute",
+      "question": "Is the locomotive red?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q3",
+      "type": "attribute",
+      "question": "Is the locomotive tiny?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a funnel?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "relation",
+      "question": "Is the funnel on the locomotive?",
+      "dependencies": [
+        "q4",
+        "q1"
+      ]
+    },
+    {
+      "key": "q6",
+      "type": "attribute",
+      "question": "Is the funnel blue?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Are there boiler details?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "relation",
+      "question": "Are the boiler details on the locomotive?",
+      "dependencies": [
+        "q7",
+        "q1"
+      ]
+    },
+    {
+      "key": "q9",
+      "type": "attribute",
+      "question": "Are the boiler details yellow?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a front?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "relation",
+      "question": "Is the front on the locomotive?",
+      "dependencies": [
+        "q10",
+        "q1"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the front green?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the front circular?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "entity",
+      "question": "Is there a caboose?",
+      "dependencies": []
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the caboose small?",
+      "dependencies": [
+        "q14"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "relation",
+      "question": "Is the locomotive pulling the caboose?",
+      "dependencies": [
+        "q1",
+        "q14"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "entity",
+      "question": "Is there a pig?",
+      "dependencies": []
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Is the pig pink?",
+      "dependencies": [
+        "q17"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "entity",
+      "question": "Is there a cap?",
+      "dependencies": []
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the cap purple?",
+      "dependencies": [
+        "q19"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "relation",
+      "question": "Is the cap on the pig?",
+      "dependencies": [
+        "q19",
+        "q17"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "entity",
+      "question": "Is there a cab?",
+      "dependencies": []
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the cab open?",
+      "dependencies": [
+        "q22"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "relation",
+      "question": "Is the cab part of the locomotive?",
+      "dependencies": [
+        "q22",
+        "q1"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "relation",
+      "question": "Does the pig sit in the cab?",
+      "dependencies": [
+        "q17",
+        "q22"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Are there wheels on the locomotive?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Are there four wheels on the locomotive?",
+      "dependencies": [
+        "q1",
+        "q26"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Are the locomotive wheels round?",
+      "dependencies": [
+        "q26"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Are there wheels on the caboose?",
+      "dependencies": [
+        "q14"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "attribute",
+      "question": "Are there four wheels on the caboose?",
+      "dependencies": [
+        "q14",
+        "q29"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "attribute",
+      "question": "Are the caboose wheels large?",
+      "dependencies": [
+        "q29"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "attribute",
+      "question": "Are the caboose wheels square?",
+      "dependencies": [
+        "q29"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Do the caboose wheels rest on flat edges?",
+      "dependencies": [
+        "q29"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "entity",
+      "question": "Is there a base?",
+      "dependencies": []
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Does the locomotive stand on the base?",
+      "dependencies": [
+        "q1",
+        "q34"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Does the caboose stand on the base?",
+      "dependencies": [
+        "q14",
+        "q34"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the base shared by the locomotive and the caboose?",
+      "dependencies": [
+        "q1",
+        "q14",
+        "q34"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "attribute",
+      "question": "Is the base free of rails?",
+      "dependencies": [
+        "q34"
+      ]
+    }
+  ]
+}

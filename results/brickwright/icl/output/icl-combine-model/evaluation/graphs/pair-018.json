@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a balloon dog?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a pastry body?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there pink frosting?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there legs?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a muzzle?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Are there ears?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a tail?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Are there joints?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a rainbow?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a base?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Are there stars?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "entity",
+      "question": "Is there a sculpture?",
+      "dependencies": []
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the balloon dog bright blue?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "relation",
+      "question": "Is the balloon dog the sculpture?",
+      "dependencies": [
+        "q1",
+        "q12"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "relation",
+      "question": "Does the balloon dog have the pastry body?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the pastry body rectangular?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the pastry body tan?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Is the frosting pink?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "relation",
+      "question": "Is the frosting on top of the pastry body?",
+      "dependencies": [
+        "q3",
+        "q2"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Are there multiple legs?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Are the legs rounded?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Are the legs blue?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the muzzle long?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Are there two ears?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Are the ears upright?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Is the tail raised?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Do the legs pinch together at the joints?",
+      "dependencies": [
+        "q4",
+        "q8"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Does the muzzle pinch together at the joints?",
+      "dependencies": [
+        "q5",
+        "q8"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Do the ears pinch together at the joints?",
+      "dependencies": [
+        "q6",
+        "q8"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Does the tail pinch together at the joints?",
+      "dependencies": [
+        "q7",
+        "q8"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "attribute",
+      "question": "Does the rainbow have six colors?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the rainbow behind the balloon dog?",
+      "dependencies": [
+        "q9",
+        "q1"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Does the rainbow step down?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Does the rainbow support the sculpture?",
+      "dependencies": [
+        "q9",
+        "q12"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Is the sculpture above the base?",
+      "dependencies": [
+        "q12",
+        "q10"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "attribute",
+      "question": "Is the base small?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "attribute",
+      "question": "Is the base dark?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Is the base dotted with stars?",
+      "dependencies": [
+        "q10",
+        "q11"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "attribute",
+      "question": "Are the stars white?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q40",
+      "type": "relation",
+      "question": "Is the rainbow above the base?",
+      "dependencies": [
+        "q9",
+        "q10"
+      ]
+    }
+  ]
+}

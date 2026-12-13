@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a robot?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Are there caterpillar tracks?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Are there hands?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there eyes?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a lava lamp?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a chamber?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a blob?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a cap?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a waist?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a base?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "attribute",
+      "question": "Is the robot small?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the robot yellow?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the robot cube-bodied?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Are the caterpillar tracks black?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "relation",
+      "question": "Is the robot on the caterpillar tracks?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Are the hands metal?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Are there exactly two hands?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "relation",
+      "question": "Are the hands part of the robot?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "relation",
+      "question": "Does the robot hold the lava lamp?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Are both hands holding the lava lamp?",
+      "dependencies": [
+        "q3",
+        "q5",
+        "q17",
+        "q18"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Are the eyes binocular?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "relation",
+      "question": "Are the eyes on the robot?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "relation",
+      "question": "Do the robot's eyes tilt toward the chamber?",
+      "dependencies": [
+        "q1",
+        "q4",
+        "q6",
+        "q22"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the chamber tall?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the chamber transparent?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Is the chamber part of the lava lamp?",
+      "dependencies": [
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Are the blobs pink?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Are there multiple pink blobs?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Do the blobs float?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Are the blobs at different heights?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Are the blobs beneath the cap?",
+      "dependencies": [
+        "q7",
+        "q8"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "attribute",
+      "question": "Is the cap gray?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "attribute",
+      "question": "Is the waist narrow?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Is the waist part of the lava lamp?",
+      "dependencies": [
+        "q5",
+        "q9"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "attribute",
+      "question": "Is the base wide?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "attribute",
+      "question": "Is the base flared?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "attribute",
+      "question": "Is the base gray?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Is the base part of the lava lamp?",
+      "dependencies": [
+        "q5",
+        "q10"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Is the base resting between the robot's hands?",
+      "dependencies": [
+        "q10",
+        "q3",
+        "q1",
+        "q18"
+      ]
+    }
+  ]
+}

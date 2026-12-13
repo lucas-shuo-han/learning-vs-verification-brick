@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-003",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-003\\0shot\\attempt-01\\records\\20261121-195316-a-white-duck-knight-41ea1efe",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 80,
+    "responses": 80,
+    "assets": 474,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 80,
+  "validations": 21,
+  "usage": {
+    "prompt_tokens": 17434347,
+    "completion_tokens": 221139,
+    "total_tokens": 17655486,
+    "cost_usd": 0.387014,
+    "known_cost_usd": 0.387014,
+    "prompt_tokens_details": {
+      "cached_tokens": 17376384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 197387,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 4229.609,
+    "llm": 1497.044,
+    "tools": {
+      "read_build": 0.035,
+      "explore": 17.912,
+      "write_build": 0.057,
+      "validate": 31.153,
+      "multi_edit_build": 0.256,
+      "render": 2646.445,
+      "edit_build": 0.313,
+      "finalize": 30.955
+    },
+    "other": 5.439
+  },
+  "semantic_review": "not_reviewed"
+}

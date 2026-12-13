@@ -1,0 +1,75 @@
+{
+  "task": "model-029",
+  "ok": true,
+  "parts": 226,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-029\\20261121-161849-a-long-ochre-diesel-0266e2c0",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "fc3283875d1e6a251d63e103ef16cd19c40c0c416588be36c492a7f77739fd3b",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Long diesel proportions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Four wheelsets",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Dark roof vents",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Claw held open above cab",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Gray face below two cab windows",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Rigid roof arm",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 8.0,
+        "depth": 26.6,
+        "height": 17.791666666666664
+      },
+      "brick_count": 226,
+      "stdout": ""
+    }
+  }
+}

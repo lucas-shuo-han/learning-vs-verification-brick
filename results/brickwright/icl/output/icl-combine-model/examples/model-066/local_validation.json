@@ -1,0 +1,80 @@
+{
+  "task": "model-066",
+  "ok": true,
+  "parts": 142,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-066\\20261121-162000-a-small-tree-with-6c673b32",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "bd05be80dbced5a185340012be58d73ec9c66642329747bd19a4b1ff2f975052",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "at most 400 pieces",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "three suspended money bags",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "excavated hole below lawn",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "small shovel included",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "broad stable foundation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "bags clear of ground",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "three narrow tied necks",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "rounded green crown",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 16.0,
+        "depth": 16.0,
+        "height": 12.833333333333332
+      },
+      "brick_count": 142,
+      "stdout": ""
+    }
+  }
+}

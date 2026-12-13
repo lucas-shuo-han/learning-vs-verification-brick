@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "source_sha256": "502410f5ffb05b558f826aa1e5631064e369da4054306b8e5372eb7d3a780a97",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "large green blob (>= 40 green parts)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "round smiling face (2 white eyes + red smile tiles)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "blue penguin (>= 4 blue parts)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "red fur-trimmed robe and cap (>= 8 red parts)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "white fur trim + pom-pom (>= 8 white parts)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two yellow dangling feet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wooden mallet (>= 8 brown parts)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mallet taller than penguin body",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feet dangle above the ground",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "part budget",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 10.0,
+    "depth": 9.0,
+    "height": 16.5
+  },
+  "brick_count": 93,
+  "stdout": ""
+}

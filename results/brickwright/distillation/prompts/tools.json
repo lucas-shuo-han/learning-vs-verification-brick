@@ -1,0 +1,229 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "read_build",
+      "description": "Return the current contents of build.py with 1-indexed line numbers. The `N: ` prefixes are display-only -- never include them in edit_build's old_str or insert_build's insert_text.",
+      "parameters": {
+        "properties": {
+          "view_range": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "maxItems": 2,
+                "minItems": 2,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "[start, end] line range, 1-indexed inclusive; end -1 means end of file; omit for the whole file"
+          }
+        },
+        "type": "object",
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "write_build",
+      "description": "Overwrite the entire build.py.",
+      "parameters": {
+        "properties": {
+          "content": {
+            "description": "the complete new build.py source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "content"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "insert_build",
+      "description": "Insert text at a line boundary of build.py, leaving the rest of the file unchanged. Line numbers follow read_build's numbering.",
+      "parameters": {
+        "properties": {
+          "insert_line": {
+            "description": "insert after this line; 0 = top of file",
+            "type": "integer"
+          },
+          "insert_text": {
+            "description": "the lines to insert",
+            "type": "string"
+          }
+        },
+        "required": [
+          "insert_line",
+          "insert_text"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "edit_build",
+      "description": "Replace a snippet of build.py. old_str must match exactly one location, unless replace_all=True (matching tolerates leading/trailing whitespace differences per line). Never include read_build's `N: ` line-number prefixes in old_str. On success, returns the edited region.",
+      "parameters": {
+        "properties": {
+          "old_str": {
+            "description": "text to replace, exactly as in the file",
+            "type": "string"
+          },
+          "new_str": {
+            "description": "replacement text",
+            "type": "string"
+          },
+          "replace_all": {
+            "default": false,
+            "description": "replace every occurrence",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "old_str",
+          "new_str"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "multi_edit_build",
+      "description": "Apply several str-replace edits to build.py in one call. Edits apply in order, each seeing the previous one's result, and the batch is atomic: if any edit fails, none are applied.",
+      "parameters": {
+        "properties": {
+          "edits": {
+            "description": "the edits to apply, in order",
+            "items": {
+              "description": "Replace a snippet of build.py. old_str must match exactly one location, unless\nreplace_all=True (matching tolerates leading/trailing whitespace differences per\nline). Never include read_build's `N: ` line-number prefixes in old_str. On success,\nreturns the edited region.",
+              "properties": {
+                "old_str": {
+                  "description": "text to replace, exactly as in the file",
+                  "type": "string"
+                },
+                "new_str": {
+                  "description": "replacement text",
+                  "type": "string"
+                },
+                "replace_all": {
+                  "default": false,
+                  "description": "replace every occurrence",
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "old_str",
+                "new_str"
+              ],
+              "type": "object"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "edits"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "validate",
+      "description": "Create the build and run validity + custom checks. Returns a JSON report.",
+      "parameters": {
+        "properties": {},
+        "type": "object",
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "explore",
+      "description": "Run a short Python snippet for inspection only. The `bricklayer` package is in scope, and if the snippet reads `build`, build.py is run and its LegoBuild is bound to it; use print(...) to return what you want to see (catalog lookups, measurements, part counts, positions). The snippet does not change build.py.",
+      "parameters": {
+        "properties": {
+          "code": {
+            "description": "Python to run with `bricklayer` (and `build`, if read) in scope; print(...) whatever you want returned.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "render",
+      "description": "Render the current build to an image and look at it. With no arguments, returns a multi-view contact sheet (front, side, top, and isometric views) of the build as created; give `azimuth` and `elevation` together to render a single view from that camera angle instead. The image is shown to you right after.",
+      "parameters": {
+        "properties": {
+          "azimuth": {
+            "anyOf": [
+              {
+                "description": "horizontal camera angle in degrees, -180 to 180 (0 = front, positive = camera to the build's right)",
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "elevation": {
+            "anyOf": [
+              {
+                "description": "vertical camera angle in degrees, -90 to 90 (0 = level, positive = looking down from above)",
+                "maximum": 90.0,
+                "minimum": -90.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "type": "object",
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "finalize",
+      "description": "Validate the current source and export that build to LDraw, rendering when available. Finishes only on success; correct any reported failure and retry. Call this when the build satisfies the request.",
+      "parameters": {
+        "properties": {},
+        "type": "object",
+        "required": []
+      }
+    }
+  }
+]

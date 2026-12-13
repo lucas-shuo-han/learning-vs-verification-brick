@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a farmhouse?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "attribute",
+      "question": "Is the farmhouse weathered?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q3",
+      "type": "attribute",
+      "question": "Is the farmhouse cream-colored?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a roof?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "relation",
+      "question": "Is the roof on the farmhouse?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q6",
+      "type": "attribute",
+      "question": "Is the roof steep?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q7",
+      "type": "attribute",
+      "question": "Is the roof dark?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a front porch?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "relation",
+      "question": "Is the front porch attached to the farmhouse?",
+      "dependencies": [
+        "q1",
+        "q8"
+      ]
+    },
+    {
+      "key": "q10",
+      "type": "attribute",
+      "question": "Is the front porch small?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Is there siding?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "relation",
+      "question": "Is the siding on the farmhouse?",
+      "dependencies": [
+        "q1",
+        "q11"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the siding wooden?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the siding uneven?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "entity",
+      "question": "Is there ground?",
+      "dependencies": []
+    },
+    {
+      "key": "q16",
+      "type": "relation",
+      "question": "Does the farmhouse stand on the ground?",
+      "dependencies": [
+        "q1",
+        "q15"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the ground dry?",
+      "dependencies": [
+        "q15"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "entity",
+      "question": "Is there a farm windmill?",
+      "dependencies": []
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the farm windmill tall?",
+      "dependencies": [
+        "q18"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the farm windmill spindly?",
+      "dependencies": [
+        "q18"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "relation",
+      "question": "Is the farmhouse beside the farm windmill?",
+      "dependencies": [
+        "q1",
+        "q18"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "entity",
+      "question": "Is there a waterspout?",
+      "dependencies": []
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the waterspout twisting?",
+      "dependencies": [
+        "q22"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the waterspout gray?",
+      "dependencies": [
+        "q22"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "entity",
+      "question": "Is there water?",
+      "dependencies": []
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Is the water churning?",
+      "dependencies": [
+        "q25"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Does the waterspout rise from the water?",
+      "dependencies": [
+        "q22",
+        "q25"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "entity",
+      "question": "Is there a cap of storm clouds?",
+      "dependencies": []
+    },
+    {
+      "key": "q29",
+      "type": "attribute",
+      "question": "Is the cap broad?",
+      "dependencies": [
+        "q28"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Is the waterspout beneath the cap of storm clouds?",
+      "dependencies": [
+        "q22",
+        "q28"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Is the waterspout nearby the farmhouse?",
+      "dependencies": [
+        "q1",
+        "q22"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "entity",
+      "question": "Are there sharks?",
+      "dependencies": []
+    },
+    {
+      "key": "q33",
+      "type": "attribute",
+      "question": "Are there three sharks?",
+      "dependencies": [
+        "q32"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "attribute",
+      "question": "Are the sharks small?",
+      "dependencies": [
+        "q32"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Do the sharks protrude from the funnel of the waterspout?",
+      "dependencies": [
+        "q22",
+        "q32"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Do the sharks protrude at different heights?",
+      "dependencies": [
+        "q32"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Do the sharks protrude at different angles?",
+      "dependencies": [
+        "q32"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Do the sharks show white bellies?",
+      "dependencies": [
+        "q32"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Do the sharks show fins?",
+      "dependencies": [
+        "q32"
+      ]
+    },
+    {
+      "key": "q40",
+      "type": "relation",
+      "question": "Do the sharks show open jaws?",
+      "dependencies": [
+        "q32"
+      ]
+    }
+  ]
+}

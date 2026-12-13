@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there exactly one dolphin?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there exactly one belly?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there exactly one sea anemone?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there exactly one rock?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Are there multiple tentacles?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there exactly one clownfish?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there exactly one rainbow?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Are there multiple clouds?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Are there multiple waves?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there exactly one burst of spray?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "attribute",
+      "question": "Is the dolphin blue?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the belly pale?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the sea anemone fleshy?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the sea anemone purple?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the rock coral?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the rock low?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Are the tentacles rounded?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Are the tentacles pink?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the clownfish small?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the clownfish orange?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Is the rainbow bright?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the rainbow arched?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Are the clouds soft?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Are the clouds white?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Are the waves gentle?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Are the waves turquoise?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Is the burst little?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Is the spray white?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the belly on the dolphin?",
+      "dependencies": [
+        "q2",
+        "q1"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Does the dolphin leap?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Is the dolphin over the sea anemone?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the sea anemone attached to the rock?",
+      "dependencies": [
+        "q3",
+        "q4"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Do the tentacles curl?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Are the tentacles around the clownfish?",
+      "dependencies": [
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Is the clownfish beneath the dolphin?",
+      "dependencies": [
+        "q6",
+        "q1"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Is the rainbow behind the dolphin?",
+      "dependencies": [
+        "q7",
+        "q1"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the rainbow between the clouds?",
+      "dependencies": [
+        "q7",
+        "q8"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Do the waves support the scene?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Does the burst of spray support the scene?",
+      "dependencies": [
+        "q10"
+      ]
+    }
+  ]
+}

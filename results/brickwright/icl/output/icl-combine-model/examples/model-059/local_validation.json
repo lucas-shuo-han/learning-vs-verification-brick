@@ -1,0 +1,75 @@
+{
+  "task": "model-059",
+  "ok": true,
+  "parts": 182,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-059\\20261121-161956-a-tiny-rectangular-house-203c4492",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "a364b932b001e889e4280b627ad7d5244bae261061e56b3d35d2201d81524d44",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Flat grass roof",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Red bed and crafting grid",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "One wall torch",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Open rear above the furniture",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Predominantly earthen and timber construction",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Low ceiling above occupant",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 12.0,
+        "depth": 10.4,
+        "height": 6.166666666666667
+      },
+      "brick_count": 182,
+      "stdout": ""
+    }
+  }
+}

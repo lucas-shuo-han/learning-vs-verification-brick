@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "source_sha256": "36daa9b4deba96b1b58c26f9acdfd5d798e773aae199156bb78cc5d4304a2ca1",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "engine and two minecarts each ride on wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cheerful face printed on the engine front",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "engine is blue with a red lower frame",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "black chimney on the engine",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "square green creature with four short legs in cart 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "red-and-white cube in cart 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "colourful toy blocks in cart 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "tiny teddy bear in cart 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "blocky grass border along the track",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "engine plus both carts are coupled into one train",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two straight rails run the full length of the base",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 12.0,
+    "depth": 32.0,
+    "height": 8.795
+  },
+  "brick_count": 147,
+  "stdout": ""
+}

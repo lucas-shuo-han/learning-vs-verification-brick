@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "source_sha256": "32fc41ac86f66bc9e3e8fefb3471e33b64f05ca34f2896a08d3d700c5341990c",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "leek lance about three times duck height",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "green leek and leaf shield",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "white duck",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "severe black eyebrows over the face",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 25.954,
+    "depth": 12.0,
+    "height": 10.833333333333334
+  },
+  "brick_count": 75,
+  "stdout": ""
+}

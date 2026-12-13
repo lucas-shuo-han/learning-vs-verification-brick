@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "source_snapshot_utc": "20261122T055453Z",
+  "image_processing": "original PNG bytes only; no resize, processor, embeddings or tokenization",
+  "reasoning_policy": "remove reasoning_content and thinking_blocks from both history and target; originals remain in teacher archive",
+  "loss_policy": "completion only; prior assistant, system, user, tool and images are context",
+  "split_policy": "sha256(brickwright-sft-v1:42:object_id), 90/5/5 hash buckets; stable for future additions",
+  "semantic_quality": "technical success; no independent semantic review",
+  "objects_by_split": {
+    "train": 247,
+    "validation": 17,
+    "test": 11
+  },
+  "turns_by_split": {
+    "train": 5052,
+    "validation": 328,
+    "test": 213
+  },
+  "image_turns_by_split": {
+    "train": 2777,
+    "validation": 181,
+    "test": 122
+  },
+  "target_tools": {
+    "read_build": 476,
+    "write_build": 440,
+    "validate": 1122,
+    "edit_build": 475,
+    "render": 1273,
+    "multi_edit_build": 405,
+    "finalize": 277,
+    "explore": 1482
+  },
+  "quarantined": [
+    {
+      "sample_id": "sample-0080",
+      "record": "runs/sample-0080/attempt-002/records/20261121-182021-compact-sofa-with-a-bf1eef3e",
+      "reason": "Invalid control character at: line 1 column 6352 (char 6351)"
+    }
+  ],
+  "skipped_turns": [],
+  "text_characters": {
+    "0": 74728,
+    "50": 96988,
+    "90": 129724,
+    "95": 140816,
+    "99": 166631,
+    "100": 198313
+  },
+  "images_per_turn": {
+    "0": 0,
+    "50": 1,
+    "90": 6,
+    "95": 7,
+    "99": 11,
+    "100": 17
+  },
+  "referenced_images": 1255,
+  "image_dimensions": {
+    "1048x1048": 605,
+    "512x512": 650
+  },
+  "image_bytes": 83784455,
+  "jsonl_bytes": 569465000
+}

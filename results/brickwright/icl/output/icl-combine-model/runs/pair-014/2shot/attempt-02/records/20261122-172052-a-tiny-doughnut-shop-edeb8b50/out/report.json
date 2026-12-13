@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "source_sha256": "cd649c51ff0523879b0c178d7dc28edb1024046665a821ea390684a3a9a45fc6",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broad serving windows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "mascot dwarfs the shop",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "arm raised with doughnut overhead",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "giant ring doughnut",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "open doughnut hole",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "laboratory dwarfs the shaft",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "open wrench-jaw notch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "blue-green tower strips",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 13.0,
+    "height": 39.33333333333333
+  },
+  "brick_count": 389,
+  "stdout": ""
+}

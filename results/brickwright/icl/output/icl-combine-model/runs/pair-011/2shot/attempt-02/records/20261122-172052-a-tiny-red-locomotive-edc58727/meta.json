@@ -1,0 +1,113 @@
+{
+  "id": "20261122-172052-a-tiny-red-locomotive-edc58727",
+  "created": "2026-11-22T17:20:52-08:00",
+  "status": "valid",
+  "validated_source_sha256": "0371d54e4a925ddcabb2b9a8ca92a9a4920d8603b8b531c82c15a7cbc2550a02",
+  "exported_source_sha256": "0371d54e4a925ddcabb2b9a8ca92a9a4920d8603b8b531c82c15a7cbc2550a02",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A tiny red locomotive with a blue funnel, yellow boiler details, and a green circular front pulls a small caboose. A pink pig in a purple cap sits in the engine's open cab. The locomotive has four round wheels, while the caboose has four large square wheels resting on flat edges. Both vehicles stand on a shared base without rails.\nRefer to and use BOTH preceding examples: example A (model-024) and example B (model-030). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 69,
+  "validations": 12,
+  "validation_failures": {
+    "build_errors": {
+      "IndexError": 1,
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_floating": 1,
+      "no_collisions": 2,
+      "connected": 2,
+      "Four square caboose wheels": 1,
+      "Square wheels rest flat on the deck": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 4,
+    "explore": 27,
+    "write_build": 2,
+    "validate": 12,
+    "edit_build": 6,
+    "multi_edit_build": 6,
+    "render": 12,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1364.528,
+    "llm": 1263.931,
+    "tools": {
+      "read_build": 0.01,
+      "explore": 29.266,
+      "write_build": 0.036,
+      "validate": 15.693,
+      "edit_build": 0.097,
+      "multi_edit_build": 0.107,
+      "render": 47.539,
+      "finalize": 3.898
+    },
+    "other": 3.951
+  },
+  "usage": {
+    "prompt_tokens": 14885286,
+    "completion_tokens": 233686,
+    "total_tokens": 15118972,
+    "cost_usd": 0.382729,
+    "known_cost_usd": 0.382729,
+    "prompt_tokens_details": {
+      "cached_tokens": 14841088
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 210942,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

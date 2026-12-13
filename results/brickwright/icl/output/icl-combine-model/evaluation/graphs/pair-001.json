@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a knight?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a throne?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there armor?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a helmet?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a shovel?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a dais?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Are there steps?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Are there sword blades?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Are there horns?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a back?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Are there armrests?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "entity",
+      "question": "Are there legs?",
+      "dependencies": []
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the knight squat?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the armor bright blue?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the throne dark?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the throne metal?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the back tall?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "relation",
+      "question": "Are the armrests formed from sword blades?",
+      "dependencies": [
+        "q11",
+        "q8"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "relation",
+      "question": "Are the legs formed from sword blades?",
+      "dependencies": [
+        "q12",
+        "q8"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Is the back formed from sword blades?",
+      "dependencies": [
+        "q10",
+        "q8"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Are the sword blades overlapping?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Are there two horns?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Are the horns large?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Are the horns ivory?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the shovel broad?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Are there three steps?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Are the steps shallow?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Are the steps stone?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "attribute",
+      "question": "Is the dais low?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Is the armor on the knight?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Does the knight sit on the throne?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Does the helmet have horns?",
+      "dependencies": [
+        "q4",
+        "q9"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Does the shovel rest against one armrest?",
+      "dependencies": [
+        "q5",
+        "q11"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Do the steps lead up to the dais?",
+      "dependencies": [
+        "q7",
+        "q6"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Is the dais below the throne?",
+      "dependencies": [
+        "q6",
+        "q2"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Is the helmet on the knight?",
+      "dependencies": [
+        "q4",
+        "q1"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the shovel positioned against the armrest like a sword?",
+      "dependencies": [
+        "q5",
+        "q11",
+        "q33"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Is the back on the throne?",
+      "dependencies": [
+        "q10",
+        "q2"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Are the armrests on the throne?",
+      "dependencies": [
+        "q11",
+        "q2"
+      ]
+    },
+    {
+      "key": "q40",
+      "type": "relation",
+      "question": "Are the legs on the throne?",
+      "dependencies": [
+        "q12",
+        "q2"
+      ]
+    }
+  ]
+}

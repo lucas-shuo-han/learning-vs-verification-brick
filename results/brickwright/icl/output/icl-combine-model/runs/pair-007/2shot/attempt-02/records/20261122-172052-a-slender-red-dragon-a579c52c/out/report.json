@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "source_sha256": "fcf0fdb76435399fd1be0148dd3e5addaa55719f8b00e5f4897b0a17661b2655",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "At most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Round golden gong",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Lion has two yellow horns",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "White sail rises beside the dragon",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dragon has two antlers and two whiskers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Tail coils around the feet",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Mallet is raised toward the gong",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 28.0,
+    "height": 18.307916666666667
+  },
+  "brick_count": 175,
+  "stdout": ""
+}

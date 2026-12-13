@@ -1,0 +1,58 @@
+{
+  "model": "brickwright",
+  "model_group": "brickwright",
+  "split": "model",
+  "task": "model-006",
+  "verdict": "not_loaded_from_upstream_metadata",
+  "prompt": "prompts/model/model-006.txt",
+  "files": [
+    {
+      "remote": "brickwright/model/model-006/build.py",
+      "local": "runs/brickwright/model/model-006/build.py",
+      "bytes": 8003,
+      "sha256": "56a12a28f087bc2c0aae6194ed745101eb4d1b79820cb3053d3b3ae9bc9e3e40",
+      "transfer": "already_present"
+    },
+    {
+      "remote": "brickwright/model/model-006/hero-1024.avif",
+      "local": "runs/brickwright/model/model-006/hero-1024.avif",
+      "bytes": 32161,
+      "sha256": "40f736fad18139750e3817ae5be608d5d5407b556fb0d302def17153b8004d50",
+      "transfer": "already_present"
+    },
+    {
+      "remote": "brickwright/model/model-006/model.mpd",
+      "local": "runs/brickwright/model/model-006/model.mpd",
+      "bytes": 12522,
+      "sha256": "bbe8f0a5457048e94eafa8d80d4cccb525e190651ac39f38cb0251160f9dc81d",
+      "transfer": "already_present"
+    }
+  ],
+  "source": "huggingface_repository_tree",
+  "dataset_revision": "feecb33e7f2aa9d35e6e894c7333d44602c12ca0",
+  "prompt_available": true,
+  "upstream_score": {
+    "model": "brickwright",
+    "split": "model",
+    "task": "model-006",
+    "verdict": "valid",
+    "parts": 251,
+    "agent": "brickwright",
+    "files": [
+      "brickwright/model/model-006/build.py",
+      "brickwright/model/model-006/hero-1024.avif",
+      "brickwright/model/model-006/model.mpd",
+      "brickwright/model/model-006/thumb-512.avif",
+      "brickwright/model/model-006/trace.jsonl.gz",
+      "brickwright/model/model-006/view-0.avif",
+      "brickwright/model/model-006/view-1.avif",
+      "brickwright/model/model-006/view-2.avif",
+      "brickwright/model/model-006/view-3.avif",
+      "brickwright/model/model-006/view-4.avif",
+      "brickwright/model/model-006/view-5.avif",
+      "brickwright/model/model-006/view-6.avif",
+      "brickwright/model/model-006/view-7.avif"
+    ]
+  },
+  "revision": "feecb33e7f2aa9d35e6e894c7333d44602c12ca0"
+}

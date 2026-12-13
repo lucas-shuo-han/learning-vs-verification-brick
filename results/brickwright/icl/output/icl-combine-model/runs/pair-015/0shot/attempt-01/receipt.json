@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-015",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-015\\0shot\\attempt-01\\records\\20261121-220923-a-weathered-cream-colore-b1c86fbc",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 60,
+    "responses": 60,
+    "assets": 241,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 60,
+  "validations": 16,
+  "usage": {
+    "prompt_tokens": 9912347,
+    "completion_tokens": 191925,
+    "total_tokens": 10104272,
+    "cost_usd": 0.307818,
+    "known_cost_usd": 0.307818,
+    "prompt_tokens_details": {
+      "cached_tokens": 9851008
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 170961,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 2810.006,
+    "llm": 1312.131,
+    "tools": {
+      "read_build": 0.013,
+      "explore": 21.366,
+      "write_build": 0.079,
+      "validate": 27.936,
+      "edit_build": 0.209,
+      "multi_edit_build": 0.125,
+      "render": 1380.029,
+      "finalize": 64.3
+    },
+    "other": 3.818
+  },
+  "semantic_review": "not_reviewed"
+}

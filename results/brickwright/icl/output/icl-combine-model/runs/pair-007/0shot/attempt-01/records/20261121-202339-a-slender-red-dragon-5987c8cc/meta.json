@@ -1,0 +1,108 @@
+{
+  "id": "20261121-202339-a-slender-red-dragon-5987c8cc",
+  "created": "2026-11-21T20:23:39-08:00",
+  "status": "valid",
+  "validated_source_sha256": "577089e6cba76050d314421c3b89844a42dba9685ba9b659f5bb6a44da08c88a",
+  "exported_source_sha256": null,
+  "finalized": false,
+  "stop_reason": "max_turns",
+  "over_budget": false,
+  "prompt": "A slender red dragon with a pale belly stands on the deck of a small red sailboat whose bow has a large lion-like head with yellow horns and a white mane. Beside the white sail, the dragon holds a mallet raised toward a round golden gong, gripping its rim with his other hand. Two antlers and long whiskers frame his face, and his tail coils on the deck.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 100,
+  "validations": 11,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1,
+      "ValueError": 2
+    },
+    "failing_checks": {
+      "no_collisions": 2,
+      "no_floating": 2,
+      "connected": 2,
+      "dragon, boat and rigging assembled": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 1,
+    "explore": 61,
+    "write_build": 3,
+    "validate": 11,
+    "multi_edit_build": 9,
+    "render": 15
+  },
+  "timing": {
+    "total": 4136.265,
+    "llm": 1826.747,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 76.931,
+      "write_build": 0.118,
+      "validate": 15.134,
+      "multi_edit_build": 0.255,
+      "render": 2212.925
+    },
+    "other": 4.152
+  },
+  "usage": {
+    "prompt_tokens": 19833538,
+    "completion_tokens": 252625,
+    "total_tokens": 20086163,
+    "cost_usd": 0.446443,
+    "known_cost_usd": 0.446443,
+    "prompt_tokens_details": {
+      "cached_tokens": 19750912
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 213233,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

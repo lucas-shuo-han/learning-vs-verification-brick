@@ -1,0 +1,338 @@
+{
+  "model": "deepseek-v4-flash",
+  "builds": [
+    {
+      "pair_id": "pair-001",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-001\\0shot\\attempt-01\\records\\20261121-162342-a-squat-knight-in-5346957b",
+      "target_prompt": "A squat knight in bright-blue armor sits on a dark metal throne whose tall back, armrests, and legs are formed from overlapping sword blades. His helmet has two large ivory horns, and a broad shovel rests against one armrest like a sword. Three shallow stone steps lead up to the low dais below the throne.",
+      "source_sha256": "3c6ef048e116dc10fe3672ac3ad7c02ef2b317fb4c513b6c907cd66e5a448372",
+      "mesh_sha256": "ecc6283815b8fd4a0b1c038f2156246dccede9d58ce564cd86eecf68b5e9b3d2"
+    },
+    {
+      "pair_id": "pair-001",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-001\\2shot\\attempt-01\\records\\20261121-165052-a-squat-knight-in-d4e7c8c9",
+      "target_prompt": "A squat knight in bright-blue armor sits on a dark metal throne whose tall back, armrests, and legs are formed from overlapping sword blades. His helmet has two large ivory horns, and a broad shovel rests against one armrest like a sword. Three shallow stone steps lead up to the low dais below the throne.",
+      "source_sha256": "597a76a3651556311d8ee81f9d69cadd5039dc27f76faa81b726d4918b35cbb1",
+      "mesh_sha256": "af485d857c835f5db021ab167050d7347c69594ff13a332d3725df8d3c2b71de"
+    },
+    {
+      "pair_id": "pair-002",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-002\\0shot\\attempt-01\\records\\20261121-195316-a-round-blue-penguin-edb5c08e",
+      "target_prompt": "A round blue penguin king in a red fur-trimmed robe and red cap with a white pom-pom rides a large smiling green blob. His yellow feet dangle above the ground, and he raises a wooden hammer larger than his body. The blob bulges beneath him with two round eyes and a broad red smile.",
+      "source_sha256": "502410f5ffb05b558f826aa1e5631064e369da4054306b8e5372eb7d3a780a97",
+      "mesh_sha256": "ed6b472bc99b9e8510cef0b47d04f52537f95f6c5a864e11b290070c59e8db9e"
+    },
+    {
+      "pair_id": "pair-002",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-002\\2shot\\attempt-01\\records\\20261121-172048-a-round-blue-penguin-8488e5a9",
+      "target_prompt": "A round blue penguin king in a red fur-trimmed robe and red cap with a white pom-pom rides a large smiling green blob. His yellow feet dangle above the ground, and he raises a wooden hammer larger than his body. The blob bulges beneath him with two round eyes and a broad red smile.",
+      "source_sha256": "d5f3f02d4263085173797cdf509d8f2c5d557a24579a40c5133c85216657fc44",
+      "mesh_sha256": "9a56bcff9729898f5f83bc52bb25265fb87d4656f4942e96fdddcad81bf9166b"
+    },
+    {
+      "pair_id": "pair-003",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-003\\0shot\\attempt-01\\records\\20261121-195316-a-white-duck-knight-41ea1efe",
+      "target_prompt": "A white duck knight with severe black eyebrows stands on a curved black bench beneath an ornate arched streetlamp. He holds a green leek three times his height as a forward-pointing lance and carries a broad round leaf shield. Pale mushrooms grow beside one bench leg.",
+      "source_sha256": "32fc41ac86f66bc9e3e8fefb3471e33b64f05ca34f2896a08d3d700c5341990c",
+      "mesh_sha256": "d1c9000bebf7cb704fcbdc859f53eebe72f8f44839b3c055ee17b722416f0eaa"
+    },
+    {
+      "pair_id": "pair-003",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-003\\2shot\\attempt-01\\records\\20261121-172048-a-white-duck-knight-dc162df0",
+      "target_prompt": "A white duck knight with severe black eyebrows stands on a curved black bench beneath an ornate arched streetlamp. He holds a green leek three times his height as a forward-pointing lance and carries a broad round leaf shield. Pale mushrooms grow beside one bench leg.",
+      "source_sha256": "b8a75c07d311addc41bc717f7057bbad4e0bf84288b7cf31f1ae79e12dc3cde1",
+      "mesh_sha256": "3c306b2caa06219edcfe0e2d7a65294313b740bbbcd0a4d0d34aa703238711ad"
+    },
+    {
+      "pair_id": "pair-004",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-004\\2shot\\attempt-01\\records\\20261121-172048-a-small-yellow-turtle-c9c57f7c",
+      "target_prompt": "A small yellow turtle wizard wearing blue robes, a pointed blue hat, and thick round glasses sits astride a wooden broom beside a large crystal ball on an ornate stand. One hand grips the broom and the other points a golden wand with a red gem toward the ball. The broom's broad straw tail extends behind him, with discreet support beneath it.",
+      "source_sha256": "59e5609e5c568d638106147e23de48fcf99dd93928f16fbd2c0043b1224ddc92",
+      "mesh_sha256": "59d415aa7443f41183d5b5435661c94c1bfe173f2a5c70931da249e67fe955e5"
+    },
+    {
+      "pair_id": "pair-005",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-005\\0shot\\attempt-01\\records\\20261121-195316-a-whimsical-open-cockpit-f149a18b",
+      "target_prompt": "A whimsical open-cockpit car has a sesame-seed hamburger bun body containing a brown patty, yellow cheese, and green lettuce. A giant yellow duck head with an orange beak forms the front, and four thick green pickle slices serve as wheels. A yellow sponge and a pink starfish sit side by side in the top-bun cockpit, with a black umbrella behind their seats.",
+      "source_sha256": "9e95919f07deb41527d3b1da8c0b5dba9bd706b6363eccac7f7c8648328c08a3",
+      "mesh_sha256": "36b3af26ec551d725298f67cb8cade510cba71889d351f923d80a124343b87cc"
+    },
+    {
+      "pair_id": "pair-005",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-005\\2shot\\attempt-01\\records\\20261121-172048-a-whimsical-open-cockpit-9d880038",
+      "target_prompt": "A whimsical open-cockpit car has a sesame-seed hamburger bun body containing a brown patty, yellow cheese, and green lettuce. A giant yellow duck head with an orange beak forms the front, and four thick green pickle slices serve as wheels. A yellow sponge and a pink starfish sit side by side in the top-bun cockpit, with a black umbrella behind their seats.",
+      "source_sha256": "536d009710223ed087d9b15c38f9a6fe676dfafc61b5341b96e98c3107ddc6d4",
+      "mesh_sha256": "d4835c19c5116323a7adab45cb30eed50b01d935645d8f64590d91ab2e42c70d"
+    },
+    {
+      "pair_id": "pair-006",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-006\\0shot\\attempt-01\\records\\20261121-195316-a-bright-yellow-delivery-71aaef31",
+      "target_prompt": "A bright-yellow delivery spaceship has the rounded hull of a submarine, red-rimmed circular portholes, and a cluster of bent periscopes on top. Three red tail fins surround its rear engine, and a large propeller projects from the back. A long-haired pilot peers from an open upper hatch. A short solid gray cradle supports the belly.",
+      "source_sha256": "d632bad973e0efa0e0744062a9cd5ae426ab72ac223db1ec545162582c9ec58b",
+      "mesh_sha256": "e794095ae22be9254e8dfe7e7097bfec192b43134556f0f7befe0db7430be1da"
+    },
+    {
+      "pair_id": "pair-006",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-006\\2shot\\attempt-01\\records\\20261121-172048-a-bright-yellow-delivery-641c98c9",
+      "target_prompt": "A bright-yellow delivery spaceship has the rounded hull of a submarine, red-rimmed circular portholes, and a cluster of bent periscopes on top. Three red tail fins surround its rear engine, and a large propeller projects from the back. A long-haired pilot peers from an open upper hatch. A short solid gray cradle supports the belly.",
+      "source_sha256": "ffd504f7b73fdb62384054fb4d1e6df44cfb9da9d330250d6365be1e5b257511",
+      "mesh_sha256": "807473a8530189d28112352281a129314eae477f18b7ae6a902965126e06b8e6"
+    },
+    {
+      "pair_id": "pair-007",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-007\\2shot\\attempt-02\\records\\20261122-172052-a-slender-red-dragon-a579c52c",
+      "target_prompt": "A slender red dragon with a pale belly stands on the deck of a small red sailboat whose bow has a large lion-like head with yellow horns and a white mane. Beside the white sail, the dragon holds a mallet raised toward a round golden gong, gripping its rim with his other hand. Two antlers and long whiskers frame his face, and his tail coils on the deck.",
+      "source_sha256": "fcf0fdb76435399fd1be0148dd3e5addaa55719f8b00e5f4897b0a17661b2655",
+      "mesh_sha256": "89efbaf845bd2052a3fd34ea815e8cee288588d1b2d51dd6f03dee99a4d92c8d"
+    },
+    {
+      "pair_id": "pair-008",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-008\\0shot\\attempt-01\\records\\20261121-204947-a-squat-green-frog-d44ac3fa",
+      "target_prompt": "A squat green frog mech stands on six short mechanical crab legs with broad webbed feet. Two bulbous eyes rise above its wide mouth cockpit, where a small frog pilot sits. One front arm ends in an enormous red crab claw; the other has a smaller claw holding a gray rock. The limbs form an asymmetric but supported stance.",
+      "source_sha256": "8d27b87c7b54eb45a083a935106509b0940feabff71aa74be56a5a13e323ab27",
+      "mesh_sha256": "9391500f40e2e6182a182bc366bd116dd1a95de7bf1662d5e6ddeb4c3d55d088"
+    },
+    {
+      "pair_id": "pair-008",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-008\\2shot\\attempt-01\\records\\20261121-173746-a-squat-green-frog-124f56f6",
+      "target_prompt": "A squat green frog mech stands on six short mechanical crab legs with broad webbed feet. Two bulbous eyes rise above its wide mouth cockpit, where a small frog pilot sits. One front arm ends in an enormous red crab claw; the other has a smaller claw holding a gray rock. The limbs form an asymmetric but supported stance.",
+      "source_sha256": "b661ef599f8a4688d5fcd186b391dc0ca63f6cf9c5ef59bf38a404f426439f8b",
+      "mesh_sha256": "9028e739a377a7be4c2a095c8faa377ecb98e64f015ae81f5dd77aa8b7ad132e"
+    },
+    {
+      "pair_id": "pair-009",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-009\\0shot\\attempt-01\\records\\20261121-210033-a-red-steam-locomotive-3aab4830",
+      "target_prompt": "A red steam locomotive with a pale grinning face and sharp teeth stands on eight long black spider legs above a short railway track. A rigid jointed metal arm rises from its roof and ends in a large open two-pronged claw reaching over the front. Two spider legs reach forward and black smoke rises from the chimney.",
+      "source_sha256": "7b261f49ccdc630497449a1745f03fac8d22f178949846cc51b48ecaa7bbd7b0",
+      "mesh_sha256": "8ea0f00e4e9b03bd093cf18150eb45d7ea7709eaa42492e3543839ec363ef056"
+    },
+    {
+      "pair_id": "pair-009",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-009\\2shot\\attempt-01\\records\\20261121-173804-a-red-steam-locomotive-1a751cb0",
+      "target_prompt": "A red steam locomotive with a pale grinning face and sharp teeth stands on eight long black spider legs above a short railway track. A rigid jointed metal arm rises from its roof and ends in a large open two-pronged claw reaching over the front. Two spider legs reach forward and black smoke rises from the chimney.",
+      "source_sha256": "7600797aec1e31e97284353045f49a43d77b2f133fc63466662735631b142fe9",
+      "mesh_sha256": "568c0ed053778d5f064745d274e34fe4f9fbcb243a993667c9b376c58d76a108"
+    },
+    {
+      "pair_id": "pair-010",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-010\\0shot\\attempt-01\\records\\20261121-210348-a-little-blue-engine-4046253f",
+      "target_prompt": "A little blue engine with a cheerful face, black chimney, and red lower frame pulls two gray minecarts on a shared straight railway base. A square green creature with four short legs rides in the first cart. The second carries a red-and-white cube, colorful toy blocks, and a tiny teddy bear. A blocky grass patch borders the track.",
+      "source_sha256": "36daa9b4deba96b1b58c26f9acdfd5d798e773aae199156bb78cc5d4304a2ca1",
+      "mesh_sha256": "fe033efffb2b48ad5d6fa527e06b75849a7b0c8730c794074f0ee5cf8676b1d5"
+    },
+    {
+      "pair_id": "pair-010",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-010\\2shot\\attempt-01\\records\\20261121-173856-a-little-blue-engine-97e0e5f8",
+      "target_prompt": "A little blue engine with a cheerful face, black chimney, and red lower frame pulls two gray minecarts on a shared straight railway base. A square green creature with four short legs rides in the first cart. The second carries a red-and-white cube, colorful toy blocks, and a tiny teddy bear. A blocky grass patch borders the track.",
+      "source_sha256": "461bcd3f1e9d891fff676153d6eb2a7cacb9397b6e7ac840087eab6408c1a4fe",
+      "mesh_sha256": "1d26f42abf91a10db108eca0b3dae01ee29137ce3e32d3f5248d0c60911924e7"
+    },
+    {
+      "pair_id": "pair-011",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-011\\0shot\\attempt-01\\records\\20261121-210531-a-tiny-red-locomotive-c72d1633",
+      "target_prompt": "A tiny red locomotive with a blue funnel, yellow boiler details, and a green circular front pulls a small caboose. A pink pig in a purple cap sits in the engine's open cab. The locomotive has four round wheels, while the caboose has four large square wheels resting on flat edges. Both vehicles stand on a shared base without rails.",
+      "source_sha256": "44aa35e491298947b7087bb0ec350e3a011fe8c2daa9136e126aac10b9a39034",
+      "mesh_sha256": "a55b795c4c7d994ab9683e90d0e0c0d8911e1158d07b2d936759f4e978145f4f"
+    },
+    {
+      "pair_id": "pair-011",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-011\\2shot\\attempt-02\\records\\20261122-172052-a-tiny-red-locomotive-edc58727",
+      "target_prompt": "A tiny red locomotive with a blue funnel, yellow boiler details, and a green circular front pulls a small caboose. A pink pig in a purple cap sits in the engine's open cab. The locomotive has four round wheels, while the caboose has four large square wheels resting on flat edges. Both vehicles stand on a shared base without rails.",
+      "source_sha256": "0371d54e4a925ddcabb2b9a8ca92a9a4920d8603b8b531c82c15a7cbc2550a02",
+      "mesh_sha256": "80fae84295c18143e4ce0143b301c8cba1fc71f714799f54f93efc455532fca7"
+    },
+    {
+      "pair_id": "pair-012",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-012\\2shot\\attempt-01\\records\\20261121-175122-a-chunky-toy-locomotive-d1e1ac75",
+      "target_prompt": "A chunky toy locomotive and low wagon are built from bold red, yellow, blue, and green geometric blocks on a shared base with decorative black wheels. The wagon carries a small tree with a rounded green canopy bearing three yellow money bags instead of fruit. Each tied-neck bag hangs from a different branch, and a little shovel rests beside the tree trunk.",
+      "source_sha256": "9659b275ec5fd8a2468ee52de95439b307b222c66c8cd1708971fc572397473d",
+      "mesh_sha256": "cd267b50edf0dc418a8e1f1a3f22c4f3f62a4582a02f801247ba3ec29eef34e8"
+    },
+    {
+      "pair_id": "pair-013",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-013\\0shot\\attempt-01\\records\\20261121-220140-a-tiny-underground-home-1b9437dc",
+      "target_prompt": "A tiny underground home is built into a grassy hill with a round green door beneath an arched brick surround and small round windows on either side. Brown dirt blocks form the walls beneath the grass-covered roof and little chimney. The open back reveals a red bed, a crafting table, and a wall-mounted torch under a low ceiling. Flowers border the front path.",
+      "source_sha256": "f9f3e8164a63e4c2bae08149e40f65fcd3a472b851b6c1cd56cd135cda01c2fa",
+      "mesh_sha256": "6ef8df2f69c895dd113cb824e5f1c18fca8f8967c4518e023932c2d420fce9a2"
+    },
+    {
+      "pair_id": "pair-013",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-013\\2shot\\attempt-02\\records\\20261122-172052-a-tiny-underground-home-3554b75d",
+      "target_prompt": "A tiny underground home is built into a grassy hill with a round green door beneath an arched brick surround and small round windows on either side. Brown dirt blocks form the walls beneath the grass-covered roof and little chimney. The open back reveals a red bed, a crafting table, and a wall-mounted torch under a low ceiling. Flowers border the front path.",
+      "source_sha256": "1de52b7e52dec0b4e172f71aa1ed249ddc06b5dfaa55dde2619b8a3087fa4905",
+      "mesh_sha256": "a9efa36ece22ff056be773a312bbe9081f44ea02b6f9e1be8b1210310e1a25d1"
+    },
+    {
+      "pair_id": "pair-014",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-014\\0shot\\attempt-01\\records\\20261121-220718-a-tiny-doughnut-shop-d744b2c2",
+      "target_prompt": "A tiny doughnut shop forms the ground floor of a slender pink skyscraper. Broad serving windows face the street, and a smiling boy mascot in blue overalls holds an enormous ring-shaped doughnut above the shop entrance. Blue-green window strips rise up the tower to an oversized angular laboratory at the top, with an open notch shaped like a wrench's jaws.",
+      "source_sha256": "04d2fc0f236b72e4cfa23a146dc2e987660228aa71fd1e0bfc4b1c3e8caf9dc7",
+      "mesh_sha256": "e5f32293acc80248b0e668ea1e203e6ca51e51fd0707d3e7faac041ea08f8ae7"
+    },
+    {
+      "pair_id": "pair-014",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-014\\2shot\\attempt-02\\records\\20261122-172052-a-tiny-doughnut-shop-edeb8b50",
+      "target_prompt": "A tiny doughnut shop forms the ground floor of a slender pink skyscraper. Broad serving windows face the street, and a smiling boy mascot in blue overalls holds an enormous ring-shaped doughnut above the shop entrance. Blue-green window strips rise up the tower to an oversized angular laboratory at the top, with an open notch shaped like a wrench's jaws.",
+      "source_sha256": "cd649c51ff0523879b0c178d7dc28edb1024046665a821ea390684a3a9a45fc6",
+      "mesh_sha256": "4f441f0983e42ad5de553d432fcff9a98bd29188d012944c81e76dba5ef9e849"
+    },
+    {
+      "pair_id": "pair-015",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-015\\0shot\\attempt-01\\records\\20261121-220923-a-weathered-cream-colore-b1c86fbc",
+      "target_prompt": "A weathered cream-colored farmhouse with a steep dark roof, small front porch, and uneven wooden siding stands on dry ground beside a tall spindly farm windmill. Nearby, a twisting gray waterspout rises from churning water beneath a broad cap of storm clouds. Three small sharks protrude at different heights and angles from the funnel, showing white bellies, fins, and open jaws.",
+      "source_sha256": "6dab897e304a7cbd9c52832b76e73f0b124d3eb0aa956304fae72179f9a59715",
+      "mesh_sha256": "44a62ba4761c8a9598b5b185af1ad97c64a7963e2ac7fe89d9a19559ec894a26"
+    },
+    {
+      "pair_id": "pair-015",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-015\\2shot\\attempt-02\\records\\20261122-172052-a-weathered-cream-colore-e2492635",
+      "target_prompt": "A weathered cream-colored farmhouse with a steep dark roof, small front porch, and uneven wooden siding stands on dry ground beside a tall spindly farm windmill. Nearby, a twisting gray waterspout rises from churning water beneath a broad cap of storm clouds. Three small sharks protrude at different heights and angles from the funnel, showing white bellies, fins, and open jaws.",
+      "source_sha256": "45e383a2197e5e0e0d41e5a350fa7ebd87cca5bf0f796438c9ddad4c4677b784",
+      "mesh_sha256": "32eec933394866e212db5d60c883aaffdabc8eef93af877b7199dd40abf363d4"
+    },
+    {
+      "pair_id": "pair-016",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-016\\0shot\\attempt-01\\records\\20261121-221348-a-black-clad-spy-cac4b92a",
+      "target_prompt": "A black-clad spy hangs facedown on a thin cable through an open hatch into an office with an absurdly low ceiling. His body stretches horizontally just above the white tiled floor toward a computer terminal. A man bends double in the doorway and a woman hunches behind a desk, with filing cabinets almost touching the ceiling. The front is open to show the scene.",
+      "source_sha256": "807eb8e9dac07e210065ca7a3c6f4afb6efa20e9d81dcc231f188cb0ffcbb53b",
+      "mesh_sha256": "ea84ff215613eb7e197fd653d05e075bfd25cb73cbec727ece5894adb298a419"
+    },
+    {
+      "pair_id": "pair-016",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-016\\2shot\\attempt-01\\records\\20261121-180234-a-black-clad-spy-086def9a",
+      "target_prompt": "A black-clad spy hangs facedown on a thin cable through an open hatch into an office with an absurdly low ceiling. His body stretches horizontally just above the white tiled floor toward a computer terminal. A man bends double in the doorway and a woman hunches behind a desk, with filing cabinets almost touching the ceiling. The front is open to show the scene.",
+      "source_sha256": "a1ff64301a7d6638315eaa58f1f7d499c98bd7dbd97304858864a42ea31b7ced",
+      "mesh_sha256": "7bf525c8de38a84195ab665e48a073feac7b9df79ac9509f5a3680045c5276dd"
+    },
+    {
+      "pair_id": "pair-017",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-017\\0shot\\attempt-01\\records\\20261121-221821-a-small-yellow-cube-83dbbe94",
+      "target_prompt": "A small yellow cube-bodied robot on black caterpillar tracks holds a lava lamp carefully in both metal hands. His binocular eyes tilt toward its tall transparent chamber, where pink blobs float at different heights beneath a gray cap. The lamp has a narrow waist and wide flared gray base resting between the robot's hands.",
+      "source_sha256": "8dd7134a190ef628f0f4f111b585ae65dd7548066f8e09901a86d38972146a8f",
+      "mesh_sha256": "08a99d599742b7dc6bd1edf625280154944eb85e67d483a1396a2c3c8823befd"
+    },
+    {
+      "pair_id": "pair-017",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-017\\2shot\\attempt-01\\records\\20261121-182507-a-small-yellow-cube-e519f37a",
+      "target_prompt": "A small yellow cube-bodied robot on black caterpillar tracks holds a lava lamp carefully in both metal hands. His binocular eyes tilt toward its tall transparent chamber, where pink blobs float at different heights beneath a gray cap. The lamp has a narrow waist and wide flared gray base resting between the robot's hands.",
+      "source_sha256": "7c192aaa8d467dbac114fd203cc25081d841c315eeb991a8a6b092f91797b247",
+      "mesh_sha256": "3e1e30912f82feaa1dea505b2592a0de655b216edb75eae1d8eb5b8df32e5d45"
+    },
+    {
+      "pair_id": "pair-018",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-018\\0shot\\attempt-01\\records\\20261121-225538-a-bright-blue-balloon-f2261102",
+      "target_prompt": "A bright-blue balloon dog has a rectangular tan pastry body topped with pink frosting. Rounded blue legs, a long muzzle, two upright ears, and a raised tail pinch together at the joints. A six-color rainbow streams behind it and steps down to support the sculpture above a small dark base dotted with white stars.",
+      "source_sha256": "787904aedab3a6ef66dfd295809037e76a296c53a28ca95a23fafb5f59389cd6",
+      "mesh_sha256": "79e046427876ae44c13e765358427ec90b13afd4d4908b0939e867c9bd3376fc"
+    },
+    {
+      "pair_id": "pair-018",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-018\\2shot\\attempt-01\\records\\20261121-182947-a-bright-blue-balloon-f219c7b8",
+      "target_prompt": "A bright-blue balloon dog has a rectangular tan pastry body topped with pink frosting. Rounded blue legs, a long muzzle, two upright ears, and a raised tail pinch together at the joints. A six-color rainbow streams behind it and steps down to support the sculpture above a small dark base dotted with white stars.",
+      "source_sha256": "a5485494f7928ab380835ff819d8555f1c67b3d0f27e61e04547b1b98ca8fd8f",
+      "mesh_sha256": "d5eaf2d85c9834d322c8d799ca404a566e77a231021f1be26385119761d71a8d"
+    },
+    {
+      "pair_id": "pair-019",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-019\\0shot\\attempt-01\\records\\20261121-225615-a-pelican-rides-a-7555a1a7",
+      "target_prompt": "A pelican rides a red unicycle with its feet on opposite pedals and its wings extended for balance. The single black wheel touches a small base and a discreet clear brace supports the frame. A bright-green frog with round raised eyes stands beside the unicycle on the same base, looking up at the rider.",
+      "source_sha256": "66b8332ef1fcd13d6767faac5d48accdfaa6e031a815dff3649c7ec87eb0a9a1",
+      "mesh_sha256": "a8798a1a4947650cf44b04f64e7358aa66eb621f06f7bb2eab269e760c7b9ba6"
+    },
+    {
+      "pair_id": "pair-019",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-019\\2shot\\attempt-01\\records\\20261121-185323-a-pelican-rides-a-da77ad06",
+      "target_prompt": "A pelican rides a red unicycle with its feet on opposite pedals and its wings extended for balance. The single black wheel touches a small base and a discreet clear brace supports the frame. A bright-green frog with round raised eyes stands beside the unicycle on the same base, looking up at the rider.",
+      "source_sha256": "71592e0e5ac97d704b56acafd36e7f5b55f1a89fb1c0f92625005fe4794983bd",
+      "mesh_sha256": "3c99308f40daea93d72713ab7639f64d39e4ed0a4e102952853e8366260876e5"
+    },
+    {
+      "pair_id": "pair-020",
+      "condition": "0shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-020\\0shot\\attempt-01\\records\\20261121-225855-a-blue-dolphin-with-af7097af",
+      "target_prompt": "A blue dolphin with a pale belly leaps over a fleshy purple sea anemone attached to a low coral rock. Rounded pink tentacles curl around a small orange clownfish beneath the dolphin. A bright rainbow arches behind the dolphin between soft white clouds, with gentle turquoise waves and a little burst of white spray supporting the scene.",
+      "source_sha256": "4c0275a553ad567755253dc28f356803bb785b88eb39c3ba0e6aedcbad0daca4",
+      "mesh_sha256": "15758182dfa56cd9b8cf202208ce0d2d29a1021dc040a77010646e8257bc83db"
+    },
+    {
+      "pair_id": "pair-020",
+      "condition": "2shot",
+      "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-020\\2shot\\attempt-01\\records\\20261121-185514-a-blue-dolphin-with-f1e9be03",
+      "target_prompt": "A blue dolphin with a pale belly leaps over a fleshy purple sea anemone attached to a low coral rock. Rounded pink tentacles curl around a small orange clownfish beneath the dolphin. A bright rainbow arches behind the dolphin between soft white clouds, with gentle turquoise waves and a little burst of white spray supporting the scene.",
+      "source_sha256": "d0c543b9393a432ee97afc3474e51e02adfce34a3a405e038c2b178014445340",
+      "mesh_sha256": "6973c810fc8f6442b9cd32798bd06cc7dea5387b6c41066826ab3b71f1186e46"
+    }
+  ],
+  "paired": [
+    "pair-001",
+    "pair-002",
+    "pair-003",
+    "pair-005",
+    "pair-006",
+    "pair-008",
+    "pair-009",
+    "pair-010",
+    "pair-011",
+    "pair-013",
+    "pair-014",
+    "pair-015",
+    "pair-016",
+    "pair-017",
+    "pair-018",
+    "pair-019",
+    "pair-020"
+  ],
+  "missing": [
+    {
+      "pair_id": "pair-004",
+      "condition": "0shot",
+      "stop_reason": "max_turns"
+    },
+    {
+      "pair_id": "pair-007",
+      "condition": "0shot",
+      "stop_reason": "max_turns"
+    },
+    {
+      "pair_id": "pair-012",
+      "condition": "0shot",
+      "stop_reason": "max_turns"
+    }
+  ],
+  "policy": "Finalized accepted builds only; missing final builds excluded from visual judging, reported separately"
+}

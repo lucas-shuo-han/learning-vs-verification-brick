@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "source_sha256": "ffd504f7b73fdb62384054fb4d1e6df44cfb9da9d330250d6365be1e5b257511",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "At most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Eight red-rimmed circular portholes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Portholes have blue glass centres",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cluster of bent periscopes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Periscopes have dark optics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Three red tail fins",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Large propeller projects from the rear",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Long haired pilot peers from the open hatch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Hatch lid stands open",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Short solid gray cradle supports the belly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Rounded yellow hull",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 20.4,
+    "depth": 10.800000000000002,
+    "height": 10.333333333333332
+  },
+  "brick_count": 169,
+  "stdout": ""
+}

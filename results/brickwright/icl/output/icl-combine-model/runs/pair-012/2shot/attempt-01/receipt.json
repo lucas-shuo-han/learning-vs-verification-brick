@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-012",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-012\\2shot\\attempt-01\\records\\20261121-175122-a-chunky-toy-locomotive-d1e1ac75",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 43,
+    "responses": 43,
+    "assets": 89,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 43,
+  "validations": 7,
+  "usage": {
+    "prompt_tokens": 5471676,
+    "completion_tokens": 128195,
+    "total_tokens": 5599871,
+    "cost_usd": 0.196165,
+    "known_cost_usd": 0.196165,
+    "prompt_tokens_details": {
+      "cached_tokens": 5439360
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 110787,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 2023.526,
+    "llm": 896.713,
+    "tools": {
+      "read_build": 0.006,
+      "explore": 22.243,
+      "write_build": 0.056,
+      "validate": 10.606,
+      "multi_edit_build": 0.016,
+      "render": 924.266,
+      "edit_build": 0.082,
+      "finalize": 166.032
+    },
+    "other": 3.506
+  },
+  "semantic_review": "not_reviewed"
+}

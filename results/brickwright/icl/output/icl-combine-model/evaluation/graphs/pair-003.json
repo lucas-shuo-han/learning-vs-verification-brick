@@ -1,0 +1,229 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a duck knight?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a bench?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a streetlamp?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there eyebrows?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a leek?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a shield?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Are there mushrooms?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a bench leg?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "attribute",
+      "question": "Is the duck knight white?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q10",
+      "type": "attribute",
+      "question": "Are the eyebrows black?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q11",
+      "type": "attribute",
+      "question": "Are the eyebrows severe?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "relation",
+      "question": "Are the eyebrows on the duck knight?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the bench curved?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the bench black?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the streetlamp ornate?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the streetlamp arched?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the leek green?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "relation",
+      "question": "Is the leek three times the height of the duck knight?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "relation",
+      "question": "Does the duck knight hold the leek?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Is the leek oriented forward from the duck knight?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "relation",
+      "question": "Is the leek positioned as a lance?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the shield broad?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the shield round?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the shield leaf-shaped?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "relation",
+      "question": "Does the duck knight carry the shield?",
+      "dependencies": [
+        "q1",
+        "q6"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Are the mushrooms pale?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Are the mushrooms growing beside one bench leg?",
+      "dependencies": [
+        "q7",
+        "q8"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Is the duck knight standing on the bench?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the bench beneath the streetlamp?",
+      "dependencies": [
+        "q2",
+        "q3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-010",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-010\\2shot\\attempt-01\\records\\20261121-173856-a-little-blue-engine-97e0e5f8",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 24,
+    "responses": 24,
+    "assets": 46,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 24,
+  "validations": 5,
+  "usage": {
+    "prompt_tokens": 2508405,
+    "completion_tokens": 100116,
+    "total_tokens": 2608521,
+    "cost_usd": 0.141546,
+    "known_cost_usd": 0.141546,
+    "prompt_tokens_details": {
+      "cached_tokens": 2486784
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 91235,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 744.821,
+    "llm": 663.918,
+    "tools": {
+      "read_build": 0.011,
+      "explore": 6.424,
+      "write_build": 0.016,
+      "validate": 6.513,
+      "multi_edit_build": 0.054,
+      "render": 59.703,
+      "edit_build": 0.021,
+      "finalize": 4.899
+    },
+    "other": 3.262
+  },
+  "semantic_review": "not_reviewed"
+}

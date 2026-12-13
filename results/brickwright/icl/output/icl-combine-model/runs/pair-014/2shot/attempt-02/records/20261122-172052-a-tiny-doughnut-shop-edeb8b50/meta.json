@@ -1,0 +1,114 @@
+{
+  "id": "20261122-172052-a-tiny-doughnut-shop-edeb8b50",
+  "created": "2026-11-22T17:20:52-08:00",
+  "status": "valid",
+  "validated_source_sha256": "cd649c51ff0523879b0c178d7dc28edb1024046665a821ea390684a3a9a45fc6",
+  "exported_source_sha256": "cd649c51ff0523879b0c178d7dc28edb1024046665a821ea390684a3a9a45fc6",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A tiny doughnut shop forms the ground floor of a slender pink skyscraper. Broad serving windows face the street, and a smiling boy mascot in blue overalls holds an enormous ring-shaped doughnut above the shop entrance. Blue-green window strips rise up the tower to an oversized angular laboratory at the top, with an open notch shaped like a wrench's jaws.\nRefer to and use BOTH preceding examples: example A (model-052) and example B (model-054). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 63,
+  "validations": 14,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1,
+      "ValueError": 1
+    },
+    "failing_checks": {
+      "no_floating": 2,
+      "no_collisions": 2,
+      "connected": 2,
+      "giant ring doughnut": 1,
+      "laboratory dwarfs the shaft": 1,
+      "open wrench-jaw notch": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 5,
+    "explore": 10,
+    "write_build": 1,
+    "validate": 14,
+    "multi_edit_build": 11,
+    "edit_build": 4,
+    "render": 17,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1011.935,
+    "llm": 872.344,
+    "tools": {
+      "read_build": 0.012,
+      "explore": 9.932,
+      "write_build": 0.016,
+      "validate": 21.09,
+      "multi_edit_build": 0.172,
+      "edit_build": 0.072,
+      "render": 93.746,
+      "finalize": 10.625
+    },
+    "other": 3.926
+  },
+  "usage": {
+    "prompt_tokens": 9691952,
+    "completion_tokens": 159692,
+    "total_tokens": 9851644,
+    "cost_usd": 0.257473,
+    "known_cost_usd": 0.257473,
+    "prompt_tokens_details": {
+      "cached_tokens": 9665792
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 139933,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

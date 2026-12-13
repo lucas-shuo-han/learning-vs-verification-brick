@@ -6,8 +6,8 @@ paper/v5/figs/fig4_audit_ablation.pdf	Fig4 data audit + dev30 ablation (panels b
 paper/v5/figs/fig5_mech1.pdf	Fig5 MECH-1 stability vs semantics	paper/v5/make_figs_v5.py::fig5	results/v3/mech1/main_final.jsonl; results/v3/mech1/sem/analysis_sem_final.json	V5 main
 paper/v5/figs/fig6_delayed.pdf	Fig6 delayed connectivity false-veto (appendix in V5; R2-R4 asks to integrate)	paper/v5/make_figs_v5.py::fig6	results/v3/next/delayed.json	V5 appendix
 paper/v5/figs/contact_sheet.png	Contact sheet of all V5 figs	paper/v5/make_figs_v5.py::make_contact_sheet	paper/v5/figs/*	internal
-paper/v5/figs/brickwright_icl_combinations.pdf	BrickWright ICL combinations	unknown (teammate)	not in repo	V5 App G; no data
-paper/v5/figs/brickwright_distillation_loss.png	BrickWright distillation loss	unknown (teammate)	not in repo	V5 App G; no data
+paper/final/figs/brickwright_icl_combinations.pdf	Fig8 BrickWright examples	results/brickwright/reproduce.py	results/brickwright/icl/results_master.csv	Appendix E
+paper/final/figs/brickwright_distillation_loss.png	Fig9 SFT loss	results/brickwright/reproduce.py	results/brickwright/distillation/results/training_metrics.csv	Appendix E
 results/exp_wo001/main_analysis/fig_wo001.pdf	EXP-WO-001 fixed-prefix 4-panel (NLL, pass@k, mode prob)	results/exp_wo001/analyze.py	results/exp_wo001/main_out/raw; results/exp_wo001/manifest/prefixes_main.jsonl	candidate V6 main (Act III)
 results/exp_wo001/pilot_analysis/fig_wo001.pdf	EXP-WO-001 pilot version	results/exp_wo001/analyze.py	results/exp_wo001/pilot_out	superseded
 results/v3/analysis/core1_validity.png	M1 validity by budget	results/v3/analyze_m.py	results/v3/analysis/per_sample.tsv	historical

@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-012",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-012\\0shot\\attempt-01\\records\\20261121-213237-a-chunky-toy-locomotive-a87e87c2",
+  "finalized": false,
+  "accepted": false,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 100,
+    "responses": 100,
+    "assets": 177,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "max_turns",
+  "turns": 100,
+  "validations": 16,
+  "usage": {
+    "prompt_tokens": 12782584,
+    "completion_tokens": 147634,
+    "total_tokens": 12930218,
+    "cost_usd": 0.273272,
+    "known_cost_usd": 0.273272,
+    "prompt_tokens_details": {
+      "cached_tokens": 12716544
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 125328,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 2742.77,
+    "llm": 1218.378,
+    "tools": {
+      "read_build": 0.015,
+      "explore": 58.577,
+      "explain": 0.002,
+      "write_build": 0.052,
+      "validate": 25.596,
+      "edit_build": 0.168,
+      "multi_edit_build": 0.167,
+      "render": 1435.921
+    },
+    "other": 3.894
+  },
+  "semantic_review": "not_reviewed"
+}

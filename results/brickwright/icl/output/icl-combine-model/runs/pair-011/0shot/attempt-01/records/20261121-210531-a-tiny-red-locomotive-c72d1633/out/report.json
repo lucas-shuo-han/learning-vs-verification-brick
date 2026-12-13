@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "source_sha256": "44aa35e491298947b7087bb0ec350e3a011fe8c2daa9136e126aac10b9a39034",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four round locomotive wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four square caboose wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "blue funnel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "green circular front",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "yellow boiler details",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pink pig with purple cap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no rails",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both vehicles sit within the shared base",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 20.0,
+    "depth": 8.0,
+    "height": 7.166666666666667
+  },
+  "brick_count": 69,
+  "stdout": ""
+}

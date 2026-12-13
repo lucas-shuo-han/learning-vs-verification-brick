@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-020",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-020\\2shot\\attempt-01\\records\\20261121-185514-a-blue-dolphin-with-f1e9be03",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 78,
+    "responses": 78,
+    "assets": 561,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 78,
+  "validations": 25,
+  "usage": {
+    "prompt_tokens": 11924424,
+    "completion_tokens": 154534,
+    "total_tokens": 12078958,
+    "cost_usd": 0.268674,
+    "known_cost_usd": 0.268674,
+    "prompt_tokens_details": {
+      "cached_tokens": 11884672
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 128380,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 3479.943,
+    "llm": 1140.82,
+    "tools": {
+      "explore": 6.145,
+      "write_build": 0.055,
+      "multi_edit_build": 0.265,
+      "validate": 42.731,
+      "edit_build": 0.154,
+      "render": 2233.635,
+      "read_build": 0.012,
+      "finalize": 52.334
+    },
+    "other": 3.792
+  },
+  "semantic_review": "not_reviewed"
+}

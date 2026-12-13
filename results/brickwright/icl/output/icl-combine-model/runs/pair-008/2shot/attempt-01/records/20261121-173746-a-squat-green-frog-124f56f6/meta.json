@@ -1,0 +1,115 @@
+{
+  "id": "20261121-173746-a-squat-green-frog-124f56f6",
+  "created": "2026-11-21T17:37:46-08:00",
+  "status": "valid",
+  "validated_source_sha256": "b661ef599f8a4688d5fcd186b391dc0ca63f6cf9c5ef59bf38a404f426439f8b",
+  "exported_source_sha256": "b661ef599f8a4688d5fcd186b391dc0ca63f6cf9c5ef59bf38a404f426439f8b",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A squat green frog mech stands on six short mechanical crab legs with broad webbed feet. Two bulbous eyes rise above its wide mouth cockpit, where a small frog pilot sits. One front arm ends in an enormous red crab claw; the other has a smaller claw holding a gray rock. The limbs form an asymmetric but supported stance.\nRefer to and use BOTH preceding examples: example A (model-017) and example B (model-018). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 79,
+  "validations": 21,
+  "validation_failures": {
+    "build_errors": {
+      "ValueError": 2,
+      "InvalidPartError": 1,
+      "RuntimeError": 1
+    },
+    "failing_checks": {
+      "no_floating": 4,
+      "no_collisions": 2,
+      "connected": 4,
+      "two bulbous eyes above the mouth": 3,
+      "one enormous claw, one small claw": 4,
+      "small claw holds the grey rock": 2
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 3,
+    "explore": 12,
+    "write_build": 4,
+    "validate": 21,
+    "edit_build": 5,
+    "multi_edit_build": 13,
+    "render": 20,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1485.996,
+    "llm": 1111.58,
+    "tools": {
+      "read_build": 0.013,
+      "explore": 14.137,
+      "write_build": 0.073,
+      "validate": 29.361,
+      "edit_build": 0.11,
+      "multi_edit_build": 0.292,
+      "render": 315.488,
+      "finalize": 10.956
+    },
+    "other": 3.986
+  },
+  "usage": {
+    "prompt_tokens": 11909626,
+    "completion_tokens": 154975,
+    "total_tokens": 12064601,
+    "cost_usd": 0.269318,
+    "known_cost_usd": 0.269318,
+    "prompt_tokens_details": {
+      "cached_tokens": 11869184
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 130557,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

@@ -1,0 +1,75 @@
+{
+  "task": "model-024",
+  "ok": true,
+  "parts": 76,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-024\\20261121-161841-a-tiny-red-locomotive-f36b18a6",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "bd31b4a1654c67ae608b3c512c969dd978ee24dfa6087c9cdedcf02bef4b8de4",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Four small wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Pig with purple cap",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Tyres directly on paved base",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Blue funnel and green circular front",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Yellow boiler detailing",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Compact stable footprint",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 8.0,
+        "depth": 16.0,
+        "height": 6.958333333333334
+      },
+      "brick_count": 76,
+      "stdout": ""
+    }
+  }
+}

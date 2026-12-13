@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-018",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-018\\0shot\\attempt-01\\records\\20261121-225538-a-bright-blue-balloon-f2261102",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 69,
+    "responses": 69,
+    "assets": 714,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 69,
+  "validations": 21,
+  "usage": {
+    "prompt_tokens": 8831904,
+    "completion_tokens": 117685,
+    "total_tokens": 8949589,
+    "cost_usd": 0.216275,
+    "known_cost_usd": 0.216275,
+    "prompt_tokens_details": {
+      "cached_tokens": 8756864
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 102632,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1784.621,
+    "llm": 875.261,
+    "tools": {
+      "explore": 6.773,
+      "write_build": 0.054,
+      "validate": 29.312,
+      "render": 860.27,
+      "multi_edit_build": 0.092,
+      "edit_build": 0.33,
+      "read_build": 0.005,
+      "finalize": 7.758
+    },
+    "other": 4.766
+  },
+  "semantic_review": "not_reviewed"
+}

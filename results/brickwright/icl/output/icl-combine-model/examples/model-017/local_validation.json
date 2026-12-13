@@ -1,0 +1,80 @@
+{
+  "task": "model-017",
+  "ok": true,
+  "parts": 178,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-017\\20261121-161816-a-squat-green-frog-90949e09",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "74bba15a3c3c59aa448eb4ac38d27a98e83a7dca69790b9decdbfc704c325298",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two bulbous eyes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Frog pilot in the mouth",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Broad stance",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Asymmetric arms",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two broad grounded feet",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Wide open cockpit",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Low crouched load path",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 23.0,
+        "depth": 12.0,
+        "height": 14.250000000000002
+      },
+      "brick_count": 178,
+      "stdout": ""
+    }
+  }
+}

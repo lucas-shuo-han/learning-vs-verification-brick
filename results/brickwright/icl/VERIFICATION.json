@@ -1,0 +1,194 @@
+{
+  "offline_statistics": true,
+  "repository_relative_links_checked": 420,
+  "raw_archives": [
+    {
+      "file": "generation_pair-001.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-002.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-003.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-004.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-005.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-006.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-007.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-008.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-009.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-010.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-011.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-012.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-013.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-014.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-015.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-016.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-017.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-018.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-019.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "generation_pair-020.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_calls_part-01.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_renders_part-01.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_calls_part-02.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_renders_part-02.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_calls_part-03.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_renders_part-03.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_calls_part-04.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_renders_part-04.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "source_validation_part-01.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "source_validation_part-02.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "source_validation_part-03.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "source_validation_part-04.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "source_validation_part-05.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "evaluation_and_run_metadata.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "bricklayer_runtime_assets.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    },
+    {
+      "file": "high_resolution_images.zip",
+      "sha256_ok": true,
+      "crc_ok": true
+    }
+  ],
+  "counts": {
+    "generation_runs": 40,
+    "all_attempts": 45,
+    "finalized_builds": 37,
+    "source_examples": 40,
+    "vqa_results": 37,
+    "blind_judgments": 68
+  }
+}

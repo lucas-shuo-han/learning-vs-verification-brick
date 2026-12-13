@@ -1,0 +1,60 @@
+{
+  "task": "model-053",
+  "ok": true,
+  "parts": 398,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-053\\20261121-161933-a-weathered-cream-colore-af2f1eb5",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "9a95863ac2c5ea00513d4fb64c283b03c38a19bd4bde7b4c7dd891982f922a31",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Tall open farm windmill",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Eight-bladed farm rotor",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Front porch and door",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 32.0,
+        "depth": 24.0,
+        "height": 19.169583333333332
+      },
+      "brick_count": 398,
+      "stdout": ""
+    }
+  }
+}

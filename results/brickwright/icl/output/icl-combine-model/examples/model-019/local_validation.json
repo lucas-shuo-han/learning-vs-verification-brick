@@ -1,0 +1,60 @@
+{
+  "task": "model-019",
+  "ok": true,
+  "parts": 105,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-019\\20261121-161824-a-little-green-delivery-ad3c5d52",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "14702210167dabfffe8821c7ff8bf1e1238500f3f2e90734aacae255c2278dcd",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Three red tail fins",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Raised cockpit",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Solid low cradle",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 12.0,
+        "depth": 19.0,
+        "height": 6.0
+      },
+      "brick_count": 105,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a dragon?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a sailboat?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a deck?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a head?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Are there horns?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a mane?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a sail?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a mallet?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a gong?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a rim?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Are there antlers?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "entity",
+      "question": "Are there whiskers?",
+      "dependencies": []
+    },
+    {
+      "key": "q13",
+      "type": "entity",
+      "question": "Is there a face?",
+      "dependencies": []
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the dragon red?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the dragon slender?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the dragon's belly pale?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the sailboat red?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Is the sailboat small?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the head large?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the head lion-like?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Are the horns yellow?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the mane white?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the sail white?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the gong round?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the gong golden?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Are the whiskers long?",
+      "dependencies": [
+        "q12"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Are there two antlers?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Is the dragon standing on the sailboat's deck?",
+      "dependencies": [
+        "q1",
+        "q2",
+        "q3"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the head on the sailboat's bow?",
+      "dependencies": [
+        "q4",
+        "q2"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Are the horns on the head?",
+      "dependencies": [
+        "q5",
+        "q4"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Is the mane on the head?",
+      "dependencies": [
+        "q6",
+        "q4"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Is the dragon beside the sail?",
+      "dependencies": [
+        "q1",
+        "q7"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Does the dragon hold the mallet?",
+      "dependencies": [
+        "q1",
+        "q8"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Is the mallet raised?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Is the mallet directed toward the gong?",
+      "dependencies": [
+        "q8",
+        "q9"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Does the dragon grip the gong's rim with a hand?",
+      "dependencies": [
+        "q1",
+        "q9",
+        "q10"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the hand gripping the gong's rim other than the hand holding the mallet?",
+      "dependencies": [
+        "q36",
+        "q33"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Do the antlers frame the face?",
+      "dependencies": [
+        "q11",
+        "q13"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Do the whiskers frame the face?",
+      "dependencies": [
+        "q12",
+        "q13"
+      ]
+    },
+    {
+      "key": "q40",
+      "type": "relation",
+      "question": "Does the dragon's tail coil on the sailboat's deck?",
+      "dependencies": [
+        "q1",
+        "q2",
+        "q3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "task": "model-009",
+  "ok": true,
+  "parts": 103,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-009\\20261121-161750-a-tiny-figure-in-1dd72d94",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "b34ddcc639b39337e9207d0bc0d1566ba0d1850339e79745788dc1504bbd174b",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two long white horns",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "three pale mushrooms",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "lamp above the mask",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "nail longer than the horned figure",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "broad supporting plinth",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "curved black bench",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 20.0,
+        "depth": 12.0,
+        "height": 17.607083333333332
+      },
+      "brick_count": 103,
+      "stdout": ""
+    }
+  }
+}

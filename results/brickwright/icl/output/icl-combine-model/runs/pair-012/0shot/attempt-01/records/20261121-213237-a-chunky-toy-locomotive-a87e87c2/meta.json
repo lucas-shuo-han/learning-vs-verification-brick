@@ -1,0 +1,110 @@
+{
+  "id": "20261121-213237-a-chunky-toy-locomotive-a87e87c2",
+  "created": "2026-11-21T21:32:37-08:00",
+  "status": "valid",
+  "validated_source_sha256": "86a166f9c5988e7a0b050143a9b2fb045601dd472882975743d26ce0a938cfa4",
+  "exported_source_sha256": null,
+  "finalized": false,
+  "stop_reason": "max_turns",
+  "over_budget": false,
+  "prompt": "A chunky toy locomotive and low wagon are built from bold red, yellow, blue, and green geometric blocks on a shared base with decorative black wheels. The wagon carries a small tree with a rounded green canopy bearing three yellow money bags instead of fruit. Each tied-neck bag hangs from a different branch, and a little shovel rests beside the tree trunk.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 100,
+  "validations": 16,
+  "validation_failures": {
+    "build_errors": {
+      "ValueError": 1,
+      "InvalidPartError": 4
+    },
+    "failing_checks": {
+      "no_collisions": 4,
+      "connected": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 4,
+    "explore": 51,
+    "explain": 1,
+    "write_build": 2,
+    "validate": 16,
+    "edit_build": 8,
+    "multi_edit_build": 8,
+    "render": 11
+  },
+  "timing": {
+    "total": 2742.77,
+    "llm": 1218.378,
+    "tools": {
+      "read_build": 0.015,
+      "explore": 58.577,
+      "explain": 0.002,
+      "write_build": 0.052,
+      "validate": 25.596,
+      "edit_build": 0.168,
+      "multi_edit_build": 0.167,
+      "render": 1435.921
+    },
+    "other": 3.894
+  },
+  "usage": {
+    "prompt_tokens": 12782584,
+    "completion_tokens": 147634,
+    "total_tokens": 12930218,
+    "cost_usd": 0.273272,
+    "known_cost_usd": 0.273272,
+    "prompt_tokens_details": {
+      "cached_tokens": 12716544
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 125328,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

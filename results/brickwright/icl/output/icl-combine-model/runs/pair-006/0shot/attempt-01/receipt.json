@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-006",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-006\\0shot\\attempt-01\\records\\20261121-195316-a-bright-yellow-delivery-71aaef31",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 57,
+    "responses": 57,
+    "assets": 147,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 57,
+  "validations": 13,
+  "usage": {
+    "prompt_tokens": 8970003,
+    "completion_tokens": 158581,
+    "total_tokens": 9128584,
+    "cost_usd": 0.257106,
+    "known_cost_usd": 0.257106,
+    "prompt_tokens_details": {
+      "cached_tokens": 8925824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 141663,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1820.556,
+    "llm": 997.124,
+    "tools": {
+      "read_build": 0.015,
+      "explore": 22.395,
+      "write_build": 0.037,
+      "edit_build": 0.119,
+      "validate": 18.034,
+      "multi_edit_build": 0.166,
+      "render": 740.767,
+      "finalize": 36.657
+    },
+    "other": 5.242
+  },
+  "semantic_review": "not_reviewed"
+}

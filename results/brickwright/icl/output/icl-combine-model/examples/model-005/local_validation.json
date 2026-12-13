@@ -1,0 +1,60 @@
+{
+  "task": "model-005",
+  "ok": true,
+  "parts": 281,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-005\\20261121-161736-a-dark-metal-throne-2b3fde5c",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "1f4be0c351fa9e1050927c0c09eef13614f5671beb8cdd87da17db20fa154e66",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Three shallow tiled steps",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Sword armrests and descending sword legs",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Fan of nine swords",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 18.0,
+        "depth": 18.0,
+        "height": 12.083333333333332
+      },
+      "brick_count": 281,
+      "stdout": ""
+    }
+  }
+}

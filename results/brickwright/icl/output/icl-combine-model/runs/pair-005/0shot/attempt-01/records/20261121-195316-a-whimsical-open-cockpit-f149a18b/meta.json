@@ -1,0 +1,111 @@
+{
+  "id": "20261121-195316-a-whimsical-open-cockpit-f149a18b",
+  "created": "2026-11-21T19:53:16-08:00",
+  "status": "valid",
+  "validated_source_sha256": "9e95919f07deb41527d3b1da8c0b5dba9bd706b6363eccac7f7c8648328c08a3",
+  "exported_source_sha256": "9e95919f07deb41527d3b1da8c0b5dba9bd706b6363eccac7f7c8648328c08a3",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A whimsical open-cockpit car has a sesame-seed hamburger bun body containing a brown patty, yellow cheese, and green lettuce. A giant yellow duck head with an orange beak forms the front, and four thick green pickle slices serve as wheels. A yellow sponge and a pink starfish sit side by side in the top-bun cockpit, with a black umbrella behind their seats.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 72,
+  "validations": 10,
+  "validation_failures": {
+    "build_errors": {},
+    "failing_checks": {
+      "no_floating": 2,
+      "no_collisions": 3,
+      "connected": 2,
+      "has at least 4 wheels": 1,
+      "four pickle wheels": 1,
+      "has sesame seeds": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 3,
+    "explore": 27,
+    "write_build": 5,
+    "render": 18,
+    "validate": 10,
+    "multi_edit_build": 3,
+    "edit_build": 6,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 4332.762,
+    "llm": 1050.964,
+    "tools": {
+      "read_build": 0.013,
+      "explore": 31.21,
+      "write_build": 0.096,
+      "render": 3187.265,
+      "validate": 16.089,
+      "multi_edit_build": 0.06,
+      "edit_build": 0.204,
+      "finalize": 41.485
+    },
+    "other": 5.376
+  },
+  "usage": {
+    "prompt_tokens": 9316456,
+    "completion_tokens": 149948,
+    "total_tokens": 9466404,
+    "cost_usd": 0.249866,
+    "known_cost_usd": 0.249866,
+    "prompt_tokens_details": {
+      "cached_tokens": 9268736
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 132735,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

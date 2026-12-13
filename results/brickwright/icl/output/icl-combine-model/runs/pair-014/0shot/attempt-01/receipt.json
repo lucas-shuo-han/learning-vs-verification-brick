@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-014",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-014\\0shot\\attempt-01\\records\\20261121-220718-a-tiny-doughnut-shop-d744b2c2",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 66,
+    "responses": 66,
+    "assets": 271,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 66,
+  "validations": 8,
+  "usage": {
+    "prompt_tokens": 11934581,
+    "completion_tokens": 208983,
+    "total_tokens": 12143564,
+    "cost_usd": 0.335593,
+    "known_cost_usd": 0.335593,
+    "prompt_tokens_details": {
+      "cached_tokens": 11889664
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 181874,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 3095.563,
+    "llm": 1498.35,
+    "tools": {
+      "read_build": 0.01,
+      "explore": 50.767,
+      "write_build": 0.085,
+      "validate": 12.875,
+      "render": 1518.766,
+      "multi_edit_build": 0.024,
+      "edit_build": 0.134,
+      "finalize": 8.372
+    },
+    "other": 6.18
+  },
+  "semantic_review": "not_reviewed"
+}

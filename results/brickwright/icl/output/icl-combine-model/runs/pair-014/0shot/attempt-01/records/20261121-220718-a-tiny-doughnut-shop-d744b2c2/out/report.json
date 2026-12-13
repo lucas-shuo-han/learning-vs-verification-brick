@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "source_sha256": "04d2fc0f236b72e4cfa23a146dc2e987660228aa71fd1e0bfc4b1c3e8caf9dc7",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "blue-green window strips",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "broad serving windows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "smiling boy mascot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "blue overalls",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "giant doughnut sign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "open wrench-jaw notch",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 10.000000000000002,
+    "depth": 13.2,
+    "height": 31.666666666666668
+  },
+  "brick_count": 318,
+  "stdout": ""
+}

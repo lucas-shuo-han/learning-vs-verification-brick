@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "source_sha256": "7600797aec1e31e97284353045f49a43d77b2f133fc63466662735631b142fe9",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "eight spider legs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "every leg reaches the ground",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "six black wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wheels suspended above the rails",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "short track under the wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pale grinning face at the front",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sharp teeth",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "claw open wide above the front",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "arm rises from the roof",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "arm reaches over the front",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "black smoke above the chimney",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 24.0,
+    "depth": 23.0,
+    "height": 22.166666666666668
+  },
+  "brick_count": 190,
+  "stdout": ""
+}

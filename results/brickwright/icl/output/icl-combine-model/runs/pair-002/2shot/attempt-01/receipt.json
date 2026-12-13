@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-002",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-002\\2shot\\attempt-01\\records\\20261121-172048-a-round-blue-penguin-8488e5a9",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 46,
+    "responses": 46,
+    "assets": 148,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 46,
+  "validations": 9,
+  "usage": {
+    "prompt_tokens": 6309024,
+    "completion_tokens": 152251,
+    "total_tokens": 6461275,
+    "cost_usd": 0.231139,
+    "known_cost_usd": 0.231139,
+    "prompt_tokens_details": {
+      "cached_tokens": 6273024
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 137186,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1016.318,
+    "llm": 901.943,
+    "tools": {
+      "explore": 15.218,
+      "write_build": 0.024,
+      "validate": 13.783,
+      "multi_edit_build": 0.177,
+      "render": 73.93,
+      "edit_build": 0.056,
+      "read_build": 0.006,
+      "finalize": 7.39
+    },
+    "other": 3.791
+  },
+  "semantic_review": "not_reviewed"
+}

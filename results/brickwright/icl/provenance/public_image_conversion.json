@@ -1,0 +1,242 @@
+[
+  {
+    "task": "model-002",
+    "original": "output/icl-combine-model/examples/model-002/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-002/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-005",
+    "original": "output/icl-combine-model/examples/model-005/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-005/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-007",
+    "original": "output/icl-combine-model/examples/model-007/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-007/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-010",
+    "original": "output/icl-combine-model/examples/model-010/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-010/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-006",
+    "original": "output/icl-combine-model/examples/model-006/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-006/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-009",
+    "original": "output/icl-combine-model/examples/model-009/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-009/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-035",
+    "original": "output/icl-combine-model/examples/model-035/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-035/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-039",
+    "original": "output/icl-combine-model/examples/model-039/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-039/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-011",
+    "original": "output/icl-combine-model/examples/model-011/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-011/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-012",
+    "original": "output/icl-combine-model/examples/model-012/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-012/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-013",
+    "original": "output/icl-combine-model/examples/model-013/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-013/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-019",
+    "original": "output/icl-combine-model/examples/model-019/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-019/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-014",
+    "original": "output/icl-combine-model/examples/model-014/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-014/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-093",
+    "original": "output/icl-combine-model/examples/model-093/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-093/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-017",
+    "original": "output/icl-combine-model/examples/model-017/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-017/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-018",
+    "original": "output/icl-combine-model/examples/model-018/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-018/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-021",
+    "original": "output/icl-combine-model/examples/model-021/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-021/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-029",
+    "original": "output/icl-combine-model/examples/model-029/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-029/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-022",
+    "original": "output/icl-combine-model/examples/model-022/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-022/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-027",
+    "original": "output/icl-combine-model/examples/model-027/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-027/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-024",
+    "original": "output/icl-combine-model/examples/model-024/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-024/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-030",
+    "original": "output/icl-combine-model/examples/model-030/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-030/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-023",
+    "original": "output/icl-combine-model/examples/model-023/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-023/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-066",
+    "original": "output/icl-combine-model/examples/model-066/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-066/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-051",
+    "original": "output/icl-combine-model/examples/model-051/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-051/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-059",
+    "original": "output/icl-combine-model/examples/model-059/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-059/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-052",
+    "original": "output/icl-combine-model/examples/model-052/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-052/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-054",
+    "original": "output/icl-combine-model/examples/model-054/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-054/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-053",
+    "original": "output/icl-combine-model/examples/model-053/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-053/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-067",
+    "original": "output/icl-combine-model/examples/model-067/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-067/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-057",
+    "original": "output/icl-combine-model/examples/model-057/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-057/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-058",
+    "original": "output/icl-combine-model/examples/model-058/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-058/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-031",
+    "original": "output/icl-combine-model/examples/model-031/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-031/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-048",
+    "original": "output/icl-combine-model/examples/model-048/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-048/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-043",
+    "original": "output/icl-combine-model/examples/model-043/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-043/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-072",
+    "original": "output/icl-combine-model/examples/model-072/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-072/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-071",
+    "original": "output/icl-combine-model/examples/model-071/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-071/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-076",
+    "original": "output/icl-combine-model/examples/model-076/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-076/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-069",
+    "original": "output/icl-combine-model/examples/model-069/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-069/hero-public.png",
+    "pixels_identical_after_decode": true
+  },
+  {
+    "task": "model-070",
+    "original": "output/icl-combine-model/examples/model-070/hero-1024.avif",
+    "png": "output/icl-combine-model/examples/model-070/hero-public.png",
+    "pixels_identical_after_decode": true
+  }
+]

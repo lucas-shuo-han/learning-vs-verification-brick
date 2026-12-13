@@ -1,0 +1,110 @@
+{
+  "id": "20261121-173534-a-slender-red-dragon-c1892137",
+  "created": "2026-11-21T17:35:34-08:00",
+  "status": "created",
+  "validated_source_sha256": null,
+  "exported_source_sha256": null,
+  "finalized": false,
+  "stop_reason": "error",
+  "over_budget": false,
+  "prompt": "A slender red dragon with a pale belly stands on the deck of a small red sailboat whose bow has a large lion-like head with yellow horns and a white mane. Beside the white sail, the dragon holds a mallet raised toward a round golden gong, gripping its rim with his other hand. Two antlers and long whiskers frame his face, and his tail coils on the deck.\nRefer to and use BOTH preceding examples: example A (model-014) and example B (model-093). Use their Python implementations as starting references; reuse and adapt the relevant structures and construction techniques from each to build this new combined model. Modify their geometry, placement and connections to realize the target relationships; do not simply place the two unchanged models side by side.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 53,
+  "validations": 11,
+  "validation_failures": {
+    "build_errors": {
+      "TypeError": 1,
+      "ValueError": 2,
+      "InvalidPartError": 2
+    },
+    "failing_checks": {
+      "connected": 2,
+      "no_floating": 1,
+      "no_collisions": 3
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 1,
+    "explore": 27,
+    "write_build": 5,
+    "validate": 11,
+    "multi_edit_build": 3,
+    "edit_build": 4,
+    "render": 4
+  },
+  "timing": {
+    "total": 1292.915,
+    "llm": 1222.892,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 29.188,
+      "write_build": 0.188,
+      "validate": 13.01,
+      "multi_edit_build": 0.08,
+      "edit_build": 0.098,
+      "render": 23.605
+    },
+    "other": 3.851
+  },
+  "usage": {
+    "prompt_tokens": 7869385,
+    "completion_tokens": 183721,
+    "total_tokens": 8053106,
+    "cost_usd": 0.28125,
+    "known_cost_usd": 0.28125,
+    "prompt_tokens_details": {
+      "cached_tokens": 7823232
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 158499,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

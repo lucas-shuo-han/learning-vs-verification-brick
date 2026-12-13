@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "source_sha256": "d632bad973e0efa0e0744062a9cd5ae426ab72ac223db1ec545162582c9ec58b",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "at most 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "six red-rimmed portholes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "portholes glazed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three red tail fins",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "propeller projects behind the hull",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "long-haired pilot stands in the deck hatch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cluster of bent periscopes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "solid grey cradle under the belly",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bright yellow dominates the livery",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 10.0,
+    "depth": 19.9,
+    "height": 11.75
+  },
+  "brick_count": 132,
+  "stdout": ""
+}

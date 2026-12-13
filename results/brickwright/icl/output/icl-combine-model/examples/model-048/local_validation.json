@@ -1,0 +1,60 @@
+{
+  "task": "model-048",
+  "ok": true,
+  "parts": 90,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-048\\20261121-161916-a-lava-lamp-has-57bf012d",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "42b772dbc63f7367892713c97fadeb3dc108f1da2fae5ec5dd2836f3700c3061",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "tall tapered clear chamber",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "three levels of pink lava",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide stable foot and narrow waist",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 8.0,
+        "depth": 8.0,
+        "height": 24.333333333333332
+      },
+      "brick_count": 90,
+      "stdout": ""
+    }
+  }
+}

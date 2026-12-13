@@ -1,0 +1,30 @@
+{
+  "pair_id": "pair-015",
+  "condition": "2shot",
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-015\\2shot\\attempt-01\\records\\20261121-175713-a-weathered-cream-colore-fa93d2bc",
+  "max_turns": 100,
+  "accepted": false,
+  "finalized": false,
+  "archive": {
+    "tool_pairs_complete": false,
+    "asset_hashes_match": true,
+    "requests": 29,
+    "responses": 29,
+    "assets": 0,
+    "complete": false
+  },
+  "error": "Infrastructure failure: OpenBLAS memory allocation error; no new API request for >20 minutes. Worker stopped, all artifacts retained.",
+  "stop_reason": "infrastructure_failure",
+  "failure_category": "environment",
+  "turns": 29,
+  "validations": null,
+  "usage": {
+    "prompt_tokens": 2035790,
+    "completion_tokens": 66935,
+    "total_tokens": 2102725
+  },
+  "timing": {
+    "total": 3403.6086938381195
+  },
+  "semantic_review": "not_reviewed"
+}

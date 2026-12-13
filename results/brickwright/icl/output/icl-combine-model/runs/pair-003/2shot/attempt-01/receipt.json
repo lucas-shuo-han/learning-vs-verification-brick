@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-003",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-003\\2shot\\attempt-01\\records\\20261121-172048-a-white-duck-knight-dc162df0",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 65,
+    "responses": 65,
+    "assets": 91,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 65,
+  "validations": 20,
+  "usage": {
+    "prompt_tokens": 10647060,
+    "completion_tokens": 164009,
+    "total_tokens": 10811069,
+    "cost_usd": 0.272214,
+    "known_cost_usd": 0.272214,
+    "prompt_tokens_details": {
+      "cached_tokens": 10607872
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 152318,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1085.633,
+    "llm": 995.35,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 11.983,
+      "write_build": 0.014,
+      "validate": 25.109,
+      "edit_build": 0.427,
+      "multi_edit_build": 0.163,
+      "render": 42.411,
+      "finalize": 6.286
+    },
+    "other": 3.887
+  },
+  "semantic_review": "not_reviewed"
+}

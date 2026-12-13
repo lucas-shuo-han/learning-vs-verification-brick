@@ -1,0 +1,402 @@
+diff --git a/.gitignore b/.gitignore
+index 29a9195..5982e8d 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -11,6 +11,9 @@ wheels/
+ 
+ # Virtual environments
+ .venv
++.venv-ds/
++.uv-cache/
++.tmp/
+ 
+ # IDE files
+ .idea
+@@ -29,3 +32,7 @@ mutants/
+ 
+ # LEGO model records
+ records/
++ldraw/
++ldraw-library/
++temp/
++output/
+diff --git a/packages/bricklayer/src/bricklayer/docs/utils.py b/packages/bricklayer/src/bricklayer/docs/utils.py
+index 1c7dc6e..3518042 100644
+--- a/packages/bricklayer/src/bricklayer/docs/utils.py
++++ b/packages/bricklayer/src/bricklayer/docs/utils.py
+@@ -493,7 +493,7 @@ _QUALIFIED = re.compile(r"\b(?:[a-z]\w*\.)+(\w+)")
+ _ENUM_REPR = re.compile(r"<(\w+\.\w+): [^>]*>")
+ # Reduce ``<function f at 0x...>`` and ``<class 'm.C'>`` reprs to their name
+ _OBJECT_REPR = re.compile(
+-    r"<(?:class|function|built-in function) '?([\w.]+)'?(?: at 0x[0-9a-f]+)?>"
++    r"<(?:class|function|built-in function) '?([\w.]+)'?(?: at 0x[0-9a-fA-F]+)?>"
+ )
+ 
+ 
+diff --git a/packages/brickwright/src/brickwright/driver/completion.py b/packages/brickwright/src/brickwright/driver/completion.py
+index 73920d4..77d0fb1 100644
+--- a/packages/brickwright/src/brickwright/driver/completion.py
++++ b/packages/brickwright/src/brickwright/driver/completion.py
+@@ -4,8 +4,10 @@ Kept in its own module so the loop and the critique step can each bind (and test
+ can each patch) ``litellm_complete`` independently, without an import cycle.
+ """
+ 
++import os
+ from collections.abc import Callable, Iterable
+ from typing import Any
++from urllib.parse import urlparse
+ 
+ 
+ def litellm_complete() -> Callable[..., Any]:
+@@ -17,8 +19,16 @@ def litellm_complete() -> Callable[..., Any]:
+     litellm.modify_params = True
+ 
+     def complete(**kwargs: Any) -> Any:
+-        routed = _route(kwargs)
+-        response = litellm.completion(**routed)
++        routed: dict[str, Any] = _route(kwargs)
++        tools = routed.get("tools")
++        if tools and all(tool.get("type") == "function" for tool in tools):
++            # LiteLLM 1.106.3 imports optional MCP proxy dependencies even for
++            # ordinary function tools. BrickWright executes these tools locally.
++            routed = {**routed, "_skip_mcp_handler": True}
++        response: Any = litellm.completion(**routed)
++        if (kwargs.get("model") or "").startswith("local/"):
++            # The local route accepts only loopback servers; no provider API fee.
++            response._hidden_params["response_cost"] = 0.0
+         if (routed.get("model") or "").startswith("openai/responses/"):
+             return _merge_choices(response)
+         return response
+@@ -33,7 +43,7 @@ def bad_request_error() -> type[Exception]:
+ 
+ 
+ def _route(kwargs: dict[str, Any]) -> dict[str, Any]:
+-    """Configure Claude prefix caching and OpenAI's Responses API bridge.
++    """Route DeepSeek credentials, Claude caching, and OpenAI's Responses bridge.
+ 
+     OpenAI rejects function tools alongside reasoning for gpt-6 on
+     ``/v1/chat/completions``, and litellm doesn't list ``reasoning_effort`` among
+@@ -41,6 +51,58 @@ def _route(kwargs: dict[str, Any]) -> dict[str, Any]:
+     prompts automatically, and litellm's injected cache breakpoints defeat that.
+     """
+     model = kwargs.get("model") or ""
++    if model.startswith("local/"):
++        api_base = os.environ.get(
++            "BRICKWRIGHT_LOCAL_API_BASE", "http://127.0.0.1:11435/v1"
++        )
++        if urlparse(api_base).hostname not in {"localhost", "127.0.0.1", "::1"}:
++            raise ValueError("Local inference requires a loopback API endpoint.")
++        routed = {
++            **kwargs,
++            "model": f"openai/{model.removeprefix('local/')}",
++            "api_base": api_base,
++            "api_key": "local",
++            "reasoning_effort": kwargs.get("reasoning_effort", "none"),
++            "allowed_openai_params": ["reasoning_effort"],
++            "max_tokens": int(os.environ.get("BRICKWRIGHT_LOCAL_MAX_TOKENS", "8192")),
++            "temperature": 0.6,
++            "input_cost_per_token": 0.0,
++            "output_cost_per_token": 0.0,
++        }
++        routed.pop("cache_control_injection_points", None)
++        return routed
++    if model in {
++        "deepseek-flash",
++        "deepseek/deepseek-flash",
++        "openai/deepseek-flash",
++        "deepseek-v4-flash",
++        "deepseek/deepseek-v4-flash",
++        "openai/deepseek-v4-flash",
++    }:
++        api_key = kwargs.get("api_key") or os.environ.get("DS_API")
++        if not api_key:
++            raise ValueError(f"Set DS_API before calling {model}.")
++        api_base = (
++            kwargs.get("api_base")
++            or os.environ.get("DS_API_BASE")
++            or "https://api.deepseek.com"
++        )
++        routed = {
++            **kwargs,
++            "model": f"openai/{model.split('/')[-1]}",
++            "api_key": api_key,
++            "api_base": api_base,
++        }
++        if api_base.rstrip("/") in {
++            "https://api.deepseek.com",
++            "https://api.deepseek.com/v1",
++        }:
++            # Conservative budget estimate: peak rates, every input token uncached.
++            # Verified 2026-11-21: https://api-docs.deepseek.com/quick_start/pricing/
++            # Custom prices let LiteLLM price this alias without a cost-map entry.
++            routed.setdefault("input_cost_per_token", 0.30 / 1_000_000)
++            routed.setdefault("output_cost_per_token", 1.20 / 1_000_000)
++        return routed
+     if model.removeprefix("anthropic/").startswith("claude-"):
+         # Keep the static prefix reusable across builds, and cache the growing
+         # conversation through the latest tool result or rendered image.
+diff --git a/packages/brickwright/src/brickwright/driver/loop.py b/packages/brickwright/src/brickwright/driver/loop.py
+index 2fb48fb..8d39f14 100644
+--- a/packages/brickwright/src/brickwright/driver/loop.py
++++ b/packages/brickwright/src/brickwright/driver/loop.py
+@@ -36,6 +36,10 @@ from .transcript import Transcript
+ class AgentRuntime:
+     """The prompt and tool surface used by a builder pass."""
+ 
++    def initial_messages(self, record: Record, config: Config) -> list[dict[str, Any]]:
++        """Seed the conversation; experiments may insert demonstrations here."""
++        return [self.system_message(config), user_message(record)]
++
+     def system_message(self, config: Config) -> dict[str, Any]:
+         return system_message(config)
+ 
+@@ -107,8 +111,8 @@ def run_agent(
+                 narrator=narrator,
+                 runtime=runtime or AgentRuntime(),
+             )
+-            transcript.append(run.runtime.system_message(config))
+-            transcript.append(user_message(record))
++            for message in run.runtime.initial_messages(record, config):
++                transcript.append(message)
+ 
+             _run_builder_pass(run)
+             last_critique = _run_critique_loop(run)
+diff --git a/packages/brickwright/src/brickwright/driver/transcript.py b/packages/brickwright/src/brickwright/driver/transcript.py
+index e2bda06..218d985 100644
+--- a/packages/brickwright/src/brickwright/driver/transcript.py
++++ b/packages/brickwright/src/brickwright/driver/transcript.py
+@@ -25,7 +25,7 @@ class Transcript:
+         self._path = Path(path)
+         # Everything written, for the pretty copy.
+         self._logged: list[dict[str, Any]] = []
+-        self._file = self._path.open("w")
++        self._file = self._path.open("w", encoding="utf-8")
+ 
+     def __enter__(self) -> Self:
+         return self
+@@ -57,7 +57,8 @@ class Transcript:
+         self._file.close()
+         pretty_path = self._path.with_name(self._path.stem + ".pretty.json")
+         pretty_path.write_text(
+-            json.dumps(self._logged, indent=2, ensure_ascii=False) + "\n"
++            json.dumps(self._logged, indent=2, ensure_ascii=False) + "\n",
++            encoding="utf-8",
+         )
+ 
+     def _log(self, entry: dict[str, Any]) -> None:
+diff --git a/packages/brickwright/src/brickwright/record.py b/packages/brickwright/src/brickwright/record.py
+index d0b0e6a..fad1169 100644
+--- a/packages/brickwright/src/brickwright/record.py
++++ b/packages/brickwright/src/brickwright/record.py
+@@ -374,7 +374,8 @@ class Record:
+ 
+     def write_build(self, source: str) -> None:
+         changed = self.build_path.exists() and self.read_build() != source
+-        self.build_path.write_text(source)
++        # Match read_build's UTF-8 byte semantics without Windows newline expansion.
++        self.build_path.write_bytes(source.encode("utf-8"))
+         if changed and self.meta_path.exists():
+             self.clear_exports()
+             self.report_path.unlink(missing_ok=True)
+@@ -450,7 +451,7 @@ class Record:
+     def add_snapshot(self, source: str, report_json: str) -> Snapshot:
+         """Archive a build's source and its report as the next numbered snapshot."""
+         snapshot = Snapshot(_next_numbered_dir(self.snapshots_dir))
+-        snapshot.build_path.write_text(source)
++        snapshot.build_path.write_bytes(source.encode("utf-8"))
+         snapshot.report_path.write_text(report_json)
+         return snapshot
+ 
+diff --git a/packages/brickwright/tests/driver/test_completion.py b/packages/brickwright/tests/driver/test_completion.py
+index 658011f..5d8c6ea 100644
+--- a/packages/brickwright/tests/driver/test_completion.py
++++ b/packages/brickwright/tests/driver/test_completion.py
+@@ -9,6 +9,90 @@ import pytest
+ from brickwright.driver.completion import litellm_complete
+ 
+ 
++@pytest.mark.parametrize("model", ["deepseek-flash", "deepseek-v4-flash"])
++def test_deepseek_function_tools_reach_chat_api_without_mcp(monkeypatch, model):
++    import httpx
++    from litellm._service_logger import ServiceLogging
++    from openai import OpenAI
++
++    # Telemetry creates an asyncio socketpair, unavailable in restricted hosts.
++    # Keep this transport test focused on the actual chat request and response.
++    monkeypatch.setattr(ServiceLogging, "service_success_hook", lambda *a, **kw: None)
++    monkeypatch.setenv("DS_API", "test-key")
++    monkeypatch.delenv("DS_API_BASE", raising=False)
++    requests = []
++
++    def respond(request):
++        import json
++
++        requests.append(json.loads(request.content))
++        return httpx.Response(
++            200,
++            json={
++                "id": "test-completion",
++                "object": "chat.completion",
++                "created": 1,
++                "model": model,
++                "choices": [
++                    {
++                        "index": 0,
++                        "message": {
++                            "role": "assistant",
++                            "content": None,
++                            "tool_calls": [
++                                {
++                                    "id": "call-validate",
++                                    "type": "function",
++                                    "function": {
++                                        "name": "validate",
++                                        "arguments": "{}",
++                                    },
++                                }
++                            ],
++                        },
++                        "finish_reason": "tool_calls",
++                    }
++                ],
++                "usage": {
++                    "prompt_tokens": 10,
++                    "completion_tokens": 5,
++                    "total_tokens": 15,
++                },
++            },
++        )
++
++    tools = [
++        {
++            "type": "function",
++            "function": {
++                "name": "validate",
++                "parameters": {"type": "object", "properties": {}},
++            },
++        }
++    ]
++    with OpenAI(
++        api_key="test-key",
++        base_url="https://api.deepseek.com",
++        http_client=httpx.Client(transport=httpx.MockTransport(respond)),
++    ) as client:
++        response = litellm_complete()(
++            model=model,
++            messages=[{"role": "user", "content": "Validate the build."}],
++            tools=tools,
++            tool_choice="auto",
++            client=client,
++            timeout=2,
++            num_retries=0,
++        )
++
++    assert len(requests) == 1
++    assert requests[0]["model"] == model
++    assert requests[0]["tools"] == tools
++    assert response.choices[0].message.tool_calls[0].function.name == "validate"
++    # Unknown model aliases still need a finite estimate for the budget tracker.
++    assert response._hidden_params["response_cost"] == pytest.approx(9e-6)
++
++
+ @pytest.fixture
+ def fake_litellm(monkeypatch):
+     """Stand in for litellm, recording the kwargs each completion call receives."""
+diff --git a/packages/brickwright/tests/driver/test_gallery.py b/packages/brickwright/tests/driver/test_gallery.py
+index 982bd79..37a6da4 100644
+--- a/packages/brickwright/tests/driver/test_gallery.py
++++ b/packages/brickwright/tests/driver/test_gallery.py
+@@ -16,7 +16,9 @@ def buf() -> io.StringIO:
+ @pytest.fixture
+ def console(buf) -> Console:
+     """A rich console writing plain text to an in-memory buffer."""
+-    return Console(file=buf, force_terminal=False, no_color=True, width=100)
++    return Console(
++        file=buf, force_terminal=False, no_color=True, width=100, legacy_windows=False
++    )
+ 
+ 
+ def test_includes_every_tool_label(console, buf):
+@@ -45,4 +47,4 @@ def test_print_gallery_regression(console, buf, file_regression):
+     """Regression test for a specific gallery output."""
+     print_gallery(console)
+     out = buf.getvalue()
+-    file_regression.check(out)
++    file_regression.check(out.replace("records\\", "records/"))
+diff --git a/packages/brickwright/tests/driver/test_narration.py b/packages/brickwright/tests/driver/test_narration.py
+index 1e271a7..08a326a 100644
+--- a/packages/brickwright/tests/driver/test_narration.py
++++ b/packages/brickwright/tests/driver/test_narration.py
+@@ -161,7 +161,7 @@ class TestLifecycle:
+         record = Record.create(config, prompt="x")
+         result = RunReport(done=True, validations=0, turns=1, usage=Usage())
+         Narrator(console).run_finished(record, result)
+-        assert "runs[/x]" in buf.getvalue()
++        assert str(record.path) in buf.getvalue()
+ 
+     def test_summary_panel_does_not_mark_a_stalled_run_valid(
+         self, record, console, buf
+diff --git a/packages/brickwright/tests/driver/test_transcript.py b/packages/brickwright/tests/driver/test_transcript.py
+index 4e9df9c..101231c 100644
+--- a/packages/brickwright/tests/driver/test_transcript.py
++++ b/packages/brickwright/tests/driver/test_transcript.py
+@@ -1,6 +1,7 @@
+ """Tests for the conversation transcript: the live message list and its log."""
+ 
+ import json
++from pathlib import Path
+ 
+ import pytest
+ 
+@@ -8,6 +9,29 @@ from brickwright.driver.transcript import Transcript
+ 
+ 
+ class TestTranscript:
++    def test_unicode_logs_use_utf8_even_with_gbk_platform_default(
++        self, tmp_path, monkeypatch
++    ):
++        original_open = Path.open
++
++        def gbk_default(path, mode="r", *args, **kwargs):
++            if "b" not in mode and not args and not kwargs.get("encoding"):
++                kwargs["encoding"] = "gbk"
++            return original_open(path, mode, *args, **kwargs)
++
++        monkeypatch.setattr(Path, "open", gbk_default)
++        path = tmp_path / "messages.jsonl"
++        message = {
++            "role": "assistant",
++            "content": "diameter: \u2300; \u4e2d\u6587; \U0001f9f1",
++        }
++        with Transcript(path) as transcript:
++            transcript.append(message)
++
++        assert json.loads(path.read_bytes().decode("utf-8")) == message
++        pretty = path.with_name("messages.pretty.json")
++        assert json.loads(pretty.read_bytes().decode("utf-8")) == [message]
++
+     def test_messages_holds_appended_messages_in_order(self, tmp_path):
+         transcript = Transcript(tmp_path / "messages.jsonl")
+         transcript.append({"role": "system", "content": "sys"})
+diff --git a/packages/brickwright/tests/test_record.py b/packages/brickwright/tests/test_record.py
+index d8e09aa..9920431 100644
+--- a/packages/brickwright/tests/test_record.py
++++ b/packages/brickwright/tests/test_record.py
+@@ -33,6 +33,17 @@ class TestMetaUpdate:
+             rec.update_meta(bogus="nope")
+ 
+ 
++@pytest.mark.parametrize("newline", ["\n", "\r\n"])
++def test_build_and_snapshot_preserve_unicode_and_line_endings(record, newline):
++    source = newline.join(["# diameter: \u2300; \u4e2d\u6587", "x = 1", ""])
++    record.write_build(source)
++    assert record.read_build() == source
++    assert record.build_path.read_bytes() == source.encode("utf-8")
++    snapshot = record.add_snapshot(source, "{}")
++    assert snapshot.read_build() == source
++    assert snapshot.build_path.read_bytes() == source.encode("utf-8")
++
++
+ @pytest.mark.parametrize("directory", ["snapshots_dir", "viewpoints_dir"])
+ def test_numbered_history_continues_after_gaps(record, directory):
+     parent = getattr(record, directory)

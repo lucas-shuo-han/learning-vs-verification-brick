@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-009",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-009\\0shot\\attempt-01\\records\\20261121-210033-a-red-steam-locomotive-3aab4830",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 68,
+    "responses": 68,
+    "assets": 479,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 68,
+  "validations": 16,
+  "usage": {
+    "prompt_tokens": 9718380,
+    "completion_tokens": 155375,
+    "total_tokens": 9873755,
+    "cost_usd": 0.254539,
+    "known_cost_usd": 0.254539,
+    "prompt_tokens_details": {
+      "cached_tokens": 9685120
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 129853,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 3664.823,
+    "llm": 1250.729,
+    "tools": {
+      "read_build": 0.024,
+      "explore": 17.045,
+      "write_build": 0.081,
+      "validate": 26.087,
+      "multi_edit_build": 0.767,
+      "edit_build": 0.169,
+      "render": 2338.352,
+      "finalize": 28.062
+    },
+    "other": 3.507
+  },
+  "semantic_review": "not_reviewed"
+}

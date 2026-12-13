@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a car?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "attribute",
+      "question": "Is the car open-cockpit?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a hamburger bun body?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "attribute",
+      "question": "Does the hamburger bun body have sesame seeds?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a patty?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "attribute",
+      "question": "Is the patty brown?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there cheese?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "attribute",
+      "question": "Is the cheese yellow?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there lettuce?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "attribute",
+      "question": "Is the lettuce green?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q11",
+      "type": "relation",
+      "question": "Does the car have the hamburger bun body?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "relation",
+      "question": "Does the hamburger bun body contain the patty?",
+      "dependencies": [
+        "q3",
+        "q5"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "relation",
+      "question": "Does the hamburger bun body contain the cheese?",
+      "dependencies": [
+        "q3",
+        "q7"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "relation",
+      "question": "Does the hamburger bun body contain the lettuce?",
+      "dependencies": [
+        "q3",
+        "q9"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "entity",
+      "question": "Is there a duck head?",
+      "dependencies": []
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the duck head giant?",
+      "dependencies": [
+        "q15"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the duck head yellow?",
+      "dependencies": [
+        "q15"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "entity",
+      "question": "Is there a beak?",
+      "dependencies": []
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the beak orange?",
+      "dependencies": [
+        "q18"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Does the duck head have the beak?",
+      "dependencies": [
+        "q15",
+        "q18"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "relation",
+      "question": "Does the duck head form the front of the car?",
+      "dependencies": [
+        "q15",
+        "q1"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "entity",
+      "question": "Are there pickle slices?",
+      "dependencies": []
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Are there four pickle slices?",
+      "dependencies": [
+        "q22"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Are the pickle slices thick?",
+      "dependencies": [
+        "q22"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Are the pickle slices green?",
+      "dependencies": [
+        "q22"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Do the pickle slices serve as wheels for the car?",
+      "dependencies": [
+        "q22",
+        "q1"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "entity",
+      "question": "Is there a top-bun cockpit?",
+      "dependencies": []
+    },
+    {
+      "key": "q28",
+      "type": "entity",
+      "question": "Is there a sponge?",
+      "dependencies": []
+    },
+    {
+      "key": "q29",
+      "type": "attribute",
+      "question": "Is the sponge yellow?",
+      "dependencies": [
+        "q28"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "entity",
+      "question": "Is there a starfish?",
+      "dependencies": []
+    },
+    {
+      "key": "q31",
+      "type": "attribute",
+      "question": "Is the starfish pink?",
+      "dependencies": [
+        "q30"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Are the sponge and starfish side by side?",
+      "dependencies": [
+        "q28",
+        "q30"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Is the sponge in the top-bun cockpit?",
+      "dependencies": [
+        "q28",
+        "q27"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Is the starfish in the top-bun cockpit?",
+      "dependencies": [
+        "q30",
+        "q27"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "entity",
+      "question": "Are there seats?",
+      "dependencies": []
+    },
+    {
+      "key": "q36",
+      "type": "entity",
+      "question": "Is there an umbrella?",
+      "dependencies": []
+    },
+    {
+      "key": "q37",
+      "type": "attribute",
+      "question": "Is the umbrella black?",
+      "dependencies": [
+        "q36"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Is the umbrella behind the seats?",
+      "dependencies": [
+        "q36",
+        "q35"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "relation",
+      "question": "Do the sponge and starfish have seats?",
+      "dependencies": [
+        "q28",
+        "q30",
+        "q35"
+      ]
+    }
+  ]
+}

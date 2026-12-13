@@ -1,0 +1,112 @@
+{
+  "id": "20261121-195316-a-bright-yellow-delivery-71aaef31",
+  "created": "2026-11-21T19:53:16-08:00",
+  "status": "valid",
+  "validated_source_sha256": "d632bad973e0efa0e0744062a9cd5ae426ab72ac223db1ec545162582c9ec58b",
+  "exported_source_sha256": "d632bad973e0efa0e0744062a9cd5ae426ab72ac223db1ec545162582c9ec58b",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A bright-yellow delivery spaceship has the rounded hull of a submarine, red-rimmed circular portholes, and a cluster of bent periscopes on top. Three red tail fins surround its rear engine, and a large propeller projects from the back. A long-haired pilot peers from an open upper hatch. A short solid gray cradle supports the belly.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 57,
+  "validations": 13,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1,
+      "ValueError": 2
+    },
+    "failing_checks": {
+      "no_floating": 1,
+      "no_collisions": 4,
+      "connected": 1,
+      "bright yellow hull dominates": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 5,
+    "explore": 19,
+    "write_build": 2,
+    "edit_build": 7,
+    "validate": 13,
+    "multi_edit_build": 8,
+    "render": 9,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1820.556,
+    "llm": 997.124,
+    "tools": {
+      "read_build": 0.015,
+      "explore": 22.395,
+      "write_build": 0.037,
+      "edit_build": 0.119,
+      "validate": 18.034,
+      "multi_edit_build": 0.166,
+      "render": 740.767,
+      "finalize": 36.657
+    },
+    "other": 5.242
+  },
+  "usage": {
+    "prompt_tokens": 8970003,
+    "completion_tokens": 158581,
+    "total_tokens": 9128584,
+    "cost_usd": 0.257106,
+    "known_cost_usd": 0.257106,
+    "prompt_tokens_details": {
+      "cached_tokens": 8925824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 141663,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

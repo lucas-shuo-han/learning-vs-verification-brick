@@ -1,0 +1,111 @@
+{
+  "id": "20261121-204947-a-squat-green-frog-d44ac3fa",
+  "created": "2026-11-21T20:49:47-08:00",
+  "status": "valid",
+  "validated_source_sha256": "8d27b87c7b54eb45a083a935106509b0940feabff71aa74be56a5a13e323ab27",
+  "exported_source_sha256": "8d27b87c7b54eb45a083a935106509b0940feabff71aa74be56a5a13e323ab27",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A squat green frog mech stands on six short mechanical crab legs with broad webbed feet. Two bulbous eyes rise above its wide mouth cockpit, where a small frog pilot sits. One front arm ends in an enormous red crab claw; the other has a smaller claw holding a gray rock. The limbs form an asymmetric but supported stance.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 89,
+  "validations": 25,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 5
+    },
+    "failing_checks": {
+      "no_floating": 4,
+      "no_collisions": 5,
+      "connected": 5,
+      "squat and wide": 1
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 3,
+    "explore": 15,
+    "write_build": 5,
+    "validate": 25,
+    "multi_edit_build": 13,
+    "edit_build": 10,
+    "render": 21,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 5038.02,
+    "llm": 1956.269,
+    "tools": {
+      "read_build": 0.01,
+      "explore": 18.416,
+      "write_build": 0.168,
+      "validate": 35.531,
+      "multi_edit_build": 0.342,
+      "edit_build": 0.223,
+      "render": 2934.463,
+      "finalize": 89.079
+    },
+    "other": 3.519
+  },
+  "usage": {
+    "prompt_tokens": 18508099,
+    "completion_tokens": 225581,
+    "total_tokens": 18733680,
+    "cost_usd": 0.395351,
+    "known_cost_usd": 0.395351,
+    "prompt_tokens_details": {
+      "cached_tokens": 18461824
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 203245,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

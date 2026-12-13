@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there an engine?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a face?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a chimney?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a lower frame?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a first minecart?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a second minecart?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a railway base?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a creature?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a cube?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Are there toy blocks?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Is there a teddy bear?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "entity",
+      "question": "Is there a grass patch?",
+      "dependencies": []
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the engine blue?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Is the engine little?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the face cheerful?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "relation",
+      "question": "Is the face on the engine?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the chimney black?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "relation",
+      "question": "Is the chimney on the engine?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the lower frame red?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "relation",
+      "question": "Is the lower frame on the engine?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Are there two minecarts?",
+      "dependencies": [
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the first minecart gray?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the second minecart gray?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the railway base straight?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "relation",
+      "question": "Are the first and second minecarts on the same railway base?",
+      "dependencies": [
+        "q5",
+        "q6",
+        "q7"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Does the engine pull the first and second minecarts?",
+      "dependencies": [
+        "q1",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "attribute",
+      "question": "Is the creature square?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Is the creature green?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Does the creature have four legs?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "attribute",
+      "question": "Are the creature's legs short?",
+      "dependencies": [
+        "q8",
+        "q29"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Does the creature ride in the first minecart?",
+      "dependencies": [
+        "q8",
+        "q5"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "attribute",
+      "question": "Is the cube red?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "attribute",
+      "question": "Is the cube white?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "attribute",
+      "question": "Are the toy blocks colorful?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "attribute",
+      "question": "Is the teddy bear tiny?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Does the second minecart carry the cube?",
+      "dependencies": [
+        "q6",
+        "q9"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Does the second minecart carry the toy blocks?",
+      "dependencies": [
+        "q6",
+        "q10"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Does the second minecart carry the teddy bear?",
+      "dependencies": [
+        "q6",
+        "q11"
+      ]
+    },
+    {
+      "key": "q39",
+      "type": "attribute",
+      "question": "Is the grass patch blocky?",
+      "dependencies": [
+        "q12"
+      ]
+    },
+    {
+      "key": "q40",
+      "type": "relation",
+      "question": "Does the grass patch border the railway base?",
+      "dependencies": [
+        "q12",
+        "q7"
+      ]
+    }
+  ]
+}

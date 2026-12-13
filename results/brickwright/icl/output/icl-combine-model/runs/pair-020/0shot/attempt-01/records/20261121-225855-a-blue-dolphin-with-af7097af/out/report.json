@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "source_sha256": "4c0275a553ad567755253dc28f356803bb785b88eb39c3ba0e6aedcbad0daca4",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dolphin present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dolphin is blue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "rainbow has six colours",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "rounded pink tentacles",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "orange clownfish in the anemone",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dolphin leaps above the anemone",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "white spray supports the dolphin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "white clouds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "part budget",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 16.0,
+    "depth": 16.0,
+    "height": 8.833333333333334
+  },
+  "brick_count": 305,
+  "stdout": ""
+}

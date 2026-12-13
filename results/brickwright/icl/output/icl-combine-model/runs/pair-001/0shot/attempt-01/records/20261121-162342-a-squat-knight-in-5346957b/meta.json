@@ -1,0 +1,110 @@
+{
+  "id": "20261121-162342-a-squat-knight-in-5346957b",
+  "created": "2026-11-21T16:23:42-08:00",
+  "status": "valid",
+  "validated_source_sha256": "3c6ef048e116dc10fe3672ac3ad7c02ef2b317fb4c513b6c907cd66e5a448372",
+  "exported_source_sha256": "3c6ef048e116dc10fe3672ac3ad7c02ef2b317fb4c513b6c907cd66e5a448372",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A squat knight in bright-blue armor sits on a dark metal throne whose tall back, armrests, and legs are formed from overlapping sword blades. His helmet has two large ivory horns, and a broad shovel rests against one armrest like a sword. Three shallow stone steps lead up to the low dais below the throne.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 200,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 101,
+  "validations": 24,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 4
+    },
+    "failing_checks": {
+      "no_floating": 3,
+      "no_collisions": 13,
+      "connected": 3
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 2,
+    "explore": 39,
+    "write_build": 9,
+    "edit_build": 8,
+    "validate": 24,
+    "multi_edit_build": 9,
+    "render": 9,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 1628.904,
+    "llm": 1514.307,
+    "tools": {
+      "read_build": 0.005,
+      "explore": 40.175,
+      "write_build": 0.143,
+      "edit_build": 0.147,
+      "validate": 29.339,
+      "multi_edit_build": 0.198,
+      "render": 37.78,
+      "finalize": 3.716
+    },
+    "other": 3.094
+  },
+  "usage": {
+    "prompt_tokens": 20292993,
+    "completion_tokens": 275505,
+    "total_tokens": 20568498,
+    "cost_usd": 0.472046,
+    "known_cost_usd": 0.472046,
+    "prompt_tokens_details": {
+      "cached_tokens": 20226048
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 231388,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

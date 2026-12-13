@@ -1,0 +1,50 @@
+{
+  "pair_id": "pair-007",
+  "condition": "2shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-007\\2shot\\attempt-01\\records\\20261121-173534-a-slender-red-dragon-c1892137",
+  "finalized": false,
+  "accepted": false,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 52,
+    "responses": 52,
+    "assets": 44,
+    "complete": true
+  },
+  "error": "Traceback (most recent call last):\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\experiments\\combine_runner.py\", line 139, in worker\n    result = loop.run_agent(record, config, runtime=runtime)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\driver\\loop.py\", line 104, in run_agent\n    with Transcript(record.messages_path) as transcript:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\driver\\transcript.py\", line 34, in __exit__\n    self.close()\n  File \"D:\\Desktop\\大四上\\deep neural network\\harness_project\\brickwright\\packages\\brickwright\\src\\brickwright\\driver\\transcript.py\", line 60, in close\n    json.dumps(self._logged, indent=2, ensure_ascii=False) + \"\\n\",\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\anaconda3\\envs\\brick\\Lib\\json\\__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"E:\\anaconda3\\envs\\brick\\Lib\\json\\encoder.py\", line 203, in encode\n    return ''.join(chunks)\n           ^^^^^^^^^^^^^^^\nMemoryError\n",
+  "stop_reason": "error",
+  "turns": 53,
+  "validations": 11,
+  "usage": {
+    "prompt_tokens": 7869385,
+    "completion_tokens": 183721,
+    "total_tokens": 8053106,
+    "cost_usd": 0.28125,
+    "known_cost_usd": 0.28125,
+    "prompt_tokens_details": {
+      "cached_tokens": 7823232
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 158499,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 1292.915,
+    "llm": 1222.892,
+    "tools": {
+      "read_build": 0.003,
+      "explore": 29.188,
+      "write_build": 0.188,
+      "validate": 13.01,
+      "multi_edit_build": 0.08,
+      "edit_build": 0.098,
+      "render": 23.605
+    },
+    "other": 3.851
+  },
+  "semantic_review": "not_reviewed"
+}

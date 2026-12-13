@@ -1,0 +1,111 @@
+{
+  "id": "20261121-195316-a-white-duck-knight-41ea1efe",
+  "created": "2026-11-21T19:53:16-08:00",
+  "status": "valid",
+  "validated_source_sha256": "32fc41ac86f66bc9e3e8fefb3471e33b64f05ca34f2896a08d3d700c5341990c",
+  "exported_source_sha256": "32fc41ac86f66bc9e3e8fefb3471e33b64f05ca34f2896a08d3d700c5341990c",
+  "finalized": true,
+  "stop_reason": "finalized",
+  "over_budget": false,
+  "prompt": "A white duck knight with severe black eyebrows stands on a curved black bench beneath an ornate arched streetlamp. He holds a green leek three times his height as a forward-pointing lance and carries a broad round leaf shield. Pale mushrooms grow beside one bench leg.\nUse at most 400 parts. Validate, render and inspect, then finalize.",
+  "prompt_image": null,
+  "generation": {
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "external": false,
+    "config": {
+      "model": "deepseek-v4-flash",
+      "effort": "none",
+      "max_validations": 50,
+      "max_turns": 100,
+      "max_cost": 2.0,
+      "build_timeout": 120.0,
+      "render_timeout": 300.0,
+      "request_timeout": 240.0,
+      "subagents_enabled": false,
+      "is_subagent": false,
+      "subagent_tiers": {
+        "openai": {
+          "smart": "openai/gpt-6-astra",
+          "balanced": "openai/gpt-6-sol",
+          "fast": "openai/gpt-6-luna"
+        },
+        "anthropic": {
+          "smart": "anthropic/claude-opus-4-8",
+          "balanced": "anthropic/claude-sonnet-5",
+          "fast": "anthropic/claude-haiku-4-5"
+        },
+        "google": {
+          "smart": "gemini/gemini-pro-latest",
+          "balanced": "gemini/gemini-flash-latest",
+          "fast": "gemini/gemini-flash-lite-latest"
+        }
+      },
+      "max_parallel_subagents": 4,
+      "subagent_max_turns": 100,
+      "subagent_max_cost": 1.0,
+      "max_critique_rounds": 0,
+      "critique_mode": "continue",
+      "critique_model": null,
+      "critique_effort": null,
+      "max_viewpoint_iterations": 6,
+      "viewpoint_model": null,
+      "viewpoint_effort": null
+    }
+  },
+  "turns": 80,
+  "validations": 21,
+  "validation_failures": {
+    "build_errors": {
+      "InvalidPartError": 1
+    },
+    "failing_checks": {
+      "no_floating": 3,
+      "no_collisions": 8,
+      "connected": 3,
+      "leek lance about three times duck height": 2
+    }
+  },
+  "critique_rounds": 0,
+  "tool_calls": {
+    "read_build": 4,
+    "explore": 14,
+    "write_build": 3,
+    "validate": 21,
+    "multi_edit_build": 13,
+    "render": 15,
+    "edit_build": 9,
+    "finalize": 1
+  },
+  "timing": {
+    "total": 4229.609,
+    "llm": 1497.044,
+    "tools": {
+      "read_build": 0.035,
+      "explore": 17.912,
+      "write_build": 0.057,
+      "validate": 31.153,
+      "multi_edit_build": 0.256,
+      "render": 2646.445,
+      "edit_build": 0.313,
+      "finalize": 30.955
+    },
+    "other": 5.439
+  },
+  "usage": {
+    "prompt_tokens": 17434347,
+    "completion_tokens": 221139,
+    "total_tokens": 17655486,
+    "cost_usd": 0.387014,
+    "known_cost_usd": 0.387014,
+    "prompt_tokens_details": {
+      "cached_tokens": 17376384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 197387,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "forked_from": null
+}

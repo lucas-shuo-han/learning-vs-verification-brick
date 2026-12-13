@@ -1,0 +1,69 @@
+{
+  "verified_against_saved_results": true,
+  "counts": {
+    "pairs": 20,
+    "latest_runs": 40,
+    "all_attempts": 45,
+    "vqa_builds": 37,
+    "paired_build_groups": 17,
+    "blind_judgments": 68
+  },
+  "generation": {
+    "0shot": {
+      "tasks": 20,
+      "finalized": 17,
+      "finalization_rate": 0.85,
+      "mean_turns_all": 80.75,
+      "mean_turns_finalized": 77.3529411764706,
+      "mean_turns_paired": 77.3529411764706,
+      "mean_turns_excluding_pilot": 79.6842105263158
+    },
+    "2shot": {
+      "tasks": 20,
+      "finalized": 20,
+      "finalization_rate": 1.0,
+      "mean_turns_all": 62.05,
+      "mean_turns_finalized": 62.05,
+      "mean_turns_paired": 60.529411764705884,
+      "mean_turns_excluding_pilot": 56.73684210526316
+    }
+  },
+  "semantic": {
+    "0shot": {
+      "scored_builds": 17,
+      "macro_gated_vqa": 0.9750182116190129,
+      "paired_builds": 17,
+      "paired_macro_gated_vqa": 0.9750182116190129,
+      "all_requirements_met": 13,
+      "all_requirements_met_rate_all_tasks": 0.65
+    },
+    "2shot": {
+      "scored_builds": 20,
+      "macro_gated_vqa": 0.9686516630943875,
+      "paired_builds": 17,
+      "paired_macro_gated_vqa": 0.979605671751911,
+      "all_requirements_met": 11,
+      "all_requirements_met_rate_all_tasks": 0.55
+    }
+  },
+  "blind": {
+    "align": {
+      "pairs": 17,
+      "judgments": 34,
+      "few_shot_unanimous_wins": 5,
+      "zero_shot_unanimous_wins": 6,
+      "order_disagreements": 6,
+      "few_shot_vote_share": 0.47058823529411764,
+      "zero_shot_vote_share": 0.5294117647058824
+    },
+    "design": {
+      "pairs": 17,
+      "judgments": 34,
+      "few_shot_unanimous_wins": 5,
+      "zero_shot_unanimous_wins": 7,
+      "order_disagreements": 5,
+      "few_shot_vote_share": 0.4411764705882353,
+      "zero_shot_vote_share": 0.5588235294117647
+    }
+  }
+}

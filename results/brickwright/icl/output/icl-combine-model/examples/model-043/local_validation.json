@@ -1,0 +1,80 @@
+{
+  "task": "model-043",
+  "ok": true,
+  "parts": 144,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-043\\20261121-161911-a-bright-blue-balloon-9c9a224f",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "b287e1db2b2ce1430105bd0e64db1a2fa106cfb2d0a8bf7633b87c2eb17831f0",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "part budget",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "four anchored legs",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two upright ears",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "raised tail",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "long muzzle",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "wide stable plinth",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "blue rounded balloon segments",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "four stud-anchored feet",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 16.0,
+        "depth": 20.0,
+        "height": 14.833333333333334
+      },
+      "brick_count": 144,
+      "stdout": ""
+    }
+  }
+}

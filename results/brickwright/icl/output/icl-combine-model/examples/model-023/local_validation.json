@@ -1,0 +1,65 @@
+{
+  "task": "model-023",
+  "ok": true,
+  "parts": 111,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-023\\20261121-161837-a-toy-locomotive-and-14fe2508",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "93b069e0135ad752bdaa288435610c8d4d18ddce45c873742c09c17f576f3ad6",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Ten decorative wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two vehicles on shared low base",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Stacked boiler and chimney",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Four bold toy colors",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 24.0,
+        "depth": 8.4,
+        "height": 7.333333333333333
+      },
+      "brick_count": 111,
+      "stdout": ""
+    }
+  }
+}

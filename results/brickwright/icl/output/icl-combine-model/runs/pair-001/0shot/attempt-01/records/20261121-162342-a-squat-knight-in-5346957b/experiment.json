@@ -1,0 +1,64 @@
+{
+  "pair": {
+    "pair_id": "pair-001",
+    "source_ids": [
+      "model-002",
+      "model-005"
+    ],
+    "target_prompt": "A squat knight in bright-blue armor sits on a dark metal throne whose tall back, armrests, and legs are formed from overlapping sword blades. His helmet has two large ivory horns, and a broad shovel rests against one armrest like a sword. Three shallow stone steps lead up to the low dais below the throne."
+  },
+  "condition": "0shot",
+  "examples": [
+    {
+      "task": "model-002",
+      "prompt": "A squat knight in bright-blue armor wears a helmet with two large ivory horns. He grips a broad shovel like a sword, with one foot planted on a small mound of dirt containing a red gem.",
+      "code": "import bricklayer as bl\nfrom brickwright import TestContext\n\nBLUE=bl.Color.BLUE\nEDGE=bl.Color.MEDIUM_AZURE\nDARK=bl.Color.DARK_BLUE\nSILVER=bl.Color.LIGHT_BLUISH_GRAY\n\ndef create_build():\n    b=bl.LegoBuild()\n    def put(pid,col,x,y,z,name=None,rot=bl.Rotation.DEG_0):\n        return b.add(bl.Element(pid,col),(x,y,z),rotation=rot,name=name)\n    def box(x,y,z,w,d,h,c,name=None):\n        return b.add(bl.fill_box((0,0,0),(w,d,h),c),(x,y,z),name=name)\n    # Low, cross-bonded display terrain holds both feet and the shovel.\n    for x in (0,8):\n        put('3036',bl.Color.DARK_TAN,x,0,0)\n        put('3036',bl.Color.DARK_TAN,x,6,0)\n    for x in (0,4,8,12):\n        for y in (0,8):\n            b.add(bl.plate(4,4,bl.Color.REDDISH_BROWN),(x,y,1/3))\n    for x in (0,8):\n        put('3035',bl.Color.REDDISH_BROWN,x,4,1/3)\n    ground=2/3\n    # Small irregular dirt mound; the raised boot occupies its rear shoulder.\n    box(9,3,ground,6,6,1,bl.Color.REDDISH_BROWN,'dirt_mound')\n    for x in (9,11,13):\n        put('3039',bl.Color.DARK_TAN,x,1,ground)\n    for y in (3,5,7):\n        put('3039',bl.Color.DARK_TAN,15,y,ground,rot=bl.Rotation.DEG_90)\n    put('30385',bl.Color.TRANS_RED,14,3,ground+1,'red_gem')\n    put('3040b',bl.Color.DARK_ORANGE,14,5,ground+1)\n    # The two broad boots and short, asymmetrically bent legs.\n    for x,z,label in ((5,ground,'grounded'),(10,ground+1,'raised')):\n        box(x,5,z,3,3,1,DARK,label+'_boot')\n        for xx in range(x,x+3):\n            put('3040b',BLUE,xx,3,z)\n        box(x,5,z+1,3,3,4-z,BLUE,label+'_leg')\n        box(x,4,z+1,3,1,1,EDGE,label+'_knee')\n    box(5,4,5,8,4,1,DARK,'hip_armor')\n    box(6,5,6,6,4,1,BLUE)\n    box(6,5,7,6,4,1,BLUE)\n    box(6,5,8,6,4,1,BLUE)\n    box(6,5,9,6,4,1,BLUE)\n    # Belt wraps the front; a bright gold buckle is embedded in it.\n    box(6,4,6,2,1,1,bl.Color.BLACK)\n    box(8,4,6,2,1,1,bl.Color.PEARL_GOLD,'buckle')\n    box(10,4,6,2,1,1,bl.Color.BLACK)\n    # Breastplate, projecting slightly ahead of the torso.\n    box(7,4,7,4,1,2,BLUE,'breastplate')\n    put('3037',EDGE,7,3,9)\n    # Thick pauldrons and gauntlets: one arm reaches the shovel shaft.\n    box(4,5,8,2,3,1,BLUE,'weapon_shoulder')\n    box(12,5,8,2,3,1,BLUE,'free_shoulder')\n    for x in (4,12):\n        put('3039',EDGE,x,5,9)\n        put('3004',BLUE,x,7,9)\n    box(4,5,7,2,2,1,DARK)\n    box(3,5,6,3,1,1,BLUE,'weapon_gauntlet')\n    put('3023',BLUE,3,4,7,rot=bl.Rotation.DEG_90)\n    box(12,5,7,2,2,1,DARK)\n    box(12,4,6,2,2,1,BLUE,'free_gauntlet')\n    # Six-stud-wide closed helmet with two deep, black eye slits.\n    box(6,6,10,6,3,1,BLUE,'helmet_jaw')\n    put('3005',BLUE,6,5,10)\n    put('3005',BLUE,11,5,10)\n    for x in (7,9):\n        cheek=put('11211',BLUE,x,5,10)\n        grille=bl.Element('2412b',DARK)\n        b.connect(grille,grille.find_connector('antistud',toward=bl.Direction.RIGHT),to=cheek.find_connector('stud',facing=bl.Direction.FRONT,toward=bl.Direction.RIGHT),target_rotation=bl.rotation_about(bl.Vec3(1,0,0),90))\n    box(4,6,11,10,2,1,BLUE)\n    box(6,8,11,6,1,1,BLUE)\n    for x in (6,10):\n        put('3023',BLUE,x,5,11)\n        put('3023',bl.Color.BLACK,x,5,11+1/3,'eye_'+str(x))\n        put('3023',BLUE,x,5,11+2/3)\n    put('3004',BLUE,8,5,11)\n    box(6,5,12,6,4,1,BLUE,'helmet_brow')\n    for x in (6,8,10):\n        put('3039',BLUE,x,5,13)\n        put('3039',BLUE,x,7,13,rot=bl.Rotation.DEG_180)\n    # Ivory horns sweep outward from reinforced blue temples and then up.\n    for x in (4,12):\n        box(x,6,12,2,2,1,bl.Color.WHITE,'horn_root_'+str(x))\n    for x in (2,12):\n        put('3020',bl.Color.WHITE,x,6,13,'horn_sweep_'+str(x))\n    for x in (2,14):\n        put('3941',bl.Color.WHITE,x,6,13+1/3)\n        cone=put('3942c',bl.Color.WHITE,x,6,14+1/3,'horn_'+str(x))\n        tip=bl.Element('59900',bl.Color.WHITE)\n        b.connect(tip,tip.find_connector('tube'),to=cone.find_connector('stud',facing=bl.Direction.UP),name='horn_tip_'+str(x))\n    # Broad shovel blade, silver cutting edge, and long wooden sword-like grip.\n    box(3,3,ground,2,1,1/3,SILVER,'shovel_edge')\n    box(1,3,1,4,1,2,SILVER,'shovel_blade')\n    put('3004',bl.Color.DARK_BLUISH_GRAY,3,3,3,'shovel_socket')\n    for z in (4,5):\n        put('3062b',bl.Color.REDDISH_BROWN,3,3,z,'shaft_'+str(z))\n    put('3022',BLUE,3,3,6,'gripping_fingers')\n    box(3,3,6+1/3,1,1,2/3,BLUE)\n    for z in (7,8):\n        put('3062b',bl.Color.REDDISH_BROWN,3,3,z)\n    put('3623',SILVER,2,3,9,'handle_bottom')\n    put('3005',SILVER,2,3,9+1/3)\n    put('3005',SILVER,4,3,9+1/3)\n    put('3623',SILVER,2,3,10+1/3,'handle_pommel')\n    # A few embedded stones tie the vignette together.\n    for x,y in ((1,8),(7,1),(3,10)):\n        put('3039',bl.Color.DARK_BLUISH_GRAY,x,y,ground)\n    return b\n\ndef run_tests():\n    build=create_build()\n    tests=TestContext(build)\n    tests.check_no_floating()\n    tests.check_no_collisions()\n    tests.check_connected(expected_components=1)\n    tests.check('at most 400 parts',build.brick_count<=400,str(build.brick_count))\n    tests.check('two large ivory horns',all('horn_tip_'+str(x) in build.names for x in (2,14)))\n    tests.check('raised foot on dirt',build.named('raised_boot').alignment_box[0].z == build.named('dirt_mound').alignment_box[1].z)\n    tests.check('red gem in mound',build.named('red_gem').content.color==bl.Color.TRANS_RED)\n    tests.check('broad shovel blade',build.named('shovel_blade').alignment_width==4)\n    return tests.report()\n"
+    },
+    {
+      "task": "model-005",
+      "prompt": "A dark metal throne stands on a low stone dais. Its tall back is a fan of overlapping sword blades, and more swords form the armrests and legs. Three shallow steps lead up to the empty seat.",
+      "code": "import bricklayer as bl\nfrom brickwright import TestContext\n\nC=bl.Color\n\ndef create_build():\n    b=bl.LegoBuild()\n    def box(a,z,color,name):\n        return b.add_raw(bl.fill_box(a,z,color),name=name)\n    # Interlocked low stone foundation; the three broad treads rise one plate each.\n    box((0,0,0),(18,18,1/3),C.DARK_BLUISH_GRAY,'foundation')\n    box((0,2,1/3),(18,18,2/3),C.LIGHT_BLUISH_GRAY,'step_two')\n    box((0,4,2/3),(18,18,1),C.DARK_BLUISH_GRAY,'step_three')\n    box((0,6,1),(18,18,4/3),C.LIGHT_BLUISH_GRAY,'dais')\n    # Smooth stone treads: the next tier stops behind each tiled strip.\n    for y,z in [(0,1/3),(2,2/3),(4,1)]:\n        for x in range(0,18,2):\n            b.add(bl.Element('3068b',C.DARK_TAN if (x+y)%10==0 else C.LIGHT_BLUISH_GRAY),(x,y,z),name=f'tread_{x}_{y}')\n    # Flagstones around the throne, leave structural attachment points exposed.\n    for y in range(6,18,2):\n        for x in range(0,18,2):\n            if 4<=x<14 and 8<=y<18: continue\n            b.add(bl.Element('3068b',C.DARK_BLUISH_GRAY if (x+2*y)%8==0 else C.LIGHT_BLUISH_GRAY),(x,y,4/3))\n    # Four load-bearing metal legs and a rigid lower seat frame.\n    for x in (5,11):\n        for y in (9,13):\n            box((x,y,4/3),(x+2,y+2,4),C.BLACK,f'leg_{x}_{y}')\n    box((5,9,4),(13,15,13/3),C.DARK_BLUISH_GRAY,'seat_frame')\n    for x in (5,7,9,11):\n        for y in (9,):\n            b.add(bl.Element('3068b',C.BLACK),(x,y,13/3),name=f'seat_tile_{x}_{y}')\n    # Behind the seat a stepped steel spine carries each clipped blade.\n    # Upper rank: each mounting brick is tied to its neighbours by the rear wall.\n    box((4,15,4/3),(14,17,6),C.BLACK,'rear_lower')\n    box((6,15,6),(12,17,7),C.BLACK,'rear_middle')\n    box((8,15,7),(10,17,8),C.BLACK,'rear_peak')\n    def fan_sword(x,y,z,angle,pid,name,color=C.PEARL_SILVER):\n        p=b.add(bl.Element('87087',C.BLACK),(x,y,z),name=name+'_mount')\n        clip=bl.Element('15712',C.DARK_BLUISH_GRAY)\n        ry=bl.rotation_about(bl.Vec3(0,1,0),angle)\n        cp=b.connect(clip,'antistud',to=p.find_connector('stud',facing=bl.Direction.FRONT),target_rotation=ry @ bl.rotation_about(bl.Vec3(1,0,0),90),name=name+'_clip')\n        e=bl.Element(pid,color)\n        return b.connect(e,'bar',to=cp.find_connector('clip'),target_rotation=ry @ bl.rotation_about(bl.Vec3(0,0,1),90),name=name)\n    for i,(x,z,a) in enumerate([(4,5,-32),(6,6,-17),(8,7,0),(10,6,17),(12,5,32)]):\n        fan_sword(x,14,z,a,'59',f'crown_sword_{i}')\n        # rear overhanging mount is secured underneath from the spine\n        box((x,14,13/3 if x>=5 else 4/3),(x+1,15,z),C.BLACK,f'crown_post_{i}')\n    for i,(x,z,a) in enumerate([(5,6,-25),(7,6,-10),(9,6,10),(11,6,25)]):\n        fan_sword(x,12,z,a,'48495',f'inner_sword_{i}',C.PEARL_TITANIUM)\n        box((x,12,13/3),(x+1,13,z),C.BLACK,f'inner_post_{i}')\n    # Raised metal arm rails, on substantial uprights alongside the empty seat.\n    for x in (4,13):\n        box((x,9,4/3),(x+1,13,5),C.BLACK,f'arm_structure_{x}')\n        for y in (9,10,12):\n            b.add(bl.Element('3070b',C.DARK_BLUISH_GRAY),(x,y,5))\n        box((x,11,5),(x+1,12,17/3),C.BLACK,f'arm_pommel_{x}')\n        top=b.add(bl.Element('15712',C.BLACK),(x,11,17/3),name=f'arm_clip_{x}')\n        b.connect(bl.Element('59',C.PEARL_SILVER),'bar',to=top.find_connector('clip'),target_rotation=bl.rotation_about(bl.Vec3(1,0,0),90),name=f'arm_sword_{x}')\n    # Crossing plates under the stonework bind every row and edge into one raft.\n    for x in (0,6,12):\n        for y in (0,6,12):\n            b.add(bl.plate(6,6,C.DARK_BLUISH_GRAY),(x,y,-1/3))\n    # Sword-edged front legs: blades descend from the apron toward the stone.\n    for x in (5,11):\n        box((x,8,4/3),(x+1,9,14/3),C.BLACK,f'front_leg_core_{x}')\n        fan_sword(x,8,14/3,180,'18031',f'leg_sword_{x}',C.PEARL_TITANIUM)\n    # Full-footprint, cross-bonded lowest raft gives broad, flat ground contact.\n    for x in (0,6,12):\n        for y in (0,8):\n            b.add(bl.plate(8,6,C.DARK_BLUISH_GRAY),(x,y,-2/3),rotation=bl.Rotation.DEG_90)\n        b.add(bl.plate(6,2,C.DARK_BLUISH_GRAY),(x,16,-2/3))\n    for x in (5,7,9,11):\n        b.add(bl.tile(2,1,C.BLACK),(x,11,13/3),name=f'seat_rear_tile_{x}')\n    return bl.translate_to_ground(b)\n\n\ndef run_tests():\n    b=create_build()\n    tests=TestContext(b)\n    tests.check_no_floating()\n    tests.check_no_collisions()\n    tests.check_connected(expected_components=1)\n    tests.check('At most 400 parts',b.brick_count<=400,f'{b.brick_count} parts')\n    tests.check('Three shallow tiled steps',sum(n.startswith('tread_') for n in b.names)==27)\n    tests.check('Sword armrests and descending sword legs', all(n in b.names for n in ('arm_sword_4','arm_sword_13','leg_sword_5','leg_sword_11')))\n    tests.check('Fan of nine swords',sum(n.startswith(('crown_sword_','inner_sword_')) and not n.endswith(('_clip','_mount')) for n in b.names)==9)\n    return tests.report()\n"
+    }
+  ],
+  "config": {
+    "records_dir": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-001\\0shot\\attempt-01\\records",
+    "model": "deepseek-v4-flash",
+    "effort": "none",
+    "max_validations": 50,
+    "max_turns": 200,
+    "max_cost": 2.0,
+    "build_timeout": 120.0,
+    "render_timeout": 300.0,
+    "request_timeout": 240.0,
+    "subagents_enabled": false,
+    "is_subagent": false,
+    "subagent_tiers": {
+      "openai": {
+        "smart": "openai/gpt-6-astra",
+        "balanced": "openai/gpt-6-sol",
+        "fast": "openai/gpt-6-luna"
+      },
+      "anthropic": {
+        "smart": "anthropic/claude-opus-4-8",
+        "balanced": "anthropic/claude-sonnet-5",
+        "fast": "anthropic/claude-haiku-4-5"
+      },
+      "google": {
+        "smart": "gemini/gemini-pro-latest",
+        "balanced": "gemini/gemini-flash-latest",
+        "fast": "gemini/gemini-flash-lite-latest"
+      }
+    },
+    "max_parallel_subagents": 4,
+    "subagent_max_turns": 100,
+    "subagent_max_cost": 1.0,
+    "max_critique_rounds": 0,
+    "critique_mode": "continue",
+    "critique_model": null,
+    "critique_effort": null,
+    "max_viewpoint_iterations": 6,
+    "viewpoint_model": null,
+    "viewpoint_effort": null
+  },
+  "dataset_root": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model"
+}

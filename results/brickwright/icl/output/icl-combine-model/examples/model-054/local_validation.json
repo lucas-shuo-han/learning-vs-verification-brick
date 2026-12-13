@@ -1,0 +1,65 @@
+{
+  "task": "model-054",
+  "ok": true,
+  "parts": 340,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-054\\20261121-161941-a-little-doughnut-shop-cea60b24",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "c5a345e8e4651d97e073c3ea0f0c249486aa87b1f0daf9ded9661de7775da625",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "at most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "mascot towers over kiosk",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two broad open serving windows",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "raised hand above head",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "large open ring",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 20.0,
+        "depth": 13.0,
+        "height": 35.16666666666667
+      },
+      "brick_count": 340,
+      "stdout": ""
+    }
+  }
+}

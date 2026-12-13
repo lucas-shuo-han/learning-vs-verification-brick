@@ -1,0 +1,30 @@
+{
+  "pair_id": "pair-011",
+  "condition": "2shot",
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-011\\2shot\\attempt-01\\records\\20261121-174310-a-tiny-red-locomotive-4aa927d5",
+  "max_turns": 100,
+  "accepted": false,
+  "finalized": false,
+  "archive": {
+    "tool_pairs_complete": false,
+    "asset_hashes_match": true,
+    "requests": 29,
+    "responses": 29,
+    "assets": 0,
+    "complete": false
+  },
+  "error": "Infrastructure failure: OpenBLAS memory allocation error; no new API request for >20 minutes. Worker stopped, all artifacts retained.",
+  "stop_reason": "infrastructure_failure",
+  "failure_category": "environment",
+  "turns": 29,
+  "validations": null,
+  "usage": {
+    "prompt_tokens": 3373654,
+    "completion_tokens": 123327,
+    "total_tokens": 3496981
+  },
+  "timing": {
+    "total": 4244.752321004868
+  },
+  "semantic_review": "not_reviewed"
+}

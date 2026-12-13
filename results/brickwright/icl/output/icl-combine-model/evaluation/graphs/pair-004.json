@@ -1,0 +1,299 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a turtle wizard?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Are there robes?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a hat?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Are there glasses?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a broom?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a crystal ball?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a stand?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Is there a wand?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a gem?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Is there a straw tail?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Is there a support?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the turtle wizard small?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "attribute",
+      "question": "Is the turtle wizard yellow?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Are the robes blue?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Is the hat pointed?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Is the hat blue?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Are the glasses thick?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Are the glasses round?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "attribute",
+      "question": "Is the broom wooden?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the crystal ball large?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Is the stand ornate?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the wand golden?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the gem red?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "attribute",
+      "question": "Is the straw tail broad?",
+      "dependencies": [
+        "q10"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the support discreet?",
+      "dependencies": [
+        "q11"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Is the turtle wizard wearing the robes?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Is the turtle wizard wearing the hat?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Is the turtle wizard wearing the glasses?",
+      "dependencies": [
+        "q1",
+        "q4"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the turtle wizard sitting astride the broom?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Is the broom beside the crystal ball?",
+      "dependencies": [
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Is the crystal ball on the stand?",
+      "dependencies": [
+        "q6",
+        "q7"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "relation",
+      "question": "Does the wand have the gem?",
+      "dependencies": [
+        "q8",
+        "q9"
+      ]
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Is one hand of the turtle wizard gripping the broom?",
+      "dependencies": [
+        "q1",
+        "q5"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "relation",
+      "question": "Is another hand of the turtle wizard pointing the wand?",
+      "dependencies": [
+        "q1",
+        "q8"
+      ]
+    },
+    {
+      "key": "q35",
+      "type": "relation",
+      "question": "Is the wand pointed toward the crystal ball?",
+      "dependencies": [
+        "q8",
+        "q6"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Does the straw tail extend behind the turtle wizard?",
+      "dependencies": [
+        "q10",
+        "q1"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the support beneath the straw tail?",
+      "dependencies": [
+        "q11",
+        "q10"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "relation",
+      "question": "Is the straw tail part of the broom?",
+      "dependencies": [
+        "q10",
+        "q5"
+      ]
+    }
+  ]
+}

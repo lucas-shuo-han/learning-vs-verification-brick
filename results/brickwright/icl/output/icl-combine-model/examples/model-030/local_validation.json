@@ -1,0 +1,70 @@
+{
+  "task": "model-030",
+  "ok": true,
+  "parts": 150,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-030\\20261121-161853-a-toy-steam-locomotive-cc6638dc",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "cb5c6b7ed916169ac52211f87f4a8506556dc6d45487aa782d7227defaae6f08",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "At most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Four square caboose wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Six round locomotive wheels",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Two eyes",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Square wheels rest flat on the ground",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "Tall chimney above boiler",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 8.399999999999999,
+        "depth": 30.0,
+        "height": 9.666666666666666
+      },
+      "brick_count": 150,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+*api_key*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model / training state and large raw archives
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.tar
+*.tar.xz
+*.zip
+raw_data/
+models/
+checkpoints/
+cache/
+temp/
+*.log

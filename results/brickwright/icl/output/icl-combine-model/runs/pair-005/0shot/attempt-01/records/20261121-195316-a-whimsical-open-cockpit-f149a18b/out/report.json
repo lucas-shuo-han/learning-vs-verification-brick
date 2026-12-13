@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "source_sha256": "9e95919f07deb41527d3b1da8c0b5dba9bd706b6363eccac7f7c8648328c08a3",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "four pickle wheels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "has sesame seeds",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 10.799999999999999,
+    "depth": 18.0,
+    "height": 11.000000000000002
+  },
+  "brick_count": 111,
+  "stdout": ""
+}

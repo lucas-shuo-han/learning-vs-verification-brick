@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a tiny home?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "attribute",
+      "question": "Is the home underground?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a hill?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "attribute",
+      "question": "Is the hill grassy?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q5",
+      "type": "relation",
+      "question": "Is the home built into the hill?",
+      "dependencies": [
+        "q1",
+        "q3"
+      ]
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a door?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "attribute",
+      "question": "Is the door round?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q8",
+      "type": "attribute",
+      "question": "Is the door green?",
+      "dependencies": [
+        "q6"
+      ]
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Is there a door surround?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "attribute",
+      "question": "Is the door surround arched?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q11",
+      "type": "attribute",
+      "question": "Is the door surround made of brick?",
+      "dependencies": [
+        "q9"
+      ]
+    },
+    {
+      "key": "q12",
+      "type": "relation",
+      "question": "Is the door beneath the brick surround?",
+      "dependencies": [
+        "q6",
+        "q9"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "entity",
+      "question": "Are there windows on the home?",
+      "dependencies": []
+    },
+    {
+      "key": "q14",
+      "type": "attribute",
+      "question": "Are there two windows?",
+      "dependencies": [
+        "q13"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "attribute",
+      "question": "Are the windows small?",
+      "dependencies": [
+        "q13"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Are the windows round?",
+      "dependencies": [
+        "q13"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "relation",
+      "question": "Are the windows on either side of the door?",
+      "dependencies": [
+        "q13",
+        "q6"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "entity",
+      "question": "Are there walls?",
+      "dependencies": []
+    },
+    {
+      "key": "q19",
+      "type": "entity",
+      "question": "Are there dirt blocks?",
+      "dependencies": []
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Are the dirt blocks brown?",
+      "dependencies": [
+        "q19"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "relation",
+      "question": "Do the dirt blocks form the walls?",
+      "dependencies": [
+        "q19",
+        "q18"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "entity",
+      "question": "Is there a roof?",
+      "dependencies": []
+    },
+    {
+      "key": "q23",
+      "type": "attribute",
+      "question": "Is the roof covered with grass?",
+      "dependencies": [
+        "q22"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "relation",
+      "question": "Are the walls beneath the roof?",
+      "dependencies": [
+        "q18",
+        "q22"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "entity",
+      "question": "Is there a little chimney?",
+      "dependencies": []
+    },
+    {
+      "key": "q26",
+      "type": "attribute",
+      "question": "Is the back of the home open?",
+      "dependencies": [
+        "q1"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "entity",
+      "question": "Is there a bed?",
+      "dependencies": []
+    },
+    {
+      "key": "q28",
+      "type": "attribute",
+      "question": "Is the bed red?",
+      "dependencies": [
+        "q27"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the bed visible through the open back?",
+      "dependencies": [
+        "q27",
+        "q26"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "entity",
+      "question": "Is there a crafting table?",
+      "dependencies": []
+    },
+    {
+      "key": "q31",
+      "type": "relation",
+      "question": "Is the crafting table visible through the open back?",
+      "dependencies": [
+        "q30",
+        "q26"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "entity",
+      "question": "Is there a torch?",
+      "dependencies": []
+    },
+    {
+      "key": "q33",
+      "type": "relation",
+      "question": "Is the torch mounted on a wall?",
+      "dependencies": [
+        "q32",
+        "q18"
+      ]
+    },
+    {
+      "key": "q34",
+      "type": "entity",
+      "question": "Is there a ceiling?",
+      "dependencies": []
+    },
+    {
+      "key": "q35",
+      "type": "attribute",
+      "question": "Is the ceiling low?",
+      "dependencies": [
+        "q34"
+      ]
+    },
+    {
+      "key": "q36",
+      "type": "relation",
+      "question": "Is the torch under the low ceiling?",
+      "dependencies": [
+        "q32",
+        "q34"
+      ]
+    },
+    {
+      "key": "q37",
+      "type": "relation",
+      "question": "Is the torch visible through the open back?",
+      "dependencies": [
+        "q32",
+        "q26"
+      ]
+    },
+    {
+      "key": "q38",
+      "type": "entity",
+      "question": "Are there flowers?",
+      "dependencies": []
+    },
+    {
+      "key": "q39",
+      "type": "entity",
+      "question": "Is there a front path?",
+      "dependencies": []
+    },
+    {
+      "key": "q40",
+      "type": "relation",
+      "question": "Do the flowers border the front path?",
+      "dependencies": [
+        "q38",
+        "q39"
+      ]
+    }
+  ]
+}

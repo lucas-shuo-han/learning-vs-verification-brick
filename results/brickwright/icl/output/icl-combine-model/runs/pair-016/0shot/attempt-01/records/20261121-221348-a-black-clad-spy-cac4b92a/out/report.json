@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "source_sha256": "807eb8e9dac07e210065ca7a3c6f4afb6efa20e9d81dcc231f188cb0ffcbb53b",
+  "build_error": null,
+  "error_type": null,
+  "checks": [
+    {
+      "name": "no_floating",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_collisions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "connected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "under 400 parts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "absurdly low ceiling",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cabinets almost touch the ceiling",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spy hangs just above the tiled floor",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "spy is horizontal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "thin cable ties spy to the hatch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "cast and furniture placed",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "dimensions": {
+    "width": 20.0,
+    "depth": 17.0,
+    "height": 7.166666666666667
+  },
+  "brick_count": 166,
+  "stdout": ""
+}

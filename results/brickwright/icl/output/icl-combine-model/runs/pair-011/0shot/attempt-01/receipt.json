@@ -1,0 +1,51 @@
+{
+  "pair_id": "pair-011",
+  "condition": "0shot",
+  "max_turns": 100,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\runs\\pair-011\\0shot\\attempt-01\\records\\20261121-210531-a-tiny-red-locomotive-c72d1633",
+  "finalized": true,
+  "accepted": true,
+  "archive": {
+    "tool_pairs_complete": true,
+    "asset_hashes_match": true,
+    "requests": 80,
+    "responses": 80,
+    "assets": 320,
+    "complete": true
+  },
+  "error": null,
+  "stop_reason": "finalized",
+  "turns": 80,
+  "validations": 8,
+  "usage": {
+    "prompt_tokens": 11607196,
+    "completion_tokens": 167549,
+    "total_tokens": 11774745,
+    "cost_usd": 0.285048,
+    "known_cost_usd": 0.285048,
+    "prompt_tokens_details": {
+      "cached_tokens": 11558400
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146817,
+      "accepted_prediction_tokens": null,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "timing": {
+    "total": 3704.835,
+    "llm": 1380.181,
+    "tools": {
+      "read_build": 0.008,
+      "explore": 47.684,
+      "write_build": 0.128,
+      "render": 2132.512,
+      "validate": 12.33,
+      "edit_build": 0.178,
+      "multi_edit_build": 0.093,
+      "finalize": 127.764
+    },
+    "other": 3.957
+  },
+  "semantic_review": "not_reviewed"
+}

@@ -1,0 +1,145 @@
+{
+  "ok": true,
+  "version": 2,
+  "source_sha256": "9e95919f07deb41527d3b1da8c0b5dba9bd706b6363eccac7f7c8648328c08a3",
+  "mesh_sha256": "36b3af26ec551d725298f67cb8cade510cba71889d351f923d80a124343b87cc",
+  "background": "white",
+  "rendered_not_upscaled": true,
+  "hero_camera": {
+    "azimuth": 150,
+    "elevation": 20
+  },
+  "eval_azimuths": [
+    0,
+    90,
+    180,
+    270,
+    45,
+    135,
+    225,
+    315
+  ],
+  "eval_elevation": 25,
+  "images": [
+    {
+      "file": "eval_00.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "e8516ed920e512fedd4872ce145f5a9dcd0201cec8fba5112d03d1d036d7299c"
+    },
+    {
+      "file": "eval_01.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "ff85530cdc1c12e8db0d7615100908e0099f18c022f37f1d2949e7dc8a74b8a8"
+    },
+    {
+      "file": "eval_02.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "ec0b37d2c8d59e28cd651b7b39ea639ed647df3cea481cbf87c9b91414403ef6"
+    },
+    {
+      "file": "eval_03.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "9cc4c054851d510e61ae85b64645dcddc93891d5dd45392b9dbb81cd0d544c52"
+    },
+    {
+      "file": "eval_04.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "12243d5c313a0868d6d1e38b99ec0c145177faff2bc1a51859cb410568161798"
+    },
+    {
+      "file": "eval_05.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "8ad8025e96f85244ecc4daed92cbe9432f9ee194f0affed83446c2f94c9dafd0"
+    },
+    {
+      "file": "eval_06.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "602d33b37a16c677f7779840caeed7f0d71091ee62ecd87ded9e25689ddf94f7"
+    },
+    {
+      "file": "eval_07.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "b9e7586a590ce92be0c1e66cf01a997d1f9a5d9ccf8597627939c4c25eb6503f"
+    },
+    {
+      "file": "front.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "sha256": "bf43a80dc7c8ae6992b54d7520802b80c1cf3784c62d7281bc11de733a151af8"
+    },
+    {
+      "file": "hero.png",
+      "size": [
+        3072,
+        3072
+      ],
+      "sha256": "9311423debbb5e16b38305bb8b3cfe234129d088058c88b01c3d9cbb4a585053"
+    },
+    {
+      "file": "judge_four_views.png",
+      "size": [
+        4096,
+        1024
+      ],
+      "sha256": "b96601a701682c0ad56577e11dd82054ee1fd924693b2befc9efeaf88f050ee4"
+    },
+    {
+      "file": "side.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "sha256": "cf2639eab10ac5e5fcdd1912ded8333111c4d50a38ea3ac4a2fa4763b68ebc51"
+    },
+    {
+      "file": "three_views.png",
+      "size": [
+        6144,
+        2112
+      ],
+      "sha256": "2c20c7dc0616eb0f285f99915870ef669a7c26c3bb6864c4c40460bb67093ff6"
+    },
+    {
+      "file": "top.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "sha256": "19d40f0a962a859d4b1a714265f46f433f01cfcf96f3688cf6ffb41b8d80274b"
+    }
+  ],
+  "presentation_centered": {
+    "native_pixels": true,
+    "original": "hero_original.png",
+    "translation": [
+      16,
+      32
+    ]
+  }
+}

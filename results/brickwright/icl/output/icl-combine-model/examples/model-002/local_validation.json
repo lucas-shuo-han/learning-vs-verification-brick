@@ -1,0 +1,65 @@
+{
+  "task": "model-002",
+  "ok": true,
+  "parts": 240,
+  "record": "D:\\Desktop\\大四上\\deep neural network\\harness_project\\output\\icl-combine-model\\example_checks\\model-002\\20261121-161731-a-squat-knight-in-a9a866f6",
+  "report": {
+    "ok": true,
+    "error": null,
+    "validation": {
+      "ok": true,
+      "source_sha256": "1fb28e3b7a9b73282de7a75da2df13830b1cf0694174ba9d2dbb319dad0dcd3b",
+      "build_error": null,
+      "error_type": null,
+      "checks": [
+        {
+          "name": "no_floating",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "no_collisions",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "connected",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "at most 400 parts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "two large ivory horns",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "raised foot on dirt",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "red gem in mound",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "broad shovel blade",
+          "passed": true,
+          "detail": null
+        }
+      ],
+      "dimensions": {
+        "width": 17.0,
+        "depth": 12.0,
+        "height": 17.500000000000004
+      },
+      "brick_count": 240,
+      "stdout": ""
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "questions": [
+    {
+      "key": "q1",
+      "type": "entity",
+      "question": "Is there a pelican?",
+      "dependencies": []
+    },
+    {
+      "key": "q2",
+      "type": "entity",
+      "question": "Is there a unicycle?",
+      "dependencies": []
+    },
+    {
+      "key": "q3",
+      "type": "entity",
+      "question": "Is there a wheel?",
+      "dependencies": []
+    },
+    {
+      "key": "q4",
+      "type": "entity",
+      "question": "Is there a base?",
+      "dependencies": []
+    },
+    {
+      "key": "q5",
+      "type": "entity",
+      "question": "Is there a brace?",
+      "dependencies": []
+    },
+    {
+      "key": "q6",
+      "type": "entity",
+      "question": "Is there a frame?",
+      "dependencies": []
+    },
+    {
+      "key": "q7",
+      "type": "entity",
+      "question": "Is there a frog?",
+      "dependencies": []
+    },
+    {
+      "key": "q8",
+      "type": "entity",
+      "question": "Are there pedals?",
+      "dependencies": []
+    },
+    {
+      "key": "q9",
+      "type": "entity",
+      "question": "Are there wings?",
+      "dependencies": []
+    },
+    {
+      "key": "q10",
+      "type": "entity",
+      "question": "Are there feet?",
+      "dependencies": []
+    },
+    {
+      "key": "q11",
+      "type": "entity",
+      "question": "Are there eyes?",
+      "dependencies": []
+    },
+    {
+      "key": "q12",
+      "type": "attribute",
+      "question": "Is the unicycle red?",
+      "dependencies": [
+        "q2"
+      ]
+    },
+    {
+      "key": "q13",
+      "type": "relation",
+      "question": "Is the pelican riding the unicycle?",
+      "dependencies": [
+        "q1",
+        "q2"
+      ]
+    },
+    {
+      "key": "q14",
+      "type": "relation",
+      "question": "Are the pelican's feet on the pedals?",
+      "dependencies": [
+        "q1",
+        "q10",
+        "q8"
+      ]
+    },
+    {
+      "key": "q15",
+      "type": "relation",
+      "question": "Are the pedals opposite each other?",
+      "dependencies": [
+        "q8"
+      ]
+    },
+    {
+      "key": "q16",
+      "type": "attribute",
+      "question": "Are the pelican's wings extended?",
+      "dependencies": [
+        "q1",
+        "q9"
+      ]
+    },
+    {
+      "key": "q17",
+      "type": "attribute",
+      "question": "Is the wheel black?",
+      "dependencies": [
+        "q3"
+      ]
+    },
+    {
+      "key": "q18",
+      "type": "attribute",
+      "question": "Is there exactly one wheel on the unicycle?",
+      "dependencies": [
+        "q2",
+        "q3"
+      ]
+    },
+    {
+      "key": "q19",
+      "type": "relation",
+      "question": "Does the wheel touch the base?",
+      "dependencies": [
+        "q3",
+        "q4"
+      ]
+    },
+    {
+      "key": "q20",
+      "type": "attribute",
+      "question": "Is the base small?",
+      "dependencies": [
+        "q4"
+      ]
+    },
+    {
+      "key": "q21",
+      "type": "attribute",
+      "question": "Is the brace clear?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q22",
+      "type": "attribute",
+      "question": "Is the brace discreet?",
+      "dependencies": [
+        "q5"
+      ]
+    },
+    {
+      "key": "q23",
+      "type": "relation",
+      "question": "Does the brace support the frame?",
+      "dependencies": [
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "key": "q24",
+      "type": "relation",
+      "question": "Is the frame part of the unicycle?",
+      "dependencies": [
+        "q2",
+        "q6"
+      ]
+    },
+    {
+      "key": "q25",
+      "type": "attribute",
+      "question": "Is the frog bright green?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q26",
+      "type": "relation",
+      "question": "Is the frog standing?",
+      "dependencies": [
+        "q7"
+      ]
+    },
+    {
+      "key": "q27",
+      "type": "relation",
+      "question": "Is the frog beside the unicycle?",
+      "dependencies": [
+        "q7",
+        "q2"
+      ]
+    },
+    {
+      "key": "q28",
+      "type": "relation",
+      "question": "Is the frog on the same base as the wheel?",
+      "dependencies": [
+        "q7",
+        "q3",
+        "q4"
+      ]
+    },
+    {
+      "key": "q29",
+      "type": "relation",
+      "question": "Is the frog looking up at the pelican?",
+      "dependencies": [
+        "q7",
+        "q1"
+      ]
+    },
+    {
+      "key": "q30",
+      "type": "relation",
+      "question": "Are the eyes on the frog?",
+      "dependencies": [
+        "q7",
+        "q11"
+      ]
+    },
+    {
+      "key": "q31",
+      "type": "attribute",
+      "question": "Are the frog's eyes round?",
+      "dependencies": [
+        "q7",
+        "q11",
+        "q30"
+      ]
+    },
+    {
+      "key": "q32",
+      "type": "attribute",
+      "question": "Are the frog's eyes raised?",
+      "dependencies": [
+        "q7",
+        "q11",
+        "q30"
+      ]
+    }
+  ]
+}

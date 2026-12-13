@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair-001",
+  "rubric": "design",
+  "order_index": 0,
+  "winner": "0shot",
+  "choice": 2,
+  "source_response": "calls/pair-001-blind-design-0/call-01/response.json",
+  "parse_policy": "First explicit final line 1 or 2; preserve explanations, never select by score"
+}
