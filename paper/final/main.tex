@@ -133,7 +133,7 @@ We use \textbf{dev30}, a set of 30 development prompts, to ablate the support ru
 
 The \textbf{BrickGPT decoding study} uses fixed official weights (Llama-3.2-1B adapter) and common random numbers across conditions on 60 unseen prompts. Two blind VLM judges score 300 four-view renders (Appendix~\ref{app:mech1}).
 
-For M1, we average results over seeds within each prompt and bootstrap prompts 10,000 times. We use 2,000 resamples for the live diagnostics in Table~\ref{tab:rollout} and the fixed-prefix probe, grouping by prompt and structure, respectively.
+All intervals are 95\% bootstrap intervals. For M1, M2, and the support-rule ablation, we average over seeds within each prompt and resample prompts 10,000 times; the BrickGPT study also resamples prompts 10,000 times. We use 2,000 resamples for the live diagnostics in Table~\ref{tab:rollout} and the fixed-prefix probe, grouping by prompt and structure, respectively.
 
 \section{Main Experimental Results}
 \label{sec:lv}
@@ -197,7 +197,7 @@ Auditing the training data shows that the immediate local support rule frequentl
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.9\linewidth]{fig4_audit_ablation}
-\caption{Left: Training-target audit showing 86.0\% local-rule violations among globally stable targets. Right: Support-rule ablation at $B{=}50$ on 30 development prompts (540 outputs), where disabling the rule reverses $\Delta I_P$ ($+22.2\text{ pp}$) while sharply reducing physical validity.}
+\caption{Left: Training-target audit showing 86.0\% local-rule violations among globally stable targets. Right: Support-rule ablation at $B{=}50$ on 30 development prompts (540 outputs), where disabling the rule reverses the sign of $I_P$ (difference $\Delta I_P = +22.2\text{ pp}$) while sharply reducing physical validity. Error bars are 95\% prompt-bootstrap intervals.}
 \label{fig:audit_ablation}
 \end{figure}
 
@@ -211,7 +211,7 @@ To examine how extended training alters proposals at conflicting states, we samp
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.92\linewidth]{fig_wo001}
-\caption{Fixed-prefix candidate analysis across 300 Type~A and 300 Type~B held-out prefixes (32 draws/prefix). Compared with \texttt{ep1}, \texttt{ep5} concentrates candidate probability mass on both prefix types while increasing the Type~B fraction of prefixes with no locally supported candidate among 32 draws from 15.7\% to 22.3\%.}
+\caption{Fixed-prefix candidate analysis across 300 Type~A and 300 Type~B held-out prefixes (32 draws/prefix). Compared with \texttt{ep1}, \texttt{ep5} concentrates candidate probability mass on both prefix types while increasing the Type~B fraction of prefixes with no locally supported candidate among 32 draws from 15.7\% to 22.3\%. In panel (c), dashed lines are \texttt{ep1} (step 237) and solid lines are \texttt{ep5} (step 1,185). Error bars are 95\% structure-bootstrap intervals.}
 \label{fig:wo001}
 \end{figure}
 
@@ -257,7 +257,7 @@ To test whether relaxing the support horizon reduces false rejections, we run an
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.6\linewidth]{fig6_delayed}
-\caption{Offline delayed-connectivity replay across 3,000 gold training sequences. Delaying ground-connectivity checks by $h{=}2$ layers reduces false vetoes from 94.5\% ($h{=}0$) to 1.27\%. The procedure was not evaluated as a live sampler.}
+\caption{Offline delayed-connectivity replay across 3,000 gold training sequences. Delaying ground-connectivity checks by $h{=}2$ layers reduces false vetoes from 94.5\% ($h{=}0$) to 1.27\%. The vertical axis is logarithmic because rates span four orders of magnitude. The procedure was not evaluated as a live sampler.}
 \label{fig:delayed}
 \end{figure}
 
@@ -288,10 +288,6 @@ Eight limitations bound these findings:
 Checking support after each placement substantially improves physical validity. Yet the same rule rejects at least one placement in 86.0\% of training sequences. At conflicting prefixes, \texttt{ep5} samples a narrower range of candidates than \texttt{ep1}. More prefixes yield no compatible brick in 32 draws, and the later checkpoint runs out of retries more often during generation.
 
 In this run, longer fine-tuning improves category recognition. The verifier adds fewer percentage points of physical validity at the later checkpoint, although the relative gains remain similar. One promising direction is to give later layers time to secure a brick before deciding whether to reject it.
-
-
-\paragraph{AI use and team contributions.}
-Claude Code (Claude Opus) \citep{claudecode} assisted with implementation, Kaggle/Modal execution, analysis scripts, and editing and polishing; Claude (\texttt{claude-opus-5-5}) and Qwen2.5-VL-7B \citep{qwen25vl} served as blind VLM reviewers; DeepSeek \citep{deepseekapi} and Claude Opus generated V1 teacher data. All four authors directed the study, reviewed the results, and can explain every component.
 
 
 %%
@@ -375,7 +371,7 @@ We score each output with OpenCLIP \texttt{ViT-B-32} (\texttt{laion2b\_s34b\_b79
 \subsection{Stateless Rejection-Fallback Sampler and BrickGPT Rollback Protocol}
 \label{app:sampler_pseudocode}
 
-Algorithm~\ref{alg:sampler} specifies the step-level rejection-fallback sampler (\texttt{brick\_reject.py}) used in \textbf{M1}, \textbf{M2}, and \texttt{dev30}. Candidates are drawn from $\tilde{\pi}_\theta(\cdot \mid x, y)$ at temperature $0.6$ ($\text{top-}p = 1.0$, $\text{top-}k$ off). Each brick has a $24$-token limit. Truncated candidates count as rejected attempts. The rollout limits are $T_{\max} = 512$ total generated positions including $\mathrm{EOS}$ (up to $511$ bricks), a $32{,}768$-token budget, and a cap on the number of checks. Sequences that exhaust all $T_{\max} = 512$ positions or the $32{,}768$-token budget without emitting $\mathrm{EOS}$ return a \texttt{truncated} status, fail the $\mathrm{EOS}$-termination requirement, and receive $P = 0$. Once $r_{\mathrm{step}}$ reaches $C_{\mathrm{step}} = 32$ rejected attempts or $r_{\mathrm{total}}$ reaches the rollout budget $B$, the sampler stops checking. It then generates the rest of the sequence from the accepted prefix in one call of at most $12{,}000$ tokens. Outputs at $B = 0$ are generated the same way from an empty prefix. The $512$-position and $24$-token limits apply only while bricks are being checked.
+Algorithm~\ref{alg:sampler} specifies the step-level rejection-fallback sampler (\texttt{brick\_reject.py}) used in \textbf{M1}, \textbf{M2}, and \texttt{dev30}. Candidates are drawn from $\tilde{\pi}_\theta(\cdot \mid x, y)$, the fine-tuned model's next-brick distribution given prompt $x$ and accepted bricks $y$, at temperature $0.6$ ($\text{top-}p = 1.0$, $\text{top-}k$ off). Each brick has a $24$-token limit. Truncated candidates count as rejected attempts. The rollout limits are $T_{\max} = 512$ total generated positions including $\mathrm{EOS}$ (up to $511$ bricks), a $32{,}768$-token budget, and a cap on the number of checks. Sequences that exhaust all $T_{\max} = 512$ positions or the $32{,}768$-token budget without emitting $\mathrm{EOS}$ return a \texttt{truncated} status, fail the $\mathrm{EOS}$-termination requirement, and receive $P = 0$. Once $r_{\mathrm{step}}$ reaches $C_{\mathrm{step}} = 32$ rejected attempts or $r_{\mathrm{total}}$ reaches the rollout budget $B$, the sampler stops checking. It then generates the rest of the sequence from the accepted prefix in one call of at most $12{,}000$ tokens. Outputs at $B = 0$ are generated the same way from an empty prefix. The $512$-position and $24$-token limits apply only while bricks are being checked.
 
 For BrickGPT \citep{pun2025brickgpt}, we use common random numbers (CRN) across conditions on 60 prompts. Condition \texttt{H} rejects and resamples bricks that fall outside the grid, collide, or are absent from the brick library. Condition \texttt{S} adds immediate support checks without rollback. Condition \texttt{G6} shares the first pass with \texttt{H}, then applies BrickGPT's physics-aware rollback with a residual tolerance of $10^{-6}$. We cap generation at 400 bricks and allow 10 regenerations, compared with 100 in the original implementation. Condition \texttt{SG} uses the same rollback after a first pass with \texttt{S}. Condition \texttt{G0} follows \texttt{G6} with the original \texttt{tol=0} solver verdict.
 
@@ -407,7 +403,7 @@ To evaluate state-level likelihood and finite-budget next-brick recoverability w
 \begin{itemize}
 \item \textbf{Structure selection and exclusions:} Candidate test structures are filtered to exclude $122$ builds exceeding $300$ bricks and $588$ builds containing no interior Type~B position. From the remaining eligible test builds, we sample $300$ structures via stratified round-robin sampling across all $21$ object categories using \texttt{seed 20261211}.
 \item \textbf{Matched prefix pairing:} Each selected structure yields one matched pair of interior prefixes (excluding the first placement $j = 0$ and the final placement). The \emph{Type~B} prefix is chosen uniformly at random among the structure's interior positions whose ground-truth next brick violates immediate vertical support from layer $z_t - 1$. The paired \emph{Type~A} prefix is chosen as the interior position in the same vertical $z$-layer whose ground-truth next brick passes immediate vertical support and is closest in sequence index to the chosen Type~B step (breaking ties by smaller index). Across all $300$ sampled structures, $100\%$ ($300/300$) yielded a valid same-$z$-layer Type~A match, closely matching relative sequence depth (median relative position $0.394$ for Type~A vs.\ $0.399$ for Type~B).
-\item \textbf{Scoring candidate bricks and handling $\mathrm{EOS}$ handling:} The benchmark construction and scoring protocol was frozen prior to inspecting model outputs. For both \texttt{ep1} and \texttt{ep5}, we draw $M = 32$ independent candidate bricks per prefix under identical random seeds with the verifier off, using $\tilde{\pi}_\theta(\cdot \mid s)$ (temperature $0.6$, $\text{top-}p = 1.0$, $\text{top-}k$ off, $24$-token per-brick cap). In live decoding, $\mathrm{EOS}$ ends the rollout (Algorithm~\ref{alg:sampler}). Here we ask whether the model can place another brick. A draw passes only if the brick is syntactically valid, avoids collisions, and has local support. We count $\mathrm{EOS}$, malformed strings, and $24$-token truncations as failures but keep them distinct when computing modal frequencies. Setting $V(\mathrm{EOS}, s) = 0$ isolates nonterminal continuation recovery from premature termination; across interior prefixes, $\mathrm{EOS}$ draws are rare and do not materially alter the checkpoint comparison between \texttt{ep1} and \texttt{ep5}. All confidence intervals ($2{,}000$ resamples) cluster-bootstrap at the structure level so each matched Type~A/Type~B pair is resampled together.
+\item \textbf{Scoring candidate bricks and handling $\mathrm{EOS}$:} The benchmark construction and scoring protocol was frozen prior to inspecting model outputs. For both \texttt{ep1} and \texttt{ep5}, we draw $M = 32$ independent candidate bricks per prefix under identical random seeds with the verifier off, using $\tilde{\pi}_\theta(\cdot \mid s)$ (temperature $0.6$, $\text{top-}p = 1.0$, $\text{top-}k$ off, $24$-token per-brick cap). In live decoding, $\mathrm{EOS}$ ends the rollout (Algorithm~\ref{alg:sampler}). Here we ask whether the model can place another brick. A draw passes only if the brick is syntactically valid, avoids collisions, and has local support. We count $\mathrm{EOS}$, malformed strings, and $24$-token truncations as failures but keep them distinct when computing modal frequencies. Setting $V(\mathrm{EOS}, s) = 0$ isolates nonterminal continuation recovery from premature termination; across interior prefixes, $\mathrm{EOS}$ draws are rare and do not materially alter the checkpoint comparison between \texttt{ep1} and \texttt{ep5}. All confidence intervals ($2{,}000$ resamples) cluster-bootstrap at the structure level so each matched Type~A/Type~B pair is resampled together.
 \end{itemize}
 
 \subsection{Corpus-Wide Local-Support Audit and Fallback Breakdown}
@@ -676,5 +672,11 @@ student. A smaller action space and more concise tool feedback may also help
 a small model use its limited generation capacity to interpret and operate the
 BrickWright harness.
 
+
+
+\section{AI Use and Team Contributions}
+\label{app:ai}
+
+Claude Code (Claude Opus) \citep{claudecode} assisted with implementation, Kaggle/Modal execution, analysis scripts, and editing and polishing; Claude (\texttt{claude-opus-5-5}) and Qwen2.5-VL-7B \citep{qwen25vl} served as blind VLM reviewers; DeepSeek \citep{deepseekapi} and Claude Opus generated V1 teacher data. All four authors directed the study, reviewed the results, and can explain every component.
 
 \end{document}

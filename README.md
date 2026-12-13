@@ -6,6 +6,7 @@ Lucas Han, Bowen Deng, Chenyang Zhang, Zhenyan Zhu — UC Berkeley CS182/282A fi
 
 - Paper: [`paper/paper.pdf`](paper/paper.pdf) (LaTeX source in [`paper/final/`](paper/final/))
 - Trained LoRA checkpoints (ep1, ep5): [`checkpoints-v1` release](https://github.com/lucas-shuo-han/learning-vs-verification-brick/releases/tag/checkpoints-v1)
+- BrickWright agent-distillation LoRA (Appendix E): [`brickwright-lora-v1` release](https://github.com/lucas-shuo-han/learning-vs-verification-brick/releases/tag/brickwright-lora-v1)
 - Response to peer reviews: [`REVIEW_RESPONSE.md`](REVIEW_RESPONSE.md)
 - The main reported numbers are listed in [`paper/final/evidence/CLAIM_LEDGER.tsv`](paper/final/evidence/CLAIM_LEDGER.tsv) together with the files they come from.
 
